@@ -124,6 +124,12 @@ export type PlaceType = keyof typeof PLACE_TYPES
 export type Place = {
   id: string
   name: string
+  // 記事の会場名との照合に使う別名(scripts/lib/places.mjs)
+  aliases?: string[]
+  // 施設内の会場の場合の親施設ID(例: THEATER MILANO-Za → 東急歌舞伎町タワー)
+  within?: string
+  // 会場名にこの語を含む場合は一致させない(別会場の誤紐付け防止)
+  excludes?: string[]
   type: PlaceType
   description: string
   address: string

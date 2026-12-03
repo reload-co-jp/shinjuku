@@ -1,5 +1,6 @@
 // 既存記事との重複判定。生成AIの言い回しが取得のたびに揺れるため、完全一致ではなく
 // タイトルの類似度・包含関係・開催日で同一記事を見つける
+import { matchPlaceId } from "./places.mjs"
 import { parseTags } from "./taxonomy.mjs"
 
 // 空白・括弧・記号は表記揺れとして無視する
@@ -111,14 +112,6 @@ export const mergeIntoExisting = (existing, candidate, pageUrl, listingUrl) => {
   return changed
 }
 
-// 施設名から places.json のIDを引く(完全一致優先、次に部分一致)
-export const findPlaceId = (places, placeName) => {
-  const name = placeName?.trim()
-  if (!name) return null
-  const exact = places.find((p) => p.name === name)
-  if (exact) return exact.id
-  const partial = places.find(
-    (p) => name.includes(p.name) || p.name.includes(name)
-  )
-  return partial ? partial.id : null
-}
+// 施設名から places.json のIDを引く(別名・施設内の会場を考慮、複数一致はnull)
+export const findPlaceId = (places, placeName) =>
+  matchPlaceId(places, placeName)

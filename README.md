@@ -148,9 +148,14 @@ published_at, start_at, end_at, place_id, source_id, source_url, source_urls?, i
 ### Place
 
 ```text
-id, name, type, description, address, latitude, longitude, opening_hours, phone,
-url, image_url, area, source_id, source_url, updated_at
+id, name, aliases?, within?, excludes?, type, description, address, latitude, longitude,
+opening_hours, phone, url, image_url, area, source_id, source_url, updated_at
 ```
+
+- 記事の `place_id` は会場名(取得時の `place_name`、なければ本文の「会場:」行)と施設の `name`・`aliases` の部分一致で決める(`scripts/lib/places.mjs`)
+- `within` は施設内の会場の親施設ID(例: THEATER MILANO-Za → 東急歌舞伎町タワー)。両方に一致したら内側の会場を優先する
+- `excludes` を含む会場名には一致させない(例: 新宿LOFT と LOFT/PLUS ONE)
+- 施設を追加・別名を増やしたら `pnpm link-places` で未紐付けの既存記事を紐付ける(`--dry-run` で確認のみ)。施設に紐付いたイベントは記事ページで Event 構造化データになり、施設ページ(「〇〇のイベント情報」)に一覧表示される
 
 ## 6. サイト構成
 

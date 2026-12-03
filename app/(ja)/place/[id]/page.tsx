@@ -9,8 +9,10 @@ import {
   LinkList,
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
+import { itemListJsonLd } from "@/components/elements/event-hub"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import { getPlace, getPlaceContents, localizePlace, places } from "@/lib/data"
+import { formatDate, jstDateString } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
 import { PlaceType } from "@/lib/types"
@@ -51,9 +53,7 @@ export const generateMetadata = async ({
   const title = t.place.title(place.name, t.placeTypes[place.type], place.area)
   const { ongoing, upcoming } = getPlaceContents(place.id)
   const count = ongoing.length + upcoming.length
-  const description = `${place.description}${
-    count > 0 ? t.place.descriptionSuffix(count) : ""
-  }`
+  const description = `${t.place.description(place.name, place.area, count)}${place.description}`
   const path = `/place/${place.id}/`
   return {
     title,
@@ -85,6 +85,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
+  const events = [...ongoing, ...upcoming]
   const { latitude, longitude } = place
   const mapUrl =
     latitude != null && longitude != null
@@ -119,6 +120,14 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         ]}
       />
       <JsonLd data={jsonLd} />
+      {events.length > 0 && (
+        <JsonLd
+          data={itemListJsonLd(
+            events.map((content) => content.id),
+            locale
+          )}
+        />
+      )}
       <article className="readable" style={{ margin: "0 0 2rem" }}>
         {place.image_url && (
           <Image
@@ -153,8 +162,23 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             margin: ".5rem 0 1rem",
           }}
         >
-          {place.name}
+          {t.place.heading(place.name)}
         </h1>
+        <p
+          style={{
+            color: "var(--ink)",
+            fontSize: ".9rem",
+            fontWeight: 700,
+            margin: "0 0 1rem",
+          }}
+        >
+          {t.place.lead(
+            place.name,
+            ongoing.length,
+            upcoming.length,
+            formatDate(jstDateString())
+          )}
+        </p>
         <p
           style={{
             color: "var(--ink-soft)",

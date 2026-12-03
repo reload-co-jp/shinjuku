@@ -9,9 +9,13 @@ import {
 import { ContentList, Section } from "@/components/elements/content"
 import {
   getCategoryCount,
+  getContentsByPlace,
   getEventsInPeriod,
+  getPlaceContents,
   getThemeEvents,
   localizeContent,
+  localizePlace,
+  places,
 } from "@/lib/data"
 import {
   addDays,
@@ -64,6 +68,25 @@ export const genreLinks = (locale: Locale) =>
       href: `/category/${category}/`,
     })
   )
+
+// 「〇〇のイベント」の文言で施設ページへリンクする(施設名+イベントの検索向け)。
+// 開催中・今後のイベントが多い順、記事のない施設は除く
+export const spotLinks = (locale: Locale) => {
+  const upcomingCount = (id: string) => {
+    const { ongoing, upcoming } = getPlaceContents(id)
+    return ongoing.length + upcoming.length
+  }
+  return places
+    .filter((place) => getContentsByPlace(place.id).length > 0)
+    .map((place) => ({ place, count: upcomingCount(place.id) }))
+    .sort((a, b) => b.count - a.count)
+    .map(({ place }) => ({
+      name: DICTIONARIES[locale].hub.spotLink(
+        localizePlace(place, locale).name
+      ),
+      href: `/place/${place.id}/`,
+    }))
+}
 
 export const itemListJsonLd = (ids: number[], locale: Locale) => ({
   "@context": "https://schema.org",
@@ -202,6 +225,13 @@ export const EventNavigation: FC<{ current?: string }> = async ({
               href: `/theme/${theme}/`,
             }))}
         />
+      </Section>
+      <Section
+        eyebrow="BY SPOT"
+        more={{ href: localePath(locale, "/place/"), label: t.home.viewAll }}
+        title={t.hub.bySpot}
+      >
+        <LinkList links={spotLinks(locale)} />
       </Section>
     </>
   )

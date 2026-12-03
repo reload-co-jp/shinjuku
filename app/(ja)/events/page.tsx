@@ -28,7 +28,9 @@ import { isLargeImage } from "@/lib/image-size"
 
 export const generateMetadata = async (): Promise<Metadata> => {
   const { locale, t } = await getDictionary()
-  const { title, description } = t.events
+  const [year, month] = jstDateString().split("-")
+  const title = t.events.title(formatMonth(year, month, locale))
+  const { description } = t.events
   return {
     title,
     description,

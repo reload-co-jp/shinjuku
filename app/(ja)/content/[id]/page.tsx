@@ -45,8 +45,19 @@ export const generateMetadata = async ({
   const original = getContent(Number(id))
   if (!original) return {}
   const { locale, t } = await getDictionary()
-  const { content } = localized(original, locale)
-  const title = `${content.title}｜${t.siteName}`
+  const { content, place } = localized(original, locale)
+  // 会場名がタイトルにない場合は付けて「施設名 イベント」の検索に一致させる
+  const title = [
+    content.title,
+    place &&
+      ![place.name, ...(place.aliases ?? [])].some((name) =>
+        content.title.includes(name)
+      ) &&
+      place.name,
+    t.siteName,
+  ]
+    .filter(Boolean)
+    .join("｜")
   const path = `/content/${content.id}/`
   return {
     title,

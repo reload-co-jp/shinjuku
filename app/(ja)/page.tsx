@@ -18,8 +18,6 @@ import {
   getWeekendEvents,
   getContentsByArea,
   getContentsByCategory,
-  localizePlace,
-  places,
 } from "@/lib/data"
 import { formatShortDate, jstDateString } from "@/lib/date"
 import { alternates, getDictionary, HTML_LANG, localePath } from "@/lib/i18n"
@@ -202,14 +200,6 @@ const Page: FC = async () => {
               name: t.areas[area],
               href: `/area/${area}/`,
             }))}
-        />
-      </Section>
-      <Section eyebrow="SPOTS" title={t.home.places}>
-        <LinkList
-          links={places.map((place) => ({
-            name: localizePlace(place, locale).name,
-            href: `/place/${place.id}/`,
-          }))}
         />
       </Section>
     </>

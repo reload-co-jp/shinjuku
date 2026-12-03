@@ -13,7 +13,8 @@ import { mkdirSync, readFileSync, writeFileSync } from "fs"
 import path from "path"
 import { fileURLToPath } from "url"
 import * as cheerio from "cheerio"
-import { findDuplicate, findPlaceId, mergeIntoExisting } from "./lib/dedup.mjs"
+import { findDuplicate, mergeIntoExisting } from "./lib/dedup.mjs"
+import { findContentPlaceId } from "./lib/places.mjs"
 import {
   downloadImage,
   extractImgCandidates,
@@ -464,7 +465,10 @@ const main = async () => {
       published_at: candidate.published_at,
       start_at: candidate.start_at,
       end_at: candidate.end_at,
-      place_id: findPlaceId(places, candidate.place_name),
+      place_id: findContentPlaceId(places, {
+        place_name: candidate.place_name,
+        body: candidate.body,
+      }),
       source_id: page.id,
       source_url: page.url,
       image_url: await pickImage(

@@ -136,6 +136,8 @@ const ja = {
     byPeriod: "期間から探す",
     byGenre: "ジャンルから探す",
     byTheme: "テーマから探す",
+    bySpot: "スポット・会場から探す",
+    spotLink: (name: string) => `${name}のイベント`,
     periodTitle: (label: string, period: string) =>
       `${label}の新宿イベント｜${period}`,
     periodMetaTitle: (label: string) =>
@@ -147,10 +149,10 @@ const ja = {
       `${period}に新宿で開催中・開催予定のイベント ${count}件（${updated}更新）`,
   },
   events: {
-    title:
-      "新宿のイベント情報｜公演・ライブ・展示・POP UP・イルミネーション｜新宿ライブ",
+    title: (month: string) =>
+      `新宿のイベント情報一覧【${month}最新】今日・今週末の開催スケジュール｜新宿ライブ`,
     description:
-      "新宿で開催中・開催予定のイベントを開催日順に掲載。歌舞伎町・西新宿の劇場公演やライブ、美術館の展覧会、百貨店のPOP UP、イルミネーション、新宿御苑・花園神社の行事まで、今日・今週末・今月の予定から探せます。",
+      "新宿で開催中・開催予定のイベントを開催日順に一覧で掲載。歌舞伎町・西新宿の劇場公演やライブ、美術館の展覧会、百貨店のPOP UP、イルミネーション、新宿御苑・花園神社の行事まで、今日・今週末・今月の予定や、東急歌舞伎町タワー・新宿高島屋・Zepp Shinjukuなどスポット別にも探せます。",
     heading: "新宿のイベント情報",
     lead: (count: number) => `新宿で開催中・開催予定のイベント ${count}件`,
     archive: "月別アーカイブ",
@@ -193,9 +195,14 @@ const ja = {
     more: (type: string) => `${type}をすべて見る`,
     eventCount: (count: number) => `開催中・今後のイベント ${count}件`,
     title: (name: string, type: string, area: string) =>
-      `${name}のイベント・最新情報｜${type}・${area}｜新宿ライブ`,
-    descriptionSuffix: (count: number) =>
-      ` 開催中・今後のイベント${count}件を掲載。`,
+      `${name}のイベント情報・スケジュール｜${area}の${type}｜新宿ライブ`,
+    heading: (name: string) => `${name}のイベント情報`,
+    description: (name: string, area: string, count: number) =>
+      count > 0
+        ? `${name}（${area}）で開催中・開催予定のイベント${count}件をまとめて掲載。開催日・会場・料金などの情報と施設の住所・アクセスを紹介。`
+        : `${name}（${area}）のイベント・最新情報。開催予定のイベントや関連ニュース、施設の住所・アクセスを紹介。`,
+    lead: (name: string, ongoing: number, upcoming: number, date: string) =>
+      `${name}で開催中のイベント${ongoing}件・今後のイベント${upcoming}件（${date}更新）`,
     imageAlt: (name: string) => `${name}の外観`,
     address: "住所",
     hours: "営業時間",
