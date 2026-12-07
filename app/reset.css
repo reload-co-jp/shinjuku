@@ -1280,3 +1280,15 @@ a {
   line-height: 1.8;
   margin: 0.35rem 0 0;
 }
+.image-credit {
+  color: var(--muted);
+  font-size: 0.7rem;
+  margin: 0.4rem 0 1.5rem;
+  text-align: right;
+}
+.image-credit a {
+  color: var(--muted);
+}
+.nearby-list .image-credit {
+  margin: 0;
+}

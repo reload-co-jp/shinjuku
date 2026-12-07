@@ -122,6 +122,13 @@ export const PLACE_TYPES = {
 
 export type PlaceType = keyof typeof PLACE_TYPES
 
+export type ImageCredit = {
+  author: string
+  license: string
+  license_url: string | null
+  source_url: string
+}
+
 export type Place = {
   id: string
   name: string
@@ -140,6 +147,8 @@ export type Place = {
   phone: string | null
   url: string | null
   image_url: string | null
+  // 写真の出典(Wikimedia Commons 等の自由ライセンス画像。scripts/fetch-place-images.mjs)
+  image_credit?: ImageCredit
   // 表示用の街区名(例: 新宿三丁目、西新宿)
   area: string
   source_id: string | null

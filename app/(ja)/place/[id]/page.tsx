@@ -4,6 +4,7 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
+import { ImageCreditNote } from "@/components/elements/image-credit"
 import {
   Breadcrumbs,
   JsonLd,
@@ -206,12 +207,15 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             style={{
               aspectRatio: "800 / 315",
               height: "auto",
-              margin: "0 0 1.5rem",
+              margin: place.image_credit ? 0 : "0 0 1.5rem",
               objectFit: "cover",
               width: "100%",
             }}
             width={800}
           />
+        )}
+        {place.image_url && place.image_credit && (
+          <ImageCreditNote credit={place.image_credit} />
         )}
         <span
           style={{

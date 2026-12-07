@@ -10,11 +10,17 @@
     "opening_hours": null,
     "phone": "03-3209-5265",
     "url": "http://hanazono-jinja.or.jp/",
-    "image_url": null,
+    "image_url": "/images/places/hanazono-jinja.jpg",
     "area": "新宿三丁目",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/history/article_6631.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "nnh",
+      "license": "Public domain",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanazono-jinja_haiden.jpeg"
+    }
   },
   {
     "id": "shinjuku-gyoen",
@@ -27,11 +33,17 @@
     "opening_hours": "季節により異なる（菊花壇展期間中は9:00〜16:30、入園は16:00まで）",
     "phone": null,
     "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-gyoen.jpg",
     "area": "新宿御苑",
     "source_id": "gotokyo",
     "source_url": "https://www.gotokyo.org/jp/kanko/shinjuku/event/p_kikukadan.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden_-_sakura_3.JPG"
+    }
   },
   {
     "id": "sompo-museum",
@@ -45,11 +57,17 @@
     "opening_hours": "10:00〜18:00（金曜は20:00まで、最終入館は閉館30分前）。月曜休館（祝休日の場合は開館し翌平日休館）",
     "phone": null,
     "url": "https://www.sompo-museum.org/",
-    "image_url": null,
+    "image_url": "/images/places/sompo-museum.jpg",
     "area": "西新宿",
     "source_id": "sompo-museum",
     "source_url": "https://www.sompo-museum.org/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Tengusabaki",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sompo_japan_museum_of_arts_shinjuku.jpg"
+    }
   },
   {
     "id": "kinokuniya-hall",
@@ -64,11 +82,17 @@
     "opening_hours": null,
     "phone": "03-3354-0141",
     "url": "https://store.kinokuniya.co.jp/event/",
-    "image_url": null,
+    "image_url": "/images/places/kinokuniya-hall.jpg",
     "area": "新宿三丁目",
     "source_id": "kinokuniya",
     "source_url": "https://store.kinokuniya.co.jp/event/1791170656/",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Lover of Romance",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_KINOKUNIYA_COMPANY.jpg"
+    }
   },
   {
     "id": "okubo-park",
@@ -81,11 +105,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/okubo-park.jpg",
     "area": "歌舞伎町",
     "source_id": "atpress",
     "source_url": "https://www.atpress.ne.jp/news/609189",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "鋸香具師",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ookubo_koen_sw_230330.jpg"
+    }
   },
   {
     "id": "sumitomo-sankaku",
@@ -116,11 +146,17 @@
     "opening_hours": null,
     "phone": "03-5322-6611",
     "url": "https://www.shinjukuparktower.com/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-park-tower.jpg",
     "area": "西新宿",
     "source_id": "jorudan-illumi",
     "source_url": "https://sp.jorudan.co.jp/illumi/spot_47831.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Akonnchiroll",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Park_Tower.jpg"
+    }
   },
   {
     "id": "lumine-est",
@@ -134,11 +170,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.lumine.ne.jp/est/",
-    "image_url": null,
+    "image_url": "/images/places/lumine-est.jpg",
     "area": "新宿駅東口",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000447.000048503.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku-STA_East-entrance_2023.jpg"
+    }
   },
   {
     "id": "isetan-shinjuku",
@@ -152,11 +194,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.mistore.jp/store/shinjuku.html",
-    "image_url": null,
+    "image_url": "/images/places/isetan-shinjuku.jpg",
     "area": "新宿三丁目",
     "source_id": "prtimes",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001145.000034350.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isetan_Shinjuku_2018.jpg"
+    }
   },
   {
     "id": "marui-men",
@@ -188,11 +236,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.tokyu-kabukicho-tower.jp/",
-    "image_url": null,
+    "image_url": "/images/places/tokyu-kabukicho-tower.jpg",
     "area": "歌舞伎町",
     "source_id": "tokyu-kabukicho-tower",
     "source_url": "https://www.tokyu-kabukicho-tower.jp/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Akonnchiroll",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokyu_Kabukicho_Tower_(1959).jpg"
+    }
   },
   {
     "id": "theater-milano-za",
@@ -337,11 +391,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://store.kinokuniya.co.jp/event/",
-    "image_url": null,
+    "image_url": "/images/places/kinokuniya-southern-theater.jpg",
     "area": "新宿駅南口",
     "source_id": "kinokuniya",
     "source_url": "https://store.kinokuniya.co.jp/event/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Ons",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Books_Kinokuniya_ShinjukuMinami.jpg"
+    }
   },
   {
     "id": "takashimaya-shinjuku",
@@ -361,11 +421,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.takashimaya.co.jp/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/takashimaya-shinjuku.jpg",
     "area": "新宿駅南口",
     "source_id": "takashimaya-shinjuku",
     "source_url": "https://www.takashimaya.co.jp/shinjuku/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Takashimaya-Times-Square.jpg"
+    }
   },
   {
     "id": "keio-shinjuku",
@@ -379,11 +445,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.keionet.com/info/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/keio-shinjuku.jpg",
     "area": "新宿駅西口",
     "source_id": "keio-dept",
     "source_url": "https://www.keionet.com/info/shinjuku/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Keio_Department_Store_2012.JPG"
+    }
   },
   {
     "id": "odakyu-shinjuku",
@@ -397,11 +469,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.odakyu-dept.co.jp/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/odakyu-shinjuku.jpg",
     "area": "新宿駅西口",
     "source_id": "odakyu-dept",
     "source_url": "https://www.odakyu-dept.co.jp/shinjuku/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Odakyu-Department-Store_Shinjuku-Store.jpg"
+    }
   },
   {
     "id": "lumine-shinjuku",
@@ -415,11 +493,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.lumine.ne.jp/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/lumine-shinjuku.jpg",
     "area": "新宿駅南口",
     "source_id": "lumine-shinjuku",
     "source_url": "https://www.lumine.ne.jp/shinjuku/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lumine_Shinjuku.jpg"
+    }
   },
   {
     "id": "newoman-shinjuku",
@@ -469,11 +553,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://shinjukuchuo-park.jp/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-chuo-park.jpg",
     "area": "西新宿",
     "source_id": "shinjukuchuo-park",
     "source_url": "https://shinjukuchuo-park.jp/events/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Hyougushi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Central_Park_from_Tokyo_Metro_Govt_Bldg_by_Hyougushi.jpg"
+    }
   },
   {
     "id": "tokyo-metropolitan-government",
@@ -487,11 +577,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://tokyoprojectionmappingproject.jp/",
-    "image_url": null,
+    "image_url": "/images/places/tokyo-metropolitan-government.jpg",
     "area": "西新宿",
     "source_id": "tokyo-projection-mapping",
     "source_url": "https://tokyoprojectionmappingproject.jp/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2024.jpg"
+    }
   },
   {
     "id": "suehirotei",
@@ -505,11 +601,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.suehirotei.com/",
-    "image_url": null,
+    "image_url": "/images/places/suehirotei.jpg",
     "area": "新宿三丁目",
     "source_id": "suehirotei",
     "source_url": "https://www.suehirotei.com/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_suehirotei.jpg"
+    }
   },
   {
     "id": "tokyo-opera-city",
@@ -523,11 +625,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.operacity.jp/",
-    "image_url": null,
+    "image_url": "/images/places/tokyo-opera-city.jpg",
     "area": "西新宿",
     "source_id": "operacity-concert",
     "source_url": "https://www.operacity.jp/concert/calendar/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Ons, Torsodog",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tokyo_Opera_City-2.jpg"
+    }
   },
   {
     "id": "akagi-jinja",
@@ -540,11 +648,17 @@
     "opening_hours": null,
     "phone": "03-3260-5071",
     "url": "https://www.akagi-jinja.jp/",
-    "image_url": null,
+    "image_url": "/images/places/akagi-jinja.jpg",
     "area": "神楽坂",
     "source_id": "akagi-jinja",
     "source_url": "https://www.akagi-jinja.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Guilhem Vellut",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Akagi_jinja_Tokyo.jpg"
+    }
   },
   {
     "id": "juniso-kumano-jinja",
@@ -558,11 +672,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.12so-kumanojinja.or.jp/",
-    "image_url": null,
+    "image_url": "/images/places/juniso-kumano-jinja.jpg",
     "area": "西新宿",
     "source_id": "juniso-kumano",
     "source_url": "https://www.12so-kumanojinja.or.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kumano_jinja_shinjuku_12so_2009.JPG"
+    }
   },
   {
     "id": "zenkokuji",
@@ -576,11 +696,17 @@
     "opening_hours": "9:00〜17:00",
     "phone": "03-3269-0641",
     "url": "https://www.kagurazaka-bishamonten.com/",
-    "image_url": null,
+    "image_url": "/images/places/zenkokuji.jpg",
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.city.shinjuku.lg.jp/kanko/file03_00026.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kabacchi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bishamonten_(Zenkokuji)_Kagurazaka.jpg"
+    }
   },
   {
     "id": "yayoi-kusama-museum",
@@ -594,11 +720,17 @@
     "opening_hours": "11:00〜17:30(月・火・水曜休館、祝日は開館)",
     "phone": null,
     "url": "https://yayoikusamamuseum.jp/",
-    "image_url": null,
+    "image_url": "/images/places/yayoi-kusama-museum.jpg",
     "area": "弁天町",
     "source_id": "yayoi-kusama-museum",
     "source_url": "https://yayoikusamamuseum.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Bject",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:YAYOI_KUSAMA_MUSEUM_%E8%8D%89%E9%96%93%E5%BD%8C%E7%94%9F%E7%BE%8E%E8%A1%93%E9%A4%A82018sideCIMG3596.jpg"
+    }
   },
   {
     "id": "waseda-enpaku",
@@ -612,11 +744,17 @@
     "opening_hours": "10:00〜17:00(火・金曜は19:00まで)",
     "phone": "03-5286-1829",
     "url": "https://www.waseda.jp/enpaku/",
-    "image_url": null,
+    "image_url": "/images/places/waseda-enpaku.jpg",
     "area": "早稲田",
     "source_id": "enpaku",
     "source_url": "https://www.waseda.jp/enpaku/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tsubouchi_Memorial_Theatre_Museum.jpg"
+    }
   },
   {
     "id": "waseda-wihl",
@@ -666,11 +804,17 @@
     "opening_hours": "10:00〜18:00(入館は17:30まで、月曜休館)",
     "phone": "03-3205-0209",
     "url": "https://soseki-museum.jp/",
-    "image_url": null,
+    "image_url": "/images/places/soseki-sanbo.jpg",
     "area": "早稲田",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/kanko/bunka01_001437.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Natsume_Soseki_Memorial_Museum_2017-10-08.jpg"
+    }
   },
   {
     "id": "shinjuku-historical-museum",
@@ -684,11 +828,17 @@
     "opening_hours": "9:30〜17:30(入館は17:00まで、第2・第4月曜休館)",
     "phone": "03-3359-2131",
     "url": "https://www.regasu-shinjuku.or.jp/rekihaku/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-historical-museum.jpg",
     "area": "四谷",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map4-1.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kamemaru2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_historical_museum_2009.JPG"
+    }
   },
   {
     "id": "tokyo-toy-museum",
@@ -701,11 +851,17 @@
     "opening_hours": "10:00〜16:00(入館は15:30まで、木曜休館)",
     "phone": "03-5367-9601",
     "url": "https://art-play.or.jp/ttm/",
-    "image_url": null,
+    "image_url": "/images/places/tokyo-toy-museum.jpg",
     "area": "四谷",
     "source_id": "gotokyo",
     "source_url": "https://www.gotokyo.org/jp/spot/651/index.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Tzu-hsun Hsu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Tokyo_Toy_Museum.jpg"
+    }
   },
   {
     "id": "nakamuraya-salon",
@@ -736,11 +892,17 @@
     "opening_hours": "9:30〜17:30(入館は17:00まで、月曜休館)",
     "phone": "03-5323-8709",
     "url": "https://www.heiwakinen.go.jp/",
-    "image_url": null,
+    "image_url": "/images/places/heiwakinen-museum.jpg",
     "area": "西新宿",
     "source_id": "gotokyo",
     "source_url": "https://www.gotokyo.org/jp/spot/951/index.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Syced",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Memorial_Museum_for_Soldiers,_Detainees_in_Siberia,_and_Postwar_Repatriates_(13835).jpg"
+    }
   },
   {
     "id": "ntt-icc",
@@ -755,11 +917,17 @@
     "opening_hours": "11:00〜18:00(月曜休館)",
     "phone": "0120-144-199",
     "url": "https://www.ntticc.or.jp/",
-    "image_url": null,
+    "image_url": "/images/places/ntt-icc.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.ntticc.or.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Dave Pape",
+      "license": "Public domain",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:NTT_ICC_entrance.jpg"
+    }
   },
   {
     "id": "shinjuku-bunka-center",
@@ -773,11 +941,17 @@
     "opening_hours": null,
     "phone": "03-3350-1141",
     "url": "https://www.regasu-shinjuku.or.jp/bunka-center/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-bunka-center.jpg",
     "area": "新宿",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map17-4.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_bunka_center_2009.JPG"
+    }
   },
   {
     "id": "lumine-the-yoshimoto",
@@ -791,11 +965,17 @@
     "opening_hours": null,
     "phone": "03-5339-1112",
     "url": "https://www.yoshimoto.co.jp/lumine/",
-    "image_url": null,
+    "image_url": "/images/places/lumine-the-yoshimoto.jpg",
     "area": "新宿駅南口",
     "source_id": "gotokyo",
     "source_url": "https://www.gotokyo.org/jp/spot/1234/index.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "正和",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:LUMINE_the_YOSHIMOTO_welcome.jpg"
+    }
   },
   {
     "id": "shinjuku-piccadilly",
@@ -808,11 +988,17 @@
     "opening_hours": null,
     "phone": "03-5367-1144",
     "url": "https://www.smt-cinema.com/site/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-piccadilly.jpg",
     "area": "新宿三丁目",
     "source_id": "smt-shinjuku",
     "source_url": "https://www.smt-cinema.com/site/shinjuku/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kamemaru2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_piccadilly_2009.JPG"
+    }
   },
   {
     "id": "theatre-shinjuku",
@@ -860,11 +1046,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.koreanculture.jp/",
-    "image_url": null,
+    "image_url": "/images/places/korean-cultural-center.jpg",
     "area": "四谷",
     "source_id": null,
     "source_url": "https://www.koreanculture.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "駐日韓国大使館 韓国文化院",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KoreanCulturalCenter_in_Japan_Mainview.jpg"
+    }
   },
   {
     "id": "golden-gai",
@@ -878,11 +1070,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.goldengai.jp/",
-    "image_url": null,
+    "image_url": "/images/places/golden-gai.jpg",
     "area": "歌舞伎町",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/kusei/keikan01_002148.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "てらたにこういち",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Golden_Gai.jpg"
+    }
   },
   {
     "id": "omoide-yokocho",
@@ -914,11 +1112,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/cinecity-hiroba.jpg",
     "area": "歌舞伎町",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/whatsnew/pub/2023/0414-01.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Dick Thomas Johnson from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kabukicho_Cinecity_Square_(52481092991).jpg"
+    }
   },
   {
     "id": "keio-plaza-hotel",
@@ -931,11 +1135,17 @@
     "opening_hours": null,
     "phone": "03-3344-0111",
     "url": "https://www.keioplaza.co.jp/",
-    "image_url": null,
+    "image_url": "/images/places/keio-plaza-hotel.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.keioplaza.co.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Aimaimyi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Keio_Plaza_Hotel_-01.jpg"
+    }
   },
   {
     "id": "hyatt-regency-tokyo",
@@ -949,11 +1159,17 @@
     "opening_hours": null,
     "phone": "03-3348-1234",
     "url": "https://www.hyatt.com/hyatt-regency/ja-JP/tyoty-hyatt-regency-tokyo",
-    "image_url": null,
+    "image_url": "/images/places/hyatt-regency-tokyo.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.hyatt.com/hyatt-regency/ja-JP/tyoty-hyatt-regency-tokyo",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Rs1421",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hyatt-Regency-Tokyo-01.jpg"
+    }
   },
   {
     "id": "hilton-tokyo",
@@ -984,11 +1200,17 @@
     "opening_hours": null,
     "phone": "03-3205-1111",
     "url": "https://www.princehotels.co.jp/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-prince-hotel.jpg",
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.princehotels.co.jp/shinjuku/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Rs1421",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku-Prince-Hotel-01.jpg"
+    }
   },
   {
     "id": "marui-annex",
@@ -1038,11 +1260,17 @@
     "opening_hours": "6:00〜17:00",
     "phone": "03-3203-7212",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/ana-hachimangu.jpg",
     "area": "早稲田",
     "source_id": "waseda-news",
     "source_url": "https://www.waseda.jp/top/news/47923",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "三人日",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AnaHachimangu20110808.jpg"
+    }
   },
   {
     "id": "suga-jinja",
@@ -1056,11 +1284,17 @@
     "opening_hours": null,
     "phone": "03-3351-7023",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/suga-jinja.jpg",
     "area": "四谷",
     "source_id": null,
     "source_url": null,
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Harani0403",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Suga_Jinjya_2012_Yotsuya_Tokyo.JPG"
+    }
   },
   {
     "id": "kaichu-inari",
@@ -1074,11 +1308,17 @@
     "opening_hours": null,
     "phone": "03-3361-4398",
     "url": "https://www.kaichuinari-jinja.or.jp/",
-    "image_url": null,
+    "image_url": "/images/places/kaichu-inari.jpg",
     "area": "新大久保",
     "source_id": null,
     "source_url": "https://www.kaichuinari-jinja.or.jp/about.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kamemaru2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kaichu_inari_jinja_2009.JPG"
+    }
   },
   {
     "id": "inari-kiou-jinja",
@@ -1092,11 +1332,17 @@
     "opening_hours": null,
     "phone": "03-3200-2904",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/inari-kiou-jinja.jpg",
     "area": "歌舞伎町",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/whatsnew/pub/2023/1018-02.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "saname777 from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Inari-ki%C5%8D-jinja_01.jpg"
+    }
   },
   {
     "id": "toho-cinemas-shinjuku",
@@ -1110,11 +1356,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.tohotheater.jp/",
-    "image_url": null,
+    "image_url": "/images/places/toho-cinemas-shinjuku.jpg",
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.tohotheater.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Wpcpey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TOHO_Cinemas_Shinjuku_2018.jpg"
+    }
   },
   {
     "id": "shinjuku-wald9",
@@ -1146,11 +1398,17 @@
     "opening_hours": null,
     "phone": "03-3354-5670",
     "url": "https://shinjuku.musashino-k.jp/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-musashinokan.jpg",
     "area": "新宿",
     "source_id": null,
     "source_url": "https://shinjuku.musashino-k.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Michitaro",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ShinjukuMusashinokan.jpg"
+    }
   },
   {
     "id": "kabukicho-gekijo",
@@ -1182,11 +1440,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.waseda.jp/culture/facility/auditorium/",
-    "image_url": null,
+    "image_url": "/images/places/okuma-auditorium.jpg",
     "area": "早稲田",
     "source_id": null,
     "source_url": "https://www.waseda.jp/culture/about/facilities/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Okuma_Auditorium.jpg"
+    }
   },
   {
     "id": "yotsuya-kumin-hall",
@@ -1216,11 +1480,17 @@
     "opening_hours": "月曜休館(祝日の場合は翌平日)",
     "phone": "03-6910-5561",
     "url": "https://japan-olympicmuseum.jp/",
-    "image_url": null,
+    "image_url": "/images/places/japan-olympic-museum.jpg",
     "area": "霞ヶ丘町",
     "source_id": null,
     "source_url": "https://www.timeout.jp/tokyo/ja/アート/japan-olympic-museum",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Syced",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japan_Olympic_Museum.jpg"
+    }
   },
   {
     "id": "aizumikan",
@@ -1252,11 +1522,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.tus.ac.jp/about/features/modernscience_museum/",
-    "image_url": null,
+    "image_url": "/images/places/tus-modern-science-museum.jpg",
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.tus.ac.jp/about/features/modernscience_museum/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Daderot",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ridai_Museum_of_Modern_Science_-_Tokyo,_Japan_-_DSC04697.jpg"
+    }
   },
   {
     "id": "hayashi-fumiko-house",
@@ -1270,11 +1546,17 @@
     "opening_hours": "10:00〜16:30(入館は16:00まで、月曜休館)",
     "phone": "03-5996-9207",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/hayashi-fumiko-house.jpg",
     "area": "中井",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map4-2.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kamemaru2000",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hayashi_fumiko_memorial_hall_shinjuku.JPG"
+    }
   },
   {
     "id": "shinjuku-washington-hotel",
@@ -1287,11 +1569,17 @@
     "opening_hours": null,
     "phone": "03-3343-3111",
     "url": "https://www.washington-hotels.jp/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-washington-hotel.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.washington-hotels.jp/shinjuku/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Washington_Hotel.JPG"
+    }
   },
   {
     "id": "hotel-gracery-shinjuku",
@@ -1396,11 +1684,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/cocoon-tower.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": null,
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024_Cocoon_Tower_02.jpg"
+    }
   },
   {
     "id": "shinjuku-tourist-info",
@@ -1449,11 +1743,17 @@
     "opening_hours": null,
     "phone": "03-3200-1702",
     "url": "https://www.tokyo-park.or.jp/park/toyama/",
-    "image_url": null,
+    "image_url": "/images/places/toyama-park.jpg",
     "area": "高田馬場",
     "source_id": null,
     "source_url": "https://www.tokyo-park.or.jp/park/toyama/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "MawaruNeko",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Toyama_Park_Mt._Hakone_summit_view_from_north_east.jpg"
+    }
   },
   {
     "id": "loft-plus-one",
@@ -1467,11 +1767,17 @@
     "opening_hours": null,
     "phone": "03-3205-6864",
     "url": "https://www.loft-prj.co.jp/schedule/plusone",
-    "image_url": null,
+    "image_url": "/images/places/loft-plus-one.jpg",
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.loft-prj.co.jp/schedule/plusone",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Bject",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%AE%BF%E5%8C%BA%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA1-14-7%E6%9E%97%E3%83%93%E3%83%AB.jpg"
+    }
   },
   {
     "id": "shinjuku-reny",
@@ -1503,11 +1809,17 @@
     "opening_hours": null,
     "phone": "03-3352-5577",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/theater-sunmall.jpg",
     "area": "新宿御苑",
     "source_id": null,
     "source_url": "https://ticketjam.jp/venues/7014",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Theater_Sun-mall_2021-05-02.jpg"
+    }
   },
   {
     "id": "theater-tops",
@@ -1555,11 +1867,17 @@
     "opening_hours": "9:30〜17:00(入館は16:30まで、月曜休館)",
     "phone": "03-3353-9119",
     "url": "https://www.tfd.metro.tokyo.lg.jp/hp-hkkan/",
-    "image_url": null,
+    "image_url": "/images/places/fire-museum.jpg",
     "area": "四谷",
     "source_id": null,
     "source_url": "https://www.tfd.metro.tokyo.lg.jp/hp-hkkan/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Ypy31",
+      "license": "Public domain",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:TED-museum.jpg"
+    }
   },
   {
     "id": "saeki-yuzo-atelier",
@@ -1573,11 +1891,17 @@
     "opening_hours": "10:00〜16:30(10〜4月は16:00まで、月曜休館)",
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/saeki-yuzo-atelier.jpg",
     "area": "中落合",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map4-3.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Asanagi",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saeki_Yuzo_Atelier_Memorial_Hall_2023-03-12.jpg"
+    }
   },
   {
     "id": "taisoji",
@@ -1590,11 +1914,17 @@
     "opening_hours": null,
     "phone": "03-3356-7731",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/taisoji.jpg",
     "area": "新宿御苑",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/kanko/file03_00026.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "tak1701d",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiso-ji_temple,_Shinjuku_01.JPG"
+    }
   },
   {
     "id": "otomeyama-park",
@@ -1608,11 +1938,17 @@
     "opening_hours": "7:00〜19:00(10〜3月は17:00まで)",
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/otomeyama-park.jpg",
     "area": "下落合",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map6-47.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "koji_h",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%AE%BF%E5%8C%BA%E7%AB%8B%E3%81%8A%E3%81%A8%E3%82%81%E5%B1%B1%E5%85%AC%E5%9C%92_-_panoramio.jpg"
+    }
   },
   {
     "id": "kansenen-park",
@@ -1626,11 +1962,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/kansenen-park.jpg",
     "area": "早稲田",
     "source_id": "shinjuku-city",
     "source_url": "https://www.city.shinjuku.lg.jp/shisetsu/map6-90.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Irina Gelbukh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kansenen-1.JPG"
+    }
   },
   {
     "id": "subnade",
@@ -1644,11 +1986,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/subnade.jpg",
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": null,
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Subnade_entrance_shinjuku_tokyo_2009.JPG"
+    }
   },
   {
     "id": "odakyu-ace",
@@ -1662,11 +2010,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.odakyu-ace.jp/",
-    "image_url": null,
+    "image_url": "/images/places/odakyu-ace.jpg",
     "area": "新宿駅西口",
     "source_id": null,
     "source_url": "https://www.odakyu.jp/news/d9gsqg0000001tde-att/d9gsqg0000001tdl.pdf",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "User:Kentin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Odakyu_ace_entrance_shinjuku_tokyo_2009.JPG"
+    }
   },
   {
     "id": "shinjuku-flags",
@@ -1680,11 +2034,17 @@
     "opening_hours": null,
     "phone": "03-3350-1701",
     "url": "https://www.flagsweb.jp/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-flags.jpg",
     "area": "新宿駅南口",
     "source_id": null,
     "source_url": "https://www.flagsweb.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Beryllium Transistor",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Flags_(Shinjuku).jpg"
+    }
   },
   {
     "id": "shinjuku-mitsui-building",
@@ -1698,11 +2058,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-mitsui-building.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://summer.walkerplus.com/odekake/detail_e/ar0313e601530/map.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Wiiii",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Mitsui_Building_2009_02.jpg"
+    }
   },
   {
     "id": "shinjuku-i-land",
@@ -1716,11 +2082,17 @@
     "opening_hours": null,
     "phone": "03-3348-1177",
     "url": "https://www.shinjuku-i-land.com/",
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-i-land.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.shinjuku-i-land.com/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kakidai",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_i-land_tower_2012.JPG"
+    }
   },
   {
     "id": "shinjuku-ns-building",
@@ -1734,11 +2106,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-ns-building.jpg",
     "area": "西新宿",
     "source_id": null,
     "source_url": "https://www.gotokyo.org/cn/spot/983/index.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Aimaimyi",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_NS_Building_-01.jpg"
+    }
   },
   {
     "id": "hotel-groove-shinjuku",

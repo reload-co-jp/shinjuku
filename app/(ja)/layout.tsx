@@ -153,6 +153,9 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
               <p>
                 <a href="https://reload.co.jp/">{t.footer.contactText}</a>
               </p>
+              <p>
+                <a href={href("/credits/")}>{t.footer.credits}</a>
+              </p>
             </section>
           </div>
           <Nav className="site-footer__nav" links={navLinks} />

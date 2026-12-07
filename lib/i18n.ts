@@ -88,6 +88,17 @@ const ja = {
     operatorName: "株式会社リロード",
     contact: "お問い合わせ",
     contactText: "運営会社サイトよりご連絡ください",
+    credits: "写真クレジット",
+  },
+  credits: {
+    title: "写真クレジット｜新宿ライブ",
+    heading: "写真クレジット",
+    description:
+      "新宿ライブの施設・スポットページで使用している写真の作者・ライセンス・出典の一覧です。",
+    lead: "施設・スポットの写真は Wikimedia Commons などで自由ライセンスのもと公開されている作品を、各ライセンスの条件に従って使用しています。",
+    photo: (author: string, license: string) => `写真: ${author}（${license}）`,
+    source: "出典",
+    license: "ライセンス",
   },
   carousel: {
     label: "開催中・近日開催のイベント",
