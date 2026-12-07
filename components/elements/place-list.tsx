@@ -6,6 +6,7 @@ import { getPlaceContents, localizePlace } from "@/lib/data"
 import { getDictionary, localePath } from "@/lib/i18n"
 import { JsonLd } from "@/components/elements/breadcrumbs"
 import { SITE_URL } from "@/lib/json-ld"
+import { nearestStations } from "@/lib/stations"
 import { Place } from "@/lib/types"
 
 export const PlaceList: FC<{
@@ -42,6 +43,7 @@ export const PlaceList: FC<{
           const place = localizePlace(original, locale)
           const { ongoing, upcoming } = getPlaceContents(place.id)
           const count = ongoing.length + upcoming.length
+          const [station] = nearestStations(place, 1)
           return (
             <Fragment key={place.id}>
               <li
@@ -52,6 +54,8 @@ export const PlaceList: FC<{
               >
                 <span style={{ color: "var(--muted)", fontSize: ".72rem" }}>
                   {t.placeTypes[place.type]} / {place.area}
+                  {station &&
+                    ` / ${t.place.stationLabel(station.name, station.minutes)}`}
                 </span>
                 <Heading style={{ fontSize: "1.02rem", margin: ".4rem 0" }}>
                   <Link

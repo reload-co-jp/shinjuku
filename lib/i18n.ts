@@ -71,11 +71,13 @@ const ja = {
   },
   search: {
     label: "サイト内検索",
-    placeholder: "記事を検索",
+    placeholder: "記事・スポットを検索",
     submit: "検索",
     title: "検索結果",
     count: "{n}件",
-    empty: "該当する記事はありません。",
+    empty: "該当する記事・スポットはありません。",
+    places: "スポット・施設",
+    contents: "記事",
   },
   interstitial: { label: "広告", close: "閉じる", top: "トップへ" },
   footer: {
@@ -86,6 +88,17 @@ const ja = {
     operatorName: "株式会社リロード",
     contact: "お問い合わせ",
     contactText: "運営会社サイトよりご連絡ください",
+    credits: "写真クレジット",
+  },
+  credits: {
+    title: "写真クレジット｜新宿ライブ",
+    heading: "写真クレジット",
+    description:
+      "新宿ライブの施設・スポットページで使用している写真の作者・ライセンス・出典の一覧です。",
+    lead: "施設・スポットの写真は Wikimedia Commons などで自由ライセンスのもと公開されている作品を、各ライセンスの条件に従って使用しています。",
+    photo: (author: string, license: string) => `写真: ${author}（${license}）`,
+    source: "出典",
+    license: "ライセンス",
   },
   carousel: {
     label: "開催中・近日開催のイベント",
@@ -186,26 +199,42 @@ const ja = {
     listTitle:
       "新宿の施設・スポット情報｜百貨店・劇場・美術館・公園｜新宿ライブ",
     listDescription: (count: number) =>
-      `新宿高島屋・伊勢丹新宿店などの百貨店、新宿ミロード・ルミネなどの商業施設、紀伊國屋ホールなどの劇場、SOMPO美術館などの美術館、新宿御苑・花園神社まで、新宿の施設${count}件の基本情報と開催中・今後のイベントをまとめています。`,
+      `新宿高島屋・伊勢丹新宿店などの百貨店、ルミネ・東急歌舞伎町タワーなどの商業施設、紀伊國屋ホール・TOHOシネマズなどの劇場・映画館、SOMPO美術館・草間彌生美術館などの美術館、新宿御苑・花園神社・新宿ゴールデン街まで、新宿の施設${count}件の住所・最寄り駅と開催中・今後のイベントをまとめています。`,
     listHeading: "新宿の施設・スポット",
     listLead: "施設ごとに開催中・今後のイベントや関連ニュースを掲載",
     typeTitle: (type: string) => `新宿の${type}一覧`,
     typeDescription: (type: string, count: number) =>
-      `新宿エリアの${type}${count}件の基本情報と開催中・今後のイベントをまとめています。`,
+      `新宿エリアの${type}${count}件の住所・最寄り駅・アクセスと開催中・今後のイベントをまとめています。`,
     more: (type: string) => `${type}をすべて見る`,
     eventCount: (count: number) => `開催中・今後のイベント ${count}件`,
-    title: (name: string, type: string, area: string) =>
-      `${name}のイベント情報・スケジュール｜${area}の${type}｜新宿ライブ`,
-    heading: (name: string) => `${name}のイベント情報`,
-    description: (name: string, area: string, count: number) =>
+    // イベントのある施設は「施設名 イベント」、ない施設は「施設名 アクセス」の検索を狙う
+    title: (name: string, type: string, area: string, count: number) =>
       count > 0
-        ? `${name}（${area}）で開催中・開催予定のイベント${count}件をまとめて掲載。開催日・会場・料金などの情報と施設の住所・アクセスを紹介。`
-        : `${name}（${area}）のイベント・最新情報。開催予定のイベントや関連ニュース、施設の住所・アクセスを紹介。`,
+        ? `${name}のイベント情報・スケジュールとアクセス｜${area}の${type}｜新宿ライブ`
+        : `${name}のアクセス・最寄り駅・営業時間｜${area}の${type}｜新宿ライブ`,
+    heading: (name: string, count: number) =>
+      count > 0
+        ? `${name}のイベント情報・アクセス`
+        : `${name}のアクセス・基本情報`,
+    description: (
+      name: string,
+      area: string,
+      count: number,
+      station: string | null
+    ) =>
+      `${
+        count > 0
+          ? `${name}（${area}）で開催中・開催予定のイベント${count}件をまとめて掲載。`
+          : `${name}（${area}）の住所・アクセス・営業時間と周辺スポットを紹介。`
+      }${station ? `最寄り駅は${station}。` : ""}`,
     lead: (name: string, ongoing: number, upcoming: number, date: string) =>
-      `${name}で開催中のイベント${ongoing}件・今後のイベント${upcoming}件（${date}更新）`,
+      ongoing + upcoming > 0
+        ? `${name}で開催中のイベント${ongoing}件・今後のイベント${upcoming}件（${date}更新）`
+        : `${name}の住所・最寄り駅・周辺スポットを紹介（${date}更新）`,
     imageAlt: (name: string) => `${name}の外観`,
     address: "住所",
     hours: "営業時間",
+    station: "最寄り駅",
     updated: "情報更新日",
     map: (name: string) => `${name}の地図`,
     googleMaps: "Googleマップで開く →",
@@ -215,6 +244,37 @@ const ja = {
     upcoming: (name: string) => `${name}の今後のイベント`,
     others: (name: string) => `${name}の関連ニュース・過去のイベント`,
     otherPlaces: "新宿のほかの施設",
+    access: (name: string) => `${name}へのアクセス・最寄り駅`,
+    stationWalk: (station: string, minutes: number) =>
+      `${station}駅から徒歩約${minutes}分`,
+    stationLabel: (station: string, minutes: number) =>
+      `${station}駅 徒歩約${minutes}分`,
+    distance: (meters: number) =>
+      meters < 50
+        ? "すぐ近く"
+        : meters < 1000
+          ? `約${Math.round(meters / 10) * 10}m`
+          : `約${(meters / 1000).toFixed(1)}km`,
+    accessNote:
+      "徒歩時間は直線距離から算出した目安です。出口や経路により異なるため、公式サイトのアクセス案内もご確認ください。",
+    nearby: (name: string) => `${name}周辺のスポット`,
+    parent: (name: string) => `${name}がある施設`,
+    children: (name: string) => `${name}の館内施設`,
+    faq: (name: string) => `${name}のよくある質問`,
+    faqAddress: (name: string) => `${name}の住所は？`,
+    faqStation: (name: string) => `${name}の最寄り駅は？`,
+    faqStationAnswer: (name: string, stations: string) =>
+      `${name}の最寄り駅は${stations}です（徒歩時間は直線距離からの目安）。`,
+    faqHours: (name: string) => `${name}の営業時間は？`,
+    faqHoursAnswer: (hours: string | null) =>
+      hours
+        ? `${hours}。最新の情報は公式サイトでご確認ください。`
+        : "営業時間・開館時間は施設や催しにより異なります。公式サイトでご確認ください。",
+    faqEvents: (name: string) => `${name}で今やっているイベントは？`,
+    faqEventsAnswer: (name: string, titles: string[], date: string) =>
+      titles.length > 0
+        ? `${date}時点で${name}では「${titles.join("」「")}」などが開催中・開催予定です。`
+        : `${date}時点で${name}で開催中・開催予定のイベント情報は掲載していません。新しい情報が入り次第このページに掲載します。`,
   },
   categories: CATEGORIES as Record<Category, string>,
   categoryTitles: CATEGORY_TITLES,

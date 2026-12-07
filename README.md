@@ -149,24 +149,26 @@ published_at, start_at, end_at, place_id, source_id, source_url, source_urls?, i
 
 ```text
 id, name, aliases?, within?, excludes?, type, description, address, latitude, longitude,
-opening_hours, phone, url, image_url, area, source_id, source_url, updated_at
+opening_hours, phone, url, image_url, image_credit?, area, source_id, source_url, updated_at
 ```
 
 - 記事の `place_id` は会場名(取得時の `place_name`、なければ本文の「会場:」行)と施設の `name`・`aliases` の部分一致で決める(`scripts/lib/places.mjs`)
 - `within` は施設内の会場の親施設ID(例: THEATER MILANO-Za → 東急歌舞伎町タワー)。両方に一致したら内側の会場を優先する
 - `excludes` を含む会場名には一致させない(例: 新宿LOFT と LOFT/PLUS ONE)
 - 施設を追加・別名を増やしたら `pnpm link-places` で未紐付けの既存記事を紐付ける(`--dry-run` で確認のみ)。施設に紐付いたイベントは記事ページで Event 構造化データになり、施設ページ(「〇〇のイベント情報」)に一覧表示される
+- 施設写真は Wikimedia Commons の自由ライセンス画像(CC BY / CC BY-SA / CC0 / パブリックドメイン)のみ使う。`data/place-images.json` に `{ 施設ID: "File:ファイル名" }` を書き、`pnpm fetch-place-images` で `public/images/places/{id}.{ext}` に保存する(`--force` で取り直し、`--id=a,b` で施設指定)。作者・ライセンス・出典は `image_credit` に入り、施設ページの写真の下と `/credits/` に表示される
 
 ## 6. サイト構成
 
 - `/` トップ(今日・今週末・今週・新店舗・最新情報・カテゴリー・エリア・スポット)
+- `/credits/` 施設写真のクレジット一覧
 - `/events/` 開催中・開催予定のイベントと開催スケジュール
 - `/today/` `/this-week/` `/weekend/` `/next-week/` `/this-month/` 日付ページ(毎日0:05 JSTに再ビルド)
 - `/events/[year]/[month]/` 月別アーカイブ(10件以上の月のみ)
 - `/category/[category]/` `/area/[area]/` `/theme/[theme]/`
 - `/place/` `/place/type/[type]/` `/place/[id]/` 施設
 - `/content/[id]/` 記事
-- `/search/` サイト内検索
+- `/search/` サイト内検索(スポット・施設と記事。名称・別名・住所・説明文を空白区切りAND・全角半角同一視で照合)
 - `/sitemap.xml` `/news-sitemap.xml` `/robots.txt`
 
 ## 7. コマンド

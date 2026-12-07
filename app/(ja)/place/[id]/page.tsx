@@ -1,8 +1,10 @@
 import { Metadata } from "next"
 import Image from "next/image"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
+import { ImageCreditNote } from "@/components/elements/image-credit"
 import {
   Breadcrumbs,
   JsonLd,
@@ -11,10 +13,18 @@ import {
 import { ContentList, Section } from "@/components/elements/content"
 import { itemListJsonLd } from "@/components/elements/event-hub"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
-import { getPlace, getPlaceContents, localizePlace, places } from "@/lib/data"
+import {
+  getChildPlaces,
+  getNearbyPlaces,
+  getPlace,
+  getPlaceContents,
+  localizePlace,
+  places,
+} from "@/lib/data"
 import { formatDate, jstDateString } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
+import { nearestStations } from "@/lib/stations"
 import { PlaceType } from "@/lib/types"
 
 // 施設種別ごとのSchema.org型。汎用施設(商業施設・遊園地等)は種別から判別できないためPlace
@@ -30,6 +40,7 @@ const SCHEMA_TYPES: Record<PlaceType, string> = {
   shrine: "PlaceOfWorship",
   temple: "BuddhistTemple",
   public_facility: "CivicStructure",
+  hotel: "Hotel",
   tourist_spot: "TouristAttraction",
   restaurant: "Restaurant",
   other: "Place",
@@ -50,10 +61,21 @@ export const generateMetadata = async ({
   if (!original) return {}
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
-  const title = t.place.title(place.name, t.placeTypes[place.type], place.area)
   const { ongoing, upcoming } = getPlaceContents(place.id)
   const count = ongoing.length + upcoming.length
-  const description = `${t.place.description(place.name, place.area, count)}${place.description}`
+  const title = t.place.title(
+    place.name,
+    t.placeTypes[place.type],
+    place.area,
+    count
+  )
+  const [station] = nearestStations(place, 1)
+  const description = `${t.place.description(
+    place.name,
+    place.area,
+    count,
+    station ? `${station.name}駅（徒歩約${station.minutes}分）` : null
+  )}${place.description}`
   const path = `/place/${place.id}/`
   return {
     title,
@@ -86,6 +108,37 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
   const events = [...ongoing, ...upcoming]
+  const stations = nearestStations(place)
+  const nearby = getNearbyPlaces(place)
+  const parent = place.within ? getPlace(place.within) : undefined
+  const children = getChildPlaces(place.id)
+  const today = formatDate(jstDateString())
+  const stationText = stations
+    .map((station) => t.place.stationWalk(station.name, station.minutes))
+    .join("、")
+  const faq = [
+    { q: t.place.faqAddress(place.name), a: place.address },
+    ...(stationText
+      ? [
+          {
+            q: t.place.faqStation(place.name),
+            a: t.place.faqStationAnswer(place.name, stationText),
+          },
+        ]
+      : []),
+    {
+      q: t.place.faqHours(place.name),
+      a: t.place.faqHoursAnswer(place.opening_hours),
+    },
+    {
+      q: t.place.faqEvents(place.name),
+      a: t.place.faqEventsAnswer(
+        place.name,
+        events.slice(0, 3).map((content) => content.title),
+        today
+      ),
+    },
+  ]
   const { latitude, longitude } = place
   const mapUrl =
     latitude != null && longitude != null
@@ -110,6 +163,22 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     ...(place.phone && { telephone: place.phone }),
     ...(place.url && { url: place.url }),
     ...(place.image_url && { image: `${SITE_URL}${place.image_url}` }),
+    ...(parent && {
+      containedInPlace: {
+        "@type": SCHEMA_TYPES[parent.type],
+        "@id": `${SITE_URL}${localePath(locale, `/place/${parent.id}/`)}`,
+        name: localizePlace(parent, locale).name,
+      },
+    }),
+  }
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
   }
   return (
     <>
@@ -120,6 +189,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         ]}
       />
       <JsonLd data={jsonLd} />
+      <JsonLd data={faqJsonLd} />
       {events.length > 0 && (
         <JsonLd
           data={itemListJsonLd(
@@ -137,12 +207,15 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             style={{
               aspectRatio: "800 / 315",
               height: "auto",
-              margin: "0 0 1.5rem",
+              margin: place.image_credit ? 0 : "0 0 1.5rem",
               objectFit: "cover",
               width: "100%",
             }}
             width={800}
           />
+        )}
+        {place.image_url && place.image_credit && (
+          <ImageCreditNote credit={place.image_credit} />
         )}
         <span
           style={{
@@ -162,7 +235,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             margin: ".5rem 0 1rem",
           }}
         >
-          {t.place.heading(place.name)}
+          {t.place.heading(place.name, events.length)}
         </h1>
         <p
           style={{
@@ -172,12 +245,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             margin: "0 0 1rem",
           }}
         >
-          {t.place.lead(
-            place.name,
-            ongoing.length,
-            upcoming.length,
-            formatDate(jstDateString())
-          )}
+          {t.place.lead(place.name, ongoing.length, upcoming.length, today)}
         </p>
         <p
           style={{
@@ -200,6 +268,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           }}
         >
           <InfoRow label={t.place.address} value={place.address} />
+          {stations.length > 0 && (
+            <InfoRow
+              label={t.place.station}
+              value={stations
+                .map((station) =>
+                  t.place.stationLabel(station.name, station.minutes)
+                )
+                .join(" / ")}
+            />
+          )}
           {place.opening_hours && (
             <InfoRow label={t.place.hours} value={place.opening_hours} />
           )}
@@ -243,6 +321,73 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <ContentList contents={others} />
         </Section>
       )}
+      {stations.length > 0 && (
+        <Section
+          description={t.place.accessNote}
+          title={t.place.access(place.name)}
+        >
+          <ul className="station-list">
+            {stations.map((station) => (
+              <li key={station.name}>
+                <strong>
+                  {t.place.stationLabel(station.name, station.minutes)}
+                </strong>
+                <span>
+                  {station.lines}（{t.place.distance(station.meters)}）
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      {parent && (
+        <Section title={t.place.parent(place.name)}>
+          <LinkList
+            links={[
+              {
+                name: localizePlace(parent, locale).name,
+                href: `/place/${parent.id}/`,
+              },
+            ]}
+          />
+        </Section>
+      )}
+      {children.length > 0 && (
+        <Section title={t.place.children(place.name)}>
+          <LinkList
+            links={children.map((child) => ({
+              name: localizePlace(child, locale).name,
+              href: `/place/${child.id}/`,
+            }))}
+          />
+        </Section>
+      )}
+      {nearby.length > 0 && (
+        <Section title={t.place.nearby(place.name)}>
+          <ul className="nearby-list">
+            {nearby.map(({ place: other, meters }) => (
+              <li key={other.id}>
+                <Link href={localePath(locale, `/place/${other.id}/`)}>
+                  {localizePlace(other, locale).name}
+                </Link>
+                <span>
+                  {t.placeTypes[other.type]}・{t.place.distance(meters)}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+      <Section title={t.place.faq(place.name)}>
+        <dl className="faq">
+          {faq.map(({ q, a }) => (
+            <div key={q}>
+              <dt>{q}</dt>
+              <dd>{a}</dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
       <Section title={t.place.otherPlaces}>
         <LinkList
           links={places

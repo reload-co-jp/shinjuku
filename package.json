@@ -14,7 +14,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "fetch-contents": "node scripts/fetch-contents.mjs && prettier --log-level warn --write data/contents.json",
-    "link-places": "node scripts/link-places.mjs && prettier --log-level warn --write data/contents.json"
+    "link-places": "node scripts/link-places.mjs && prettier --log-level warn --write data/contents.json",
+    "fetch-place-images": "node scripts/fetch-place-images.mjs && prettier --log-level warn --write data/places.json"
   },
   "keywords": [],
   "author": "",

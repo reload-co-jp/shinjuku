@@ -415,7 +415,7 @@
     "published_at": "2026-10-13",
     "start_at": "2026-11-29",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "cocoon-tower",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/history/article_6574.html",
     "image_url": "/images/contents/23.jpg"
@@ -487,7 +487,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-03-12",
     "end_at": "2026-11-08",
-    "place_id": null,
+    "place_id": "waseda-wihl",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_5679.html",
     "image_url": null
@@ -504,7 +504,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-05-01",
     "end_at": "2026-11-08",
-    "place_id": null,
+    "place_id": "waseda-wihl",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_5417.html",
     "image_url": null
@@ -521,7 +521,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-06-20",
     "end_at": "2026-11-08",
-    "place_id": null,
+    "place_id": "ntt-icc",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6032.html",
     "image_url": null
@@ -1251,7 +1251,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-05",
     "end_at": "2027-03-31",
-    "place_id": null,
+    "place_id": "shinjuku-tourist-info",
     "source_id": "kanko-shinjuku-news",
     "source_url": "https://www.kanko-shinjuku.jp/info/history/article_6719.html",
     "image_url": "/images/contents/72.jpg"
@@ -1285,7 +1285,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-14",
     "end_at": "2026-11-14",
-    "place_id": null,
+    "place_id": "akagi-jinja",
     "source_id": "akagi-jinja",
     "source_url": "https://www.akagi-jinja.jp/info/2026/2614marche.html",
     "image_url": "/images/contents/74.jpg"
@@ -1984,7 +1984,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-27",
     "end_at": "2026-11-27",
-    "place_id": null,
+    "place_id": "okuma-auditorium",
     "source_id": "enpaku",
     "source_url": "https://enpaku.w.waseda.jp/ex/21788/",
     "image_url": null
@@ -2001,7 +2001,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-03",
     "end_at": "2026-12-02",
-    "place_id": null,
+    "place_id": "okuma-auditorium",
     "source_id": "enpaku",
     "source_url": "https://enpaku.w.waseda.jp/ex/21790/",
     "image_url": null
@@ -2227,7 +2227,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-04",
     "end_at": "2026-11-13",
-    "place_id": null,
+    "place_id": "cinecity-hiroba",
     "source_id": "d-kabukicho",
     "source_url": "https://www.d-kabukicho.com/events/kabukicho-kitchencar-park/",
     "image_url": "/images/contents/129.jpg"
@@ -2483,7 +2483,7 @@
     "published_at": "2026-10-20",
     "start_at": "2026-11-18",
     "end_at": "2026-11-30",
-    "place_id": null,
+    "place_id": "takashimaya-shinjuku",
     "source_id": "takashimaya-shinjuku",
     "source_url": "https://www.takashimaya.co.jp/shinjuku/topics/2_1_20261020085742?category=art",
     "image_url": "/images/contents/143.jpg"
@@ -3288,7 +3288,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-09-09",
     "end_at": "2026-11-12",
-    "place_id": null,
+    "place_id": "hilton-tokyo",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e562115/",
     "image_url": "/images/contents/191.jpg"
@@ -3305,7 +3305,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-10-08",
     "end_at": "2027-01-31",
-    "place_id": null,
+    "place_id": "yayoi-kusama-museum",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e616855/",
     "image_url": "/images/contents/192.jpg"
@@ -3322,7 +3322,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-10-09",
     "end_at": "2027-01-31",
-    "place_id": null,
+    "place_id": "aizu-museum",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e606666/",
     "image_url": "/images/contents/193.jpg"
@@ -3356,7 +3356,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-09-01",
     "end_at": "2026-11-12",
-    "place_id": null,
+    "place_id": "hilton-tokyo",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e611534/",
     "image_url": "/images/contents/195.jpg"
@@ -3373,7 +3373,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-09-19",
     "end_at": "2026-11-23",
-    "place_id": null,
+    "place_id": "japan-olympic-museum",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e616319/",
     "image_url": "/images/contents/196.jpg"
@@ -3407,7 +3407,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-08-05",
     "end_at": "2026-12-31",
-    "place_id": null,
+    "place_id": "wahhhp",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2077512/",
     "image_url": "/images/contents/200.jpg",
@@ -3442,7 +3442,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-10-23",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "wahhhp",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2090205/",
     "image_url": "/images/contents/202.jpg",
@@ -3511,7 +3511,7 @@
     "published_at": "2026-11-05",
     "start_at": "2027-01-29",
     "end_at": "2027-02-14",
-    "place_id": null,
+    "place_id": "marui-annex",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2090196/",
     "image_url": "/images/contents/206.jpg"
@@ -3528,7 +3528,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-10-01",
     "end_at": "2026-11-30",
-    "place_id": null,
+    "place_id": "keio-plaza-hotel",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2085550/",
     "image_url": "/images/contents/207.jpg"
@@ -3725,7 +3725,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-12-13",
     "end_at": "2026-12-13",
-    "place_id": null,
+    "place_id": "shinjuku-bunka-center",
     "source_id": "google-news",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000036.000146578.html",
     "image_url": "/images/contents/219.jpg"
@@ -5010,7 +5010,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-14",
     "end_at": "2026-11-14",
-    "place_id": null,
+    "place_id": "korean-cultural-center",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000012.000141116.html",
     "image_url": "/images/contents/296.jpg"
@@ -5045,7 +5045,7 @@
     "published_at": "2026-11-05",
     "start_at": "2026-11-27",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "marui-annex",
     "source_id": "google-news",
     "source_url": "https://www.famitsu.com/article/202611/93207",
     "image_url": "/images/contents/298.jpg"
@@ -5134,7 +5134,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-03",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "kitamura-shinjuku",
     "source_id": "google-news",
     "source_url": "https://imaonline.jp/news/exhibition/20261106/",
     "image_url": "/images/contents/303.jpg"
@@ -5151,7 +5151,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-11-28",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "cinemart-shinjuku",
     "source_id": "google-news",
     "source_url": "https://www.sanspo.com/article/20261106-2EZNNSSLI5NLFAUV53VS3ZIYOY/",
     "image_url": null,
@@ -5172,7 +5172,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-12-11",
     "end_at": "2026-12-11",
-    "place_id": null,
+    "place_id": "hyatt-regency-tokyo",
     "source_id": "prtimes-nishishinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000041.000149320.html",
     "image_url": "/images/contents/305.jpg"
@@ -5326,7 +5326,7 @@
     "published_at": "2026-10-30",
     "start_at": "2026-11-13",
     "end_at": "2026-11-13",
-    "place_id": null,
+    "place_id": "yotsuya-kumin-hall",
     "source_id": "google-news-yotsuya",
     "source_url": "https://go2senkyo.com/seijika/155931/posts/1558899",
     "image_url": "/images/contents/314.jpeg"
@@ -5739,7 +5739,7 @@
     "published_at": "2026-11-09",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "juniso-kumano-jinja",
     "source_id": "juniso-kumano",
     "source_url": "https://www.12so-kumanojinja.or.jp/prayer/",
     "image_url": null
@@ -6118,7 +6118,7 @@
     "published_at": "2026-11-09",
     "start_at": "2026-11-11",
     "end_at": "2026-11-11",
-    "place_id": null,
+    "place_id": "theatre-shinjuku",
     "source_id": "google-news",
     "source_url": "https://ttcg.jp/theatre_shinjuku/topics/2026/11091613_38022.html",
     "image_url": null
@@ -6135,7 +6135,7 @@
     "published_at": "2026-11-09",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "kitamura-shinjuku",
     "source_id": "google-news",
     "source_url": "https://news.google.com/rss/search?q=%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
     "image_url": null
@@ -6169,7 +6169,7 @@
     "published_at": "2026-11-09",
     "start_at": "2026-11-09",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "shinjuku-takano",
     "source_id": "google-news",
     "source_url": "https://www.fashion-press.net/news/152880",
     "image_url": "/images/contents/363.jpg"
@@ -6237,7 +6237,7 @@
     "published_at": "2026-11-09",
     "start_at": "2026-11-11",
     "end_at": "2026-11-18",
-    "place_id": null,
+    "place_id": "keio-plaza-hotel",
     "source_id": "google-news-nishishinjuku",
     "source_url": "https://straightpress.jp/20261109/1755467",
     "image_url": "/images/contents/367.jpg"
@@ -6967,7 +6967,7 @@
     "published_at": "2026-11-12",
     "start_at": "2027-01-16",
     "end_at": "2027-01-16",
-    "place_id": null,
+    "place_id": "lumine-the-yoshimoto",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2091261/",
     "image_url": "/images/contents/409.jpg"
@@ -7097,7 +7097,7 @@
     "published_at": "2026-11-12",
     "start_at": "2026-12-01",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "shinjuku-washington-hotel",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001243.000001368.html",
     "image_url": "/images/contents/416.jpg",
@@ -7264,7 +7264,7 @@
     "published_at": "2026-11-12",
     "start_at": "2026-12-12",
     "end_at": null,
-    "place_id": null,
+    "place_id": "keio-plaza-hotel",
     "source_id": "prtimes-nishishinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000110.000013588.html",
     "image_url": "/images/contents/425.jpg",
@@ -8167,7 +8167,7 @@
     "published_at": "2026-11-15",
     "start_at": "2026-09-01",
     "end_at": "2026-11-30",
-    "place_id": null,
+    "place_id": "hyatt-regency-tokyo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6391.html",
     "image_url": "/images/contents/475.jpg"
@@ -8425,7 +8425,7 @@
     "published_at": "2026-11-15",
     "start_at": "2026-12-09",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "marui-annex",
     "source_id": "google-news",
     "source_url": "https://collabo-cafe.com/events/collabo/yok-boku-ss-mahoaku-popup-shop-medicos-shinjuku-2026/",
     "image_url": "/images/contents/490.jpg"
@@ -8442,7 +8442,7 @@
     "published_at": "2026-11-12",
     "start_at": "2026-12-01",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "shinjuku-washington-hotel",
     "source_id": "google-news-nishishinjuku",
     "source_url": "https://dtimes.jp/post-1466465/",
     "image_url": "/images/contents/491.jpg"
@@ -8459,7 +8459,7 @@
     "published_at": "2026-11-13",
     "start_at": "2026-12-26",
     "end_at": "2026-12-26",
-    "place_id": null,
+    "place_id": "kabukicho-gekijo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/history/article_6837.html",
     "image_url": "/images/contents/492.jpg"
@@ -8476,7 +8476,7 @@
     "published_at": "2026-11-19",
     "start_at": "2026-09-01",
     "end_at": "2026-11-30",
-    "place_id": null,
+    "place_id": "hyatt-regency-tokyo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6390.html",
     "image_url": "/images/contents/493.jpg"
@@ -8802,7 +8802,7 @@
     "published_at": "2026-11-19",
     "start_at": "2026-11-20",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "cinecity-hiroba",
     "source_id": "d-kabukicho",
     "source_url": "https://www.d-kabukicho.com/events/%e6%96%b0%e5%ae%bf%e5%a4%9c%e5%b8%82%ef%bc%a0%e3%82%b7%e3%83%8d%e3%82%b7%e3%83%86%e3%82%a3%e5%ba%83%e5%a0%b4/",
     "image_url": "/images/contents/512.jpg"
@@ -9572,7 +9572,7 @@
     "published_at": "2026-11-17",
     "start_at": "2026-11-20",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "cinecity-hiroba",
     "source_id": "google-news-kabukicho",
     "source_url": "https://www.atpress.ne.jp/news/650050",
     "image_url": "/images/contents/554.jpg",
@@ -9833,7 +9833,7 @@
     "published_at": "2026-11-20",
     "start_at": "2026-11-23",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "shinjuku-tourist-info",
     "source_id": "kanko-shinjuku-news",
     "source_url": "https://www.kanko-shinjuku.jp/info/history/article_6889.html",
     "image_url": "/images/contents/569.jpg"
@@ -10262,7 +10262,7 @@
     "published_at": "2026-11-20",
     "start_at": "2026-11-26",
     "end_at": "2027-03-13",
-    "place_id": null,
+    "place_id": "korean-cultural-center",
     "source_id": "prtimes-shinjukusanchome",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000014.000141116.html",
     "image_url": "/images/contents/594.png"
@@ -10314,7 +10314,7 @@
     "published_at": "2026-11-21",
     "start_at": "2026-11-27",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "la-kagu",
     "source_id": "google-news-kagurazaka",
     "source_url": "https://www.atpress.ne.jp/news/651336",
     "image_url": "/images/contents/597.png",
@@ -10366,7 +10366,7 @@
     "published_at": "2026-11-25",
     "start_at": "2026-11-28",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "zenkokuji",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/history/article_6717.html",
     "image_url": "/images/contents/600.jpg"
@@ -10383,7 +10383,7 @@
     "published_at": "2026-11-25",
     "start_at": "2026-09-29",
     "end_at": "2027-01-11",
-    "place_id": null,
+    "place_id": "heiwakinen-museum",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6135.html",
     "image_url": null
@@ -10821,7 +10821,7 @@
     "published_at": "2026-11-25",
     "start_at": "2026-11-18",
     "end_at": "2026-12-27",
-    "place_id": null,
+    "place_id": "aizumikan",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e620865/",
     "image_url": "/images/contents/626.jpg"
@@ -10838,7 +10838,7 @@
     "published_at": "2026-11-25",
     "start_at": "2026-09-05",
     "end_at": "2026-11-29",
-    "place_id": null,
+    "place_id": "bellustar-tokyo",
     "source_id": "walkerplus-shinjuku",
     "source_url": "https://www.walkerplus.com/event/ar0313e610392/",
     "image_url": "/images/contents/627.jpg"
@@ -10910,7 +10910,7 @@
     "published_at": "2026-11-25",
     "start_at": "2026-12-01",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "hotel-gracery-shinjuku",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001258.000001368.html",
     "image_url": "/images/contents/631.jpg"
@@ -11208,7 +11208,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-09-16",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "nakamuraya-salon",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6194.html",
     "image_url": "/images/contents/648.jpg"
@@ -11225,7 +11225,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-08-05",
     "end_at": "2026-12-31",
-    "place_id": null,
+    "place_id": "wahhhp",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6168.html",
     "image_url": "/images/contents/649.jpg"
@@ -11344,7 +11344,7 @@
     "published_at": "2026-11-27",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "akagi-jinja",
     "source_id": "akagi-jinja",
     "source_url": "https://www.akagi-jinja.jp/info/form753.html",
     "image_url": "/images/contents/656.jpg"
@@ -11690,7 +11690,7 @@
     "published_at": "2026-11-26",
     "start_at": "2026-12-19",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "odakyu-ace",
     "source_id": "google-news",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000313.000063373.html",
     "image_url": "/images/contents/676.jpg"
@@ -11728,7 +11728,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-12-01",
     "end_at": null,
-    "place_id": null,
+    "place_id": "hotel-gracery-shinjuku",
     "source_id": "google-news",
     "source_url": "https://news.google.com/rss/search?q=%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
     "image_url": null
@@ -11745,7 +11745,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-11-30",
     "end_at": "2026-12-05",
-    "place_id": null,
+    "place_id": "odakyu-ace",
     "source_id": "prtimes-nishishinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000579.000035774.html",
     "image_url": "/images/contents/679.jpg"
@@ -11919,7 +11919,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-10-08",
     "end_at": "2026-12-29",
-    "place_id": null,
+    "place_id": "sekaido-shinjuku",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6612.html",
     "image_url": null
@@ -11936,7 +11936,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-10-09",
     "end_at": "2026-12-08",
-    "place_id": null,
+    "place_id": "aizu-museum",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6176.html",
     "image_url": null
@@ -11953,7 +11953,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-10-09",
     "end_at": "2026-12-04",
-    "place_id": null,
+    "place_id": "tus-modern-science-museum",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6620.html",
     "image_url": null
@@ -11970,7 +11970,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-10-09",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "soseki-sanbo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6621.html",
     "image_url": null
@@ -12333,7 +12333,7 @@
     "published_at": "2026-11-27",
     "start_at": "2026-11-30",
     "end_at": "2026-12-05",
-    "place_id": null,
+    "place_id": "odakyu-ace",
     "source_id": "daily-shinjuku",
     "source_url": "https://daily-shinjuku.tokyo/2026/11/27/shinjuku-chika-ramen-yotsuba-2/",
     "image_url": "/images/contents/713.jpg"
@@ -12645,7 +12645,7 @@
     "published_at": "2026-11-30",
     "start_at": "2026-12-05",
     "end_at": "2026-12-05",
-    "place_id": null,
+    "place_id": "tokyo-toy-museum",
     "source_id": "prtimes-yotsuya",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000122.000007920.html",
     "image_url": "/images/contents/731.jpg"
@@ -12662,7 +12662,7 @@
     "published_at": "2026-11-30",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "tokyo-toy-museum",
     "source_id": "google-news-yotsuya",
     "source_url": "https://go2senkyo.com/seijika/155931/posts/1592959",
     "image_url": null
@@ -12679,7 +12679,7 @@
     "published_at": "2026-12-02",
     "start_at": "2026-09-01",
     "end_at": "2027-01-31",
-    "place_id": null,
+    "place_id": "hyatt-regency-tokyo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6392.html",
     "image_url": "/images/contents/733.jpg"
@@ -13557,7 +13557,7 @@
     "published_at": "2026-12-02",
     "start_at": "2026-12-12",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "cocoon-tower",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000918.000011137.html",
     "image_url": "/images/contents/784.png",
@@ -13645,7 +13645,7 @@
     "published_at": "2026-12-02",
     "start_at": "2026-12-18",
     "end_at": "2026-12-18",
-    "place_id": null,
+    "place_id": "theatre-shinjuku",
     "source_id": "google-news",
     "source_url": "https://eiga.com/news/20261202/25/",
     "image_url": "/images/contents/789.jpg"
@@ -13816,7 +13816,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-12-01",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "shinjuku-prince-hotel",
     "source_id": "prtimes-kabukicho",
     "source_url": "https://prtimes.jp/main/html/rd/p/000004194.000024668.html",
     "image_url": "/images/contents/799.jpg"
@@ -13833,7 +13833,7 @@
     "published_at": "2026-12-02",
     "start_at": "2026-12-09",
     "end_at": "2026-12-15",
-    "place_id": null,
+    "place_id": "takashimaya-shinjuku",
     "source_id": "prtimes-shinjukusanchome",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000170.000048178.html",
     "image_url": "/images/contents/800.jpg"
@@ -13955,7 +13955,7 @@
     "published_at": "2026-12-07",
     "start_at": "2027-01-19",
     "end_at": "2027-01-29",
-    "place_id": null,
+    "place_id": "shinjuku-takano",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6944.html",
     "image_url": null
@@ -13972,7 +13972,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-11-25",
     "end_at": "2027-01-18",
-    "place_id": null,
+    "place_id": "meiji-park",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6946.html",
     "image_url": "/images/contents/808.webp"
@@ -13989,7 +13989,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-12-20",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "heiwakinen-museum",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6906.html",
     "image_url": null
@@ -14024,7 +14024,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-12-19",
     "end_at": "2026-12-25",
-    "place_id": null,
+    "place_id": "shinjuku-prince-hotel",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6909.html",
     "image_url": null
@@ -14041,7 +14041,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-12-31",
     "end_at": "2027-01-03",
-    "place_id": null,
+    "place_id": "bellustar-tokyo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_6930.html",
     "image_url": "/images/contents/812.jpg"
@@ -14248,7 +14248,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-12-20",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "akagi-jinja",
     "source_id": "akagi-jinja",
     "source_url": "https://www.akagi-jinja.jp/info/2026/51224.html",
     "image_url": "/images/contents/824.jpg"
@@ -14469,7 +14469,7 @@
     "published_at": "2026-12-07",
     "start_at": "2026-12-01",
     "end_at": "2027-01-31",
-    "place_id": null,
+    "place_id": "shinjuku-prince-hotel",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2040581/",
     "image_url": "/images/contents/837.jpg"
@@ -14694,7 +14694,7 @@
     "published_at": "2026-12-06",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "shinjuku-prince-hotel",
     "source_id": "google-news",
     "source_url": "https://www.oricon.co.jp/news/2497717/photo/2/",
     "image_url": "/images/contents/850.jpg"
@@ -14762,7 +14762,7 @@
     "published_at": "2026-12-04",
     "start_at": "2026-12-08",
     "end_at": "2026-12-17",
-    "place_id": null,
+    "place_id": "marui-annex",
     "source_id": "prtimes-shinjukusanchome",
     "source_url": "https://prtimes.jp/main/html/rd/p/000001200.000069812.html",
     "image_url": "/images/contents/854.jpg"
