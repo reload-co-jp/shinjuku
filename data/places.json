@@ -886,11 +886,17 @@
     "opening_hours": "10:30〜18:00(火曜休館)",
     "phone": "03-5362-7508",
     "url": "https://www.nakamuraya.co.jp/museum/",
-    "image_url": null,
+    "image_url": "/images/places/nakamuraya-salon.jpg",
     "area": "新宿三丁目",
     "source_id": "gotokyo",
     "source_url": "https://www.gotokyo.org/jp/spot/993/index.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kentin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_nakamuraya_head_store_tokyo_2014.jpg"
+    }
   },
   {
     "id": "heiwakinen-museum",
@@ -1040,11 +1046,17 @@
     "opening_hours": null,
     "phone": "03-5369-2831",
     "url": "https://www.cinemart.co.jp/theater/shinjuku/",
-    "image_url": null,
+    "image_url": "/images/places/cinemart-shinjuku.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://www.cinemart.co.jp/theater/shinjuku/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Ogiyoshisan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Bunka_Bldg_IMG_9718_R_20150126.JPG"
+    }
   },
   {
     "id": "korean-cultural-center",
@@ -1242,11 +1254,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.0101.co.jp/",
-    "image_url": null,
+    "image_url": "/images/places/marui-annex.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://www.0101.co.jp/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Braveheart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_East_Building.jpg"
+    }
   },
   {
     "id": "sekaido-shinjuku",
@@ -1398,11 +1416,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/shinjuku-wald9.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": null,
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Braveheart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_East_Building.jpg"
+    }
   },
   {
     "id": "shinjuku-musashinokan",
@@ -2479,11 +2503,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/donzoko.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20141011/106410.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Ogiyoshisan",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Donzoko_Shinjuku_Mishima_Yukio_DSCN3651_20121031.JPG"
+    }
   },
   {
     "id": "chirinbo",
@@ -2651,11 +2681,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://mitsui-shopping-park.com/urban/nakamuraya/store/600435.html",
-    "image_url": null,
+    "image_url": "/images/places/nakamuraya-manna.jpg",
     "area": "新宿駅東口",
     "source_id": null,
     "source_url": "https://mitsui-shopping-park.com/urban/nakamuraya/store/600435.html",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Kentin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_nakamuraya_head_store_tokyo_2014.jpg"
+    }
   },
   {
     "id": "ohroji",
@@ -2703,11 +2739,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.tunahachi.co.jp/",
-    "image_url": null,
+    "image_url": "/images/places/tsunahachi.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/tunahachi-souhonten",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "ShinjukuMarch",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tempura-Tsunahachi-Shinjuku-Main1.jpg"
+    }
   },
   {
     "id": "suzuya",
