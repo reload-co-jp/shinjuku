@@ -10,6 +10,7 @@ import {
   weekendPeriod,
 } from "./date"
 import type { Locale } from "./i18n-config"
+import { distanceMeters } from "./stations"
 import { PLACE_TYPES } from "./types"
 import type {
   Area,
@@ -44,6 +45,30 @@ export const localizePlace = (place: Place, _locale: Locale): Place => place
 
 export const getPlace = (id: string): Place | undefined =>
   places.find((place) => place.id === id)
+
+// 館内の施設(within がこの施設のもの)
+export const getChildPlaces = (id: string): Place[] =>
+  places.filter((place) => place.within === id)
+
+// 周辺のスポット。直線距離が近い順(同じ建物内の施設は親子リンクで別に出すため除く)
+export const getNearbyPlaces = (
+  target: Place,
+  limit = 6,
+  maxMeters = 1500
+): { place: Place; meters: number }[] =>
+  places
+    .filter(
+      (place) =>
+        place.id !== target.id &&
+        place.within !== target.id &&
+        place.id !== target.within
+    )
+    .flatMap((place) => {
+      const meters = distanceMeters(target, place)
+      return meters != null && meters <= maxMeters ? [{ place, meters }] : []
+    })
+    .sort((a, b) => a.meters - b.meters)
+    .slice(0, limit)
 
 export const getContent = (id: number): Content | undefined =>
   contents.find((content) => content.id === id)
