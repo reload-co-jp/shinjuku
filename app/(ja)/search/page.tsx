@@ -11,6 +11,7 @@ import {
 } from "@/lib/data"
 import { getDictionary, localePath } from "@/lib/i18n"
 import { normalizeSearchText } from "@/lib/search"
+import { GOURMET_PLACE_TYPES } from "@/lib/types"
 
 export const generateMetadata = async (): Promise<Metadata> => {
   const { t } = await getDictionary()
@@ -33,6 +34,7 @@ const Page: FC = async () => {
           place.name,
           ...(place.aliases ?? []),
           t.placeTypes[place.type],
+          GOURMET_PLACE_TYPES.includes(place.type) ? "グルメ 飲食店" : "",
           place.area,
           place.address,
           place.description,
