@@ -166,7 +166,7 @@ opening_hours, phone, url, image_url, area, source_id, source_url, updated_at
 - `/category/[category]/` `/area/[area]/` `/theme/[theme]/`
 - `/place/` `/place/type/[type]/` `/place/[id]/` 施設
 - `/content/[id]/` 記事
-- `/search/` サイト内検索
+- `/search/` サイト内検索(スポット・施設と記事。名称・別名・住所・説明文を空白区切りAND・全角半角同一視で照合)
 - `/sitemap.xml` `/news-sitemap.xml` `/robots.txt`
 
 ## 7. コマンド

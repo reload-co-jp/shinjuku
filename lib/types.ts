@@ -114,6 +114,7 @@ export const PLACE_TYPES = {
   shrine: "神社",
   temple: "寺院",
   public_facility: "公共施設",
+  hotel: "ホテル",
   tourist_spot: "観光スポット",
   restaurant: "飲食店",
   other: "その他",

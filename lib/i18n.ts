@@ -71,11 +71,13 @@ const ja = {
   },
   search: {
     label: "サイト内検索",
-    placeholder: "記事を検索",
+    placeholder: "記事・スポットを検索",
     submit: "検索",
     title: "検索結果",
     count: "{n}件",
-    empty: "該当する記事はありません。",
+    empty: "該当する記事・スポットはありません。",
+    places: "スポット・施設",
+    contents: "記事",
   },
   interstitial: { label: "広告", close: "閉じる", top: "トップへ" },
   footer: {

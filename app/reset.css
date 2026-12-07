@@ -1176,3 +1176,55 @@ a {
 .gantt__legend [data-category="illumination"]::before {
   background: #7a4f86;
 }
+
+/* ---------- Search ---------- */
+.search-group {
+  margin: 2rem 0 0;
+}
+.search-group__title {
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-size: 1.05rem;
+  margin: 0 0 1rem;
+  padding: 0 0 0.5rem;
+}
+.search-group__count {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+  margin-left: 0.6rem;
+}
+.search-places {
+  background: var(--border);
+  display: grid;
+  gap: 1px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.search-place {
+  background: var(--surface);
+  padding: 1.25rem 1.5rem;
+}
+.search-place__meta {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+.search-place__name {
+  font-size: 1.02rem;
+  margin: 0.4rem 0;
+}
+.search-place__name a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.search-place__description {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  margin: 0;
+}
+.search-place__count {
+  color: var(--accent);
+  font-size: 0.75rem;
+  margin: 0.5rem 0 0;
+}

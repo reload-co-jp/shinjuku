@@ -30,6 +30,7 @@ const SCHEMA_TYPES: Record<PlaceType, string> = {
   shrine: "PlaceOfWorship",
   temple: "BuddhistTemple",
   public_facility: "CivicStructure",
+  hotel: "Hotel",
   tourist_spot: "TouristAttraction",
   restaurant: "Restaurant",
   other: "Place",
