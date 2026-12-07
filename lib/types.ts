@@ -116,11 +116,24 @@ export const PLACE_TYPES = {
   public_facility: "公共施設",
   hotel: "ホテル",
   tourist_spot: "観光スポット",
-  restaurant: "飲食店",
+  restaurant: "レストラン・食堂",
+  ramen: "ラーメン",
+  izakaya: "居酒屋・酒場",
+  cafe: "カフェ・喫茶店",
+  yokocho: "横丁・飲み屋街",
   other: "その他",
 } as const
 
 export type PlaceType = keyof typeof PLACE_TYPES
+
+// 飲食店系の種別(検索で「グルメ」「飲食店」でも引けるようにする)
+export const GOURMET_PLACE_TYPES: readonly PlaceType[] = [
+  "restaurant",
+  "ramen",
+  "izakaya",
+  "cafe",
+  "yokocho",
+]
 
 export type ImageCredit = {
   author: string
