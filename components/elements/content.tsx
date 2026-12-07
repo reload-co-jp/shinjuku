@@ -3,7 +3,12 @@ import Link from "next/link"
 import { FC, Fragment, ReactNode } from "react"
 import { InArticleAd } from "@/components/elements/ad"
 import { imageWidth, isLargeImage } from "@/lib/image-size"
-import { getPlace, localizeContent, localizePlace } from "@/lib/data"
+import {
+  getPlace,
+  getPlaceImage,
+  localizeContent,
+  localizePlace,
+} from "@/lib/data"
 import { addDays, formatDate, formatShortDate, jstDateString } from "@/lib/date"
 import { DICTIONARIES, getDictionary, Locale, localePath } from "@/lib/i18n"
 import { Content } from "@/lib/types"
@@ -98,7 +103,7 @@ export const Media: FC<{
   children?: ReactNode
 }> = ({ content: original, locale, sizes, className, priority, children }) => {
   const { content, place } = localized(original, locale)
-  const image = content.image_url ?? place?.image_url
+  const image = content.image_url ?? (place && getPlaceImage(place)?.url)
   const small = !!image && imageWidth(image) < 400
   return (
     <div

@@ -96,7 +96,8 @@ const ja = {
     description:
       "新宿ライブの施設・スポットページで使用している写真の作者・ライセンス・出典の一覧です。",
     lead: "施設・スポットの写真は Wikimedia Commons などで自由ライセンスのもと公開されている作品を、各ライセンスの条件に従って使用しています。",
-    photo: (author: string, license: string) => `写真: ${author}（${license}）`,
+    photo: (author: string, license: string, subject?: string) =>
+      `写真${subject ? `（${subject}）` : ""}: ${author}（${license}）`,
     source: "出典",
     license: "ライセンス",
   },

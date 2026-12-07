@@ -129,11 +129,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://www.sumitomo-sankakuhiroba.jp/",
-    "image_url": null,
+    "image_url": "/images/places/sumitomo-sankaku.jpg",
     "area": "西新宿",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-vi-140/article_5396.html",
-    "updated_at": "2026-11-04"
+    "updated_at": "2026-11-04",
+    "image_credit": {
+      "author": "Robert Baum",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Sumitomo_Building_2011_12.jpg"
+    }
   },
   {
     "id": "shinjuku-park-tower",
@@ -372,11 +378,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://store.kinokuniya.co.jp/store/shinjuku-main-store/",
-    "image_url": null,
+    "image_url": "/images/places/kinokuniya-shinjuku.jpg",
     "area": "新宿三丁目",
     "source_id": "kinokuniya",
     "source_url": "https://store.kinokuniya.co.jp/event/",
-    "updated_at": "2026-12-03"
+    "updated_at": "2026-12-03",
+    "image_credit": {
+      "author": "Lover of Romance",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku_KINOKUNIYA_COMPANY.jpg"
+    }
   },
   {
     "id": "kinokuniya-southern-theater",
@@ -1094,11 +1106,17 @@
     "opening_hours": null,
     "phone": null,
     "url": "https://shinjuku-omoide.com/",
-    "image_url": null,
+    "image_url": "/images/places/omoide-yokocho.jpg",
     "area": "新宿駅西口",
     "source_id": null,
     "source_url": "https://shinjuku-omoide.com/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shinjuku-West_Omoide-Yokocho.jpg"
+    }
   },
   {
     "id": "cinecity-hiroba",
@@ -2514,11 +2532,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/berg.jpg",
     "area": "新宿駅東口",
     "source_id": null,
     "source_url": "https://gurunavi.com/ja/g030072/rev/rst",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "sun_summer",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beer_and_nibblies_at_BERG,_Shinjuku.jpg"
+    }
   },
   {
     "id": "tajimaya",
@@ -2568,11 +2592,17 @@
     "opening_hours": null,
     "phone": null,
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/lambre.jpg",
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://san-tatsu.jp/collects/189154/",
-    "updated_at": "2026-12-07"
+    "updated_at": "2026-12-07",
+    "image_credit": {
+      "author": "Eugene Ormandy",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cafe_Ramble.jpg"
+    }
   },
   {
     "id": "edinburgh",

@@ -42,13 +42,15 @@ export const stripHtml = (html) =>
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
 
 const fetchWithRetry = async (url) => {
-  for (let attempt = 0; attempt < 5; attempt++) {
+  for (let attempt = 0; attempt < 8; attempt++) {
     const res = await fetch(url, { headers: { "User-Agent": USER_AGENT } })
     if (res.ok) return res
     if (res.status !== 429 && res.status < 500) {
       throw new Error(`${res.status} ${url}`)
     }
-    await sleep(10000 * (attempt + 1))
+    // 429 は Retry-After があれば従う。なければ待ち時間を延ばしながら再試行
+    const retryAfter = Number(res.headers.get("retry-after"))
+    await sleep(retryAfter > 0 ? retryAfter * 1000 : 15000 * (attempt + 1))
   }
   throw new Error(`retry limit ${url}`)
 }
@@ -113,7 +115,10 @@ const main = async () => {
     )
     place.image_url = `/images/places/${filename}`
     place.image_credit = {
-      author: stripHtml(meta.Artist?.value) || info.user || "不明",
+      author:
+        stripHtml(meta.Artist?.value) ||
+        info.user?.replace(/~commonswiki$/, "") ||
+        "不明",
       license,
       license_url: meta.LicenseUrl?.value ?? null,
       source_url: info.descriptionurl,

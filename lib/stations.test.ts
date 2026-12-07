@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest"
-import { getChildPlaces, getNearbyPlaces, getPlace } from "./data"
+import {
+  getChildPlaces,
+  getNearbyPlaces,
+  getPlace,
+  getPlaceImage,
+} from "./data"
 import { distanceMeters, nearestStations, walkMinutes } from "./stations"
 
 describe("stations", () => {
@@ -44,5 +49,22 @@ describe("周辺・館内の施設", () => {
   it("getChildPlaces は within で親を指す施設を返す", () => {
     const ids = getChildPlaces("tokyu-kabukicho-tower").map((p) => p.id)
     expect(ids).toContain("theater-milano-za")
+  })
+})
+
+describe("施設の写真", () => {
+  it("写真のない施設は親施設の写真を使う", () => {
+    const tower = getPlace("tokyu-kabukicho-tower")!
+    const child = getPlace("theater-milano-za")!
+    expect(tower.image_url).toBeTruthy()
+    if (child.image_url) return
+    const image = getPlaceImage(child)!
+    expect(image.url).toBe(tower.image_url)
+    expect(image.of?.id).toBe("tokyu-kabukicho-tower")
+  })
+
+  it("自前の写真があれば of は付かない", () => {
+    const image = getPlaceImage(getPlace("tokyu-kabukicho-tower")!)!
+    expect(image.of).toBeUndefined()
   })
 })

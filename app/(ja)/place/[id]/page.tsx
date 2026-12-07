@@ -17,6 +17,7 @@ import {
   getChildPlaces,
   getNearbyPlaces,
   getPlace,
+  getPlaceImage,
   getPlaceContents,
   localizePlace,
   places,
@@ -65,6 +66,7 @@ export const generateMetadata = async ({
   if (!original) return {}
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
+  const image = getPlaceImage(place)
   const { ongoing, upcoming } = getPlaceContents(place.id)
   const count = ongoing.length + upcoming.length
   const title = t.place.title(
@@ -89,7 +91,7 @@ export const generateMetadata = async ({
       title,
       description,
       url: localePath(locale, path),
-      images: place.image_url ? [place.image_url] : undefined,
+      images: image ? [image.url] : undefined,
       type: "article",
     },
   }
@@ -110,6 +112,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   if (!original) notFound()
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
+  const image = getPlaceImage(place)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
   const events = [...ongoing, ...upcoming]
   const stations = nearestStations(place)
@@ -166,7 +169,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     ...(mapUrl && { hasMap: mapUrl }),
     ...(place.phone && { telephone: place.phone }),
     ...(place.url && { url: place.url }),
-    ...(place.image_url && { image: `${SITE_URL}${place.image_url}` }),
+    ...(image && { image: `${SITE_URL}${image.url}` }),
     ...(parent && {
       containedInPlace: {
         "@type": SCHEMA_TYPES[parent.type],
@@ -203,23 +206,26 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         />
       )}
       <article className="readable" style={{ margin: "0 0 2rem" }}>
-        {place.image_url && (
+        {image && (
           <Image
-            alt={t.place.imageAlt(place.name)}
+            alt={t.place.imageAlt(image.of ? image.of.name : place.name)}
             height={315}
-            src={place.image_url}
+            src={image.url}
             style={{
               aspectRatio: "800 / 315",
               height: "auto",
-              margin: place.image_credit ? 0 : "0 0 1.5rem",
+              margin: image.credit ? 0 : "0 0 1.5rem",
               objectFit: "cover",
               width: "100%",
             }}
             width={800}
           />
         )}
-        {place.image_url && place.image_credit && (
-          <ImageCreditNote credit={place.image_credit} />
+        {image?.credit && (
+          <ImageCreditNote
+            credit={image.credit}
+            subject={image.of && localizePlace(image.of, locale).name}
+          />
         )}
         <span
           style={{

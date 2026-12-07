@@ -16,6 +16,7 @@ import type {
   Area,
   Category,
   Content,
+  ImageCredit,
   Place,
   PlaceType,
   Source,
@@ -42,6 +43,33 @@ export const localizeContent = (content: Content, _locale: Locale): Content =>
   content
 
 export const localizePlace = (place: Place, _locale: Locale): Place => place
+
+export type PlaceImage = {
+  url: string
+  credit?: ImageCredit
+  // 親施設(within)の写真を使う場合の親施設
+  of?: Place
+}
+
+// 施設の写真。自前の写真がなければ親施設(横丁・ビルなど)の写真を使う
+export const getPlaceImage = (place: Place): PlaceImage | null => {
+  const seen = new Set<string>()
+  let current: Place | undefined = place
+  while (current && !seen.has(current.id)) {
+    seen.add(current.id)
+    if (current.image_url) {
+      return {
+        url: current.image_url,
+        credit: current.image_credit,
+        of: current === place ? undefined : current,
+      }
+    }
+    current = current.within
+      ? places.find((p) => p.id === current!.within)
+      : undefined
+  }
+  return null
+}
 
 export const getPlace = (id: string): Place | undefined =>
   places.find((place) => place.id === id)
