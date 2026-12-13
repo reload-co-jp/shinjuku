@@ -18,8 +18,12 @@ export const generateMetadata = async (): Promise<Metadata> => {
     metadataBase: new URL(SITE_URL),
     title: t.siteName,
     description: t.siteDescription,
-    // Google Discoverで大きい画像プレビューを許可
-    robots: { "max-image-preview": "large" },
+    // Google Discover/検索で大きい画像プレビュー・全文スニペットを許可
+    robots: {
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
     openGraph: { images: "/opengraph-image.png" },
   }
 }
@@ -68,7 +72,15 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
       className={`${sans.variable} ${display.variable}`}
       lang={HTML_LANG[locale]}
     >
-      <head />
+      <head>
+        {/* Google Discoverのフォロー・Google Newsのフィード登録用 */}
+        <link
+          href={`${SITE_URL}/feed.xml`}
+          rel="alternate"
+          title={t.siteName}
+          type="application/rss+xml"
+        />
+      </head>
       <body>
         {GA_ID && (
           <>
