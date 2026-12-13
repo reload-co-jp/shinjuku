@@ -17,3 +17,21 @@ export const postalAddress = (address: string) => {
     streetAddress: match ? match[3] || address : address,
   }
 }
+
+// 日付(YYYY-MM-DD)をJSTのISO 8601日時にする。Google News/Discoverはタイムゾーン付きを推奨
+export const jstDateTime = (date: string): string =>
+  /^\d{4}-\d{2}-\d{2}$/.test(date) ? `${date}T00:00:00+09:00` : date
+
+// XMLの特殊文字をエスケープする(サイトマップ・RSS用)
+export const escapeXml = (s: string): string =>
+  s.replace(
+    /[<>&'"]/g,
+    (c) =>
+      ({
+        "<": "&lt;",
+        ">": "&gt;",
+        "&": "&amp;",
+        "'": "&apos;",
+        '"': "&quot;",
+      })[c]!
+  )

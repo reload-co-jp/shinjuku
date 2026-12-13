@@ -28,7 +28,7 @@ import {
 } from "@/lib/data"
 import { formatDate } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
-import { postalAddress, SITE_URL } from "@/lib/json-ld"
+import { jstDateTime, postalAddress, SITE_URL } from "@/lib/json-ld"
 import { EVENT_CATEGORIES } from "@/lib/types"
 
 export const generateStaticParams = () =>
@@ -71,8 +71,11 @@ export const generateMetadata = async ({
       title,
       description: content.summary,
       url: localePath(locale, path),
-      images: content.image_url ? [content.image_url] : undefined,
+      // 画像がない記事もDiscoverのカードに出るようサイト共通画像を使う
+      images: content.image_url ?? "/opengraph-image.png",
       type: "article",
+      publishedTime: jstDateTime(content.published_at),
+      section: t.categories[content.category],
     },
   }
 }
@@ -127,6 +130,18 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     name: t.footer.operatorName,
     url: "https://reload.co.jp/",
   }
+  const publisher = {
+    "@type": "NewsMediaOrganization",
+    name: t.siteName,
+    url: `${SITE_URL}/`,
+    logo: {
+      "@type": "ImageObject",
+      url: `${SITE_URL}/opengraph-image.png`,
+      width: 1200,
+      height: 630,
+    },
+    parentOrganization: operator,
+  }
   // ページ上に表示している情報のみ構造化データに含める（座標は地図として表示）
   // Event は location 必須のため、場所不明なら NewsArticle として出す
   const jsonLd =
@@ -160,7 +175,8 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           "@type": "NewsArticle",
           headline: content.title,
           description: content.summary,
-          datePublished: content.published_at,
+          datePublished: jstDateTime(content.published_at),
+          dateModified: jstDateTime(content.published_at),
           articleSection: t.categories[content.category],
           ...(content.image_url && {
             image: `${SITE_URL}${content.image_url}`,
@@ -169,9 +185,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             isBasedOn: source.url,
           }),
           mainEntityOfPage: url,
-          // Google News/トップニュース向け。運営会社を著者・発行者とする
+          // Google News/トップニュース向け。運営会社を著者、媒体を発行者とする
           author: operator,
-          publisher: operator,
+          publisher,
         }
   return (
     <>
