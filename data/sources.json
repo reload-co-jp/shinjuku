@@ -468,5 +468,21 @@
     "url": "https://news.google.com/rss/search?q=%E5%9B%9B%E8%B0%B7%20%E6%96%B0%E5%AE%BF%E5%8C%BA&hl=ja&gl=JP&ceid=JP:ja",
     "source_type": "web_media",
     "priority": 4
+  },
+  {
+    "id": "shinjuku-omoide",
+    "name": "新宿西口 思い出横丁",
+    "url": "https://shinjuku-omoide.com/",
+    "source_type": "official",
+    "priority": 2,
+    "crawl": false
+  },
+  {
+    "id": "mashup-kabukicho",
+    "name": "MASH UP! KABUKICHO",
+    "url": "https://mashup-kabukicho.com/",
+    "source_type": "web_media",
+    "priority": 4,
+    "crawl": false
   }
 ]
