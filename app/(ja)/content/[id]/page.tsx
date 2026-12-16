@@ -1,12 +1,13 @@
 import DOMPurify from "isomorphic-dompurify"
 import { marked } from "marked"
 import { Metadata } from "next"
-import Image from "next/image"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
 import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
+import { ImageCreditNote } from "@/components/elements/image-credit"
+import { ZoomableImage } from "@/components/elements/image-viewer"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   AreaLabel,
@@ -21,6 +22,7 @@ import {
   contents,
   getContent,
   getPlace,
+  getPlaceImage,
   getRelatedContents,
   getSource,
   isEnded,
@@ -102,6 +104,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     jaPlace?.latitude != null && jaPlace.longitude != null
       ? { latitude: jaPlace.latitude, longitude: jaPlace.longitude }
       : undefined
+  // 画像なしの記事はスポット(なければ親施設)の写真を表示する
+  const placeImage =
+    !content.image_url && jaPlace ? getPlaceImage(jaPlace) : null
   const bodyHtml = DOMPurify.sanitize(
     // 本文先頭の見出しがタイトルと同じならh1と重複するため除く
     marked.parse(
@@ -195,7 +200,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       <article className="readable">
         <JsonLd data={jsonLd} />
         {content.image_url && (
-          <Image
+          <ZoomableImage
             alt={contentImageAlt(content, locale)}
             height={315}
             src={content.image_url}
@@ -207,6 +212,27 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               width: "100%",
             }}
             width={800}
+          />
+        )}
+        {placeImage && (
+          <ZoomableImage
+            alt={t.place.imageAlt(placeImage.of?.name ?? jaPlace!.name)}
+            height={315}
+            src={placeImage.url}
+            style={{
+              aspectRatio: "800 / 315",
+              height: "auto",
+              margin: placeImage.credit ? 0 : "0 0 1.5rem",
+              objectFit: "cover",
+              width: "100%",
+            }}
+            width={800}
+          />
+        )}
+        {placeImage?.credit && (
+          <ImageCreditNote
+            credit={placeImage.credit}
+            subject={placeImage.of?.name}
           />
         )}
         <CategoryLabel category={content.category} locale={locale} />{" "}

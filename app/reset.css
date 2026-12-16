@@ -1314,6 +1314,38 @@ a {
 .image-credit a {
   color: var(--muted);
 }
+.image-viewer__trigger {
+  background: none;
+  border: 0;
+  cursor: zoom-in;
+  display: block;
+  padding: 0;
+  width: 100%;
+}
+.image-viewer {
+  background: none;
+  border: 0;
+  cursor: zoom-out;
+  max-height: 100vh;
+  max-width: 100vw;
+  padding: 0;
+}
+.image-viewer::backdrop {
+  background: rgb(0 0 0 / 0.85);
+}
+.image-viewer button {
+  background: none;
+  border: 0;
+  cursor: zoom-out;
+  display: block;
+  padding: 0;
+}
+.image-viewer img {
+  display: block;
+  max-height: 95vh;
+  max-width: 95vw;
+  object-fit: contain;
+}
 .nearby-list .image-credit {
   margin: 0;
 }
