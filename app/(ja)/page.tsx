@@ -1,6 +1,7 @@
 import { Metadata } from "next"
 import { FC } from "react"
 import { JsonLd, LinkList } from "@/components/elements/breadcrumbs"
+import Image from "next/image"
 import Link from "next/link"
 import {
   ContentList,
@@ -80,17 +81,14 @@ const Page: FC = async () => {
       />
       <div className="lead">
         <section className="hero">
-          <svg
-            aria-hidden="true"
-            className="hero__skyline"
-            preserveAspectRatio="none"
-            viewBox="0 0 400 200"
-          >
-            <path
-              d="M0 200V120h22V90h18v30h14V60h26v140h6V40h30v160h8V100h20V70h12v130h10V20l14-12 14 12v180h8V110h24v90h10V50h28v150h8V130h18V80h22v120h12V95h20v105h18V60h28v140z"
-              fill="currentColor"
-            />
-          </svg>
+          <Image
+            alt=""
+            className="hero__image"
+            fill
+            priority
+            sizes="100vw"
+            src="/images/hero.jpg"
+          />
           <p aria-hidden="true" className="hero__mark">
             SHINJUKU
           </p>

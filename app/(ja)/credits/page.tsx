@@ -24,6 +24,18 @@ const Page: FC = async () => {
       <Breadcrumbs items={[{ name: t.credits.heading, href: "/credits/" }]} />
       <Section description={t.credits.lead} level={1} title={t.credits.heading}>
         <ul className="nearby-list">
+          <li>
+            <Link href={localePath(locale, "/")}>トップページ</Link>
+            <ImageCreditNote
+              credit={{
+                author: "一颯 山地",
+                license: "Unsplash License",
+                license_url: "https://unsplash.com/ja/license",
+                source_url:
+                  "https://unsplash.com/ja/%E5%86%99%E7%9C%9F/%E3%83%8D%E3%82%AA%E3%83%B3%E3%82%84%E4%BA%A4%E9%80%9A%E9%81%93%E3%81%8C%E5%BA%83%E3%81%8C%E3%82%8B%E6%B4%BB%E6%B0%97%E3%81%82%E3%82%8B%E8%A1%97%E4%B8%A6%E3%81%BF-TAKDYTpd_TE?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText",
+              }}
+            />
+          </li>
           {credited.map((place) => (
             <li key={place.id}>
               <Link href={localePath(locale, `/place/${place.id}/`)}>

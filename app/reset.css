@@ -20,6 +20,19 @@
   --live: #0b7a5a;
   --neon: #ff2d7a;
   --neon-2: #29d3e6;
+  --night: #0d0e12;
+  /* 新宿駅に乗り入れる路線のラインカラー(JR山手・中央・埼京/丸ノ内/都営新宿・大江戸/小田急/京王) */
+  --lines: linear-gradient(
+    90deg,
+    #9acd32 0 12.5%,
+    #f15a22 0 25%,
+    #00ac9a 0 37.5%,
+    #f62e36 0 50%,
+    #6cbb5a 0 62.5%,
+    #b6007a 0 75%,
+    #0d82c7 0 87.5%,
+    #dd0077 0
+  );
 
   --font-sans:
     "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic",
@@ -114,7 +127,7 @@ a {
 /* ---------- Logo ---------- */
 
 .logo {
-  color: var(--ink);
+  color: inherit;
   display: block;
   height: auto;
   overflow: visible;
@@ -137,17 +150,23 @@ a {
   fill: var(--accent);
 }
 .site-logo {
-  color: var(--ink);
+  color: inherit;
   display: block;
   text-decoration: none;
 }
 
 /* ---------- Header (masthead) ---------- */
 
+/* 夜の新宿: 墨地に白抜き、下端に乗り入れ路線のラインカラー */
 .site-header {
-  background: var(--paper);
-  border-bottom: 4px solid var(--ink);
-  box-shadow: 0 4px 0 var(--accent);
+  background: var(--night);
+  border-bottom: 6px solid;
+  border-image: var(--lines) 1;
+  color: var(--paper);
+}
+.site-header .logo__accent {
+  filter: drop-shadow(0 0 6px var(--neon));
+  fill: var(--neon);
 }
 .masthead {
   align-items: center;
@@ -163,7 +182,7 @@ a {
   display: none;
 }
 .masthead__bar {
-  border-top: 1px solid var(--ink);
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
   display: grid;
   gap: 0.6rem;
   padding-block: 0.7rem;
@@ -176,14 +195,15 @@ a {
   padding: 0;
 }
 .site-nav a {
-  color: var(--ink);
+  color: var(--paper);
   font-size: 0.82rem;
   font-weight: 600;
   text-decoration: none;
   transition: color var(--ease);
 }
 .site-nav a:hover {
-  color: var(--accent);
+  color: var(--neon);
+  text-shadow: 0 0 10px rgba(255, 45, 122, 0.7);
 }
 
 .search {
@@ -192,10 +212,10 @@ a {
 }
 .search__input {
   appearance: none;
-  background: var(--surface);
-  border: 1px solid var(--sand);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 0;
-  color: var(--ink);
+  color: var(--paper);
   flex: 1;
   font: inherit;
   font-size: 0.85rem;
@@ -203,12 +223,12 @@ a {
   padding: 0.45rem 0.75rem;
 }
 .search__input:focus {
-  border-color: var(--ink);
+  border-color: var(--neon-2);
   outline: none;
 }
 .search__button {
-  background: var(--ink);
-  border: 1px solid var(--ink);
+  background: var(--accent);
+  border: 1px solid var(--accent);
   color: var(--paper);
   cursor: pointer;
   font: inherit;
@@ -219,8 +239,8 @@ a {
   transition: background var(--ease);
 }
 .search__button:hover {
-  background: var(--accent);
-  border-color: var(--accent);
+  background: var(--neon);
+  border-color: var(--neon);
 }
 
 @media (min-width: 960px) {
@@ -229,7 +249,7 @@ a {
     padding-block: 1.6rem 1.2rem;
   }
   .masthead__tagline {
-    color: var(--muted);
+    color: var(--sand);
     display: block;
     grid-column: 2;
     grid-row: 1;
@@ -249,7 +269,9 @@ a {
 /* ---------- Footer ---------- */
 
 .site-footer {
-  background: var(--ink);
+  background: var(--night);
+  border-top: 6px solid;
+  border-image: var(--lines) 1;
   color: var(--sand);
   font-size: 0.8rem;
   padding: 3.5rem 0 2rem;
@@ -386,30 +408,20 @@ a {
   padding: clamp(1.5rem, 5vw, 3.5rem);
   position: relative;
 }
-/* 高層ビル群のシルエット(装飾) */
+/* 下端を沈めて文字の可読性を確保 */
 .hero::before {
   background:
-    linear-gradient(to top, rgba(21, 22, 26, 0.9), transparent 55%),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.06) 0 2px,
-      transparent 2px 22px
-    );
+    linear-gradient(to top, rgba(13, 14, 18, 0.9), transparent 55%),
+    rgba(0, 0, 0, 0.45);
   content: "";
   inset: 0;
   position: absolute;
   z-index: 1;
 }
-.hero__skyline {
-  bottom: 0;
-  color: rgba(255, 255, 255, 0.1);
-  height: 70%;
-  left: 0;
-  position: absolute;
-  width: 100%;
-  z-index: 1;
+.hero__image {
+  object-fit: cover;
 }
-.hero > :not(.hero__skyline) {
+.hero > :not(.hero__image) {
   position: relative;
   z-index: 2;
 }
@@ -443,8 +455,7 @@ a {
   flex-wrap: wrap;
   gap: 0.75rem;
   margin-top: 2rem;
-}
-.lead > .feature {
+}.lead > .feature {
   padding-inline: var(--gutter);
 }
 @media (min-width: 960px) {
@@ -516,14 +527,25 @@ a {
 .band > .section {
   margin-bottom: 0;
 }
+/* 駅の案内サイン風: 墨の罫線の左端にネオンの帯 */
 .section__head {
   align-items: end;
   border-top: 4px solid var(--ink);
+  position: relative;
   column-gap: 1.5rem;
   display: grid;
   grid-template-columns: 1fr auto;
   margin-bottom: clamp(1.5rem, 3vw, 2.25rem);
   padding-top: 1rem;
+}
+.section__head::before {
+  background: var(--accent);
+  content: "";
+  height: 4px;
+  left: 0;
+  position: absolute;
+  top: -4px;
+  width: 3.5rem;
 }
 .section__head > :not(.more) {
   grid-column: 1;
@@ -980,8 +1002,11 @@ a {
     color var(--ease);
 }
 .pill:hover {
-  background: var(--ink);
-  border-color: var(--ink);
+  background: var(--night);
+  border-color: var(--night);
+  box-shadow:
+    0 0 0 1px var(--neon),
+    0 0 12px rgba(255, 45, 122, 0.45);
   color: var(--paper);
 }
 
