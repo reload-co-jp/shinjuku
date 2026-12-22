@@ -78,6 +78,11 @@ URL: https://shinjuku.reload.co.jp
 - @Press
 - Daily Shinjuku: https://daily-shinjuku.tokyo/
 
+### 新規オープン
+
+- Google ニュース RSS: 新宿・歌舞伎町・新大久保・高田馬場・神楽坂・四谷 × オープン・開業・新店・出店・1号店(直近7日)
+- 開店閉店.com「新宿」検索: https://kaiten-heiten.com/?s=%E6%96%B0%E5%AE%BF
+
 ### イベントプラットフォーム・グルメ
 
 - 新宿イベント情報: https://www.shinjukuevent.com/

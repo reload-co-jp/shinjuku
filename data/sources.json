@@ -365,6 +365,20 @@
     "priority": 4
   },
   {
+    "id": "google-news-newopen",
+    "name": "Google ニュース(新宿区 新規オープン)",
+    "url": "https://news.google.com/rss/search?q=%28%E6%96%B0%E5%AE%BF%20OR%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20OR%20%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%20OR%20%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%20OR%20%E7%A5%9E%E6%A5%BD%E5%9D%82%20OR%20%E5%9B%9B%E8%B0%B7%29%20%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E6%A5%AD%20OR%20%E6%96%B0%E5%BA%97%20OR%20%E5%87%BA%E5%BA%97%20OR%201%E5%8F%B7%E5%BA%97%29%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "kaiten-heiten-shinjuku",
+    "name": "開店閉店.com(新宿)",
+    "url": "https://kaiten-heiten.com/?s=%E6%96%B0%E5%AE%BF",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
     "id": "prtimes-shinjuku",
     "name": "PR TIMES「新宿」検索",
     "url": "https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=%E6%96%B0%E5%AE%BF",
