@@ -15,14 +15,6 @@
     "priority": 2
   },
   {
-    "id": "env-shinjukugyoen",
-    "name": "環境省 新宿御苑",
-    "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/",
-    "source_type": "government",
-    "priority": 1,
-    "crawl": false
-  },
-  {
     "id": "gotokyo",
     "name": "GO TOKYO（東京の観光公式サイト）",
     "url": "https://www.gotokyo.org/jp/",
@@ -50,7 +42,8 @@
     "name": "新宿歌舞伎町春画展",
     "url": "https://www.smappa.net/shunga/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "shinjukuevent",
@@ -106,13 +99,6 @@
     "priority": 1
   },
   {
-    "id": "shinjuku-gyoen-news",
-    "name": "新宿御苑 お知らせ",
-    "url": "https://policies.env.go.jp/national-garden/shinjukugyoen/news/",
-    "source_type": "government",
-    "priority": 1
-  },
-  {
     "id": "tokyo-projection-mapping",
     "name": "TOKYO Night & Light(都庁プロジェクションマッピング)",
     "url": "https://tokyoprojectionmappingproject.jp/",
@@ -138,7 +124,8 @@
     "name": "花園神社",
     "url": "http://hanazono-jinja.or.jp/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "juniso-kumano",
@@ -187,14 +174,16 @@
     "name": "東京オペラシティ コンサートカレンダー",
     "url": "https://www.operacity.jp/concert/calendar/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "smt-shinjuku",
     "name": "新宿ピカデリー",
     "url": "https://www.smt-cinema.com/site/shinjuku/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "sompo-museum-schedule",
@@ -213,7 +202,7 @@
   {
     "id": "yayoi-kusama-museum",
     "name": "草間彌生美術館",
-    "url": "https://yayoikusamamuseum.jp/",
+    "url": "https://yayoikusamamuseum.jp/exhibition/current/",
     "source_type": "official",
     "priority": 2
   },
@@ -221,6 +210,34 @@
     "id": "enpaku",
     "name": "早稲田大学演劇博物館",
     "url": "https://enpaku.w.waseda.jp/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "soseki-museum",
+    "name": "新宿区立漱石山房記念館",
+    "url": "https://soseki-museum.jp/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "bunka-center-shusai",
+    "name": "新宿文化センター 主催公演",
+    "url": "https://www.regasu-shinjuku.or.jp/bunka-center/shusai/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "regasu-event",
+    "name": "新宿未来創造財団(レガス新宿) イベント情報",
+    "url": "https://www.regasu-shinjuku.or.jp/?page_id=189596",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "theatre-shinjuku",
+    "name": "テアトル新宿",
+    "url": "https://ttcg.jp/theatre_shinjuku/",
     "source_type": "official",
     "priority": 2
   },
@@ -257,7 +274,8 @@
     "name": "伊勢丹新宿店",
     "url": "https://www.mistore.jp/store/shinjuku.html",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "takashimaya-shinjuku",
@@ -306,21 +324,16 @@
     "name": "新宿マルイ 本館",
     "url": "https://www.0101.co.jp/003/",
     "source_type": "official",
-    "priority": 2
-  },
-  {
-    "id": "kagurazaka",
-    "name": "神楽坂通り商店会",
-    "url": "https://www.kagurazaka.in/",
-    "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "crawl": false
   },
   {
     "id": "waseda-news",
     "name": "早稲田大学 ニュース",
     "url": "https://www.waseda.jp/top/news",
     "source_type": "official",
-    "priority": 3
+    "priority": 3,
+    "crawl": false
   },
   {
     "id": "walkerplus-shinjuku",
@@ -341,14 +354,8 @@
     "name": "食べログ 新宿・代々木・大久保",
     "url": "https://tabelog.com/tokyo/A1304/",
     "source_type": "gourmet_site",
-    "priority": 5
-  },
-  {
-    "id": "shinjukunews",
-    "name": "新宿ニュースBlog",
-    "url": "https://shinjukunews.com/",
-    "source_type": "web_media",
-    "priority": 4
+    "priority": 5,
+    "crawl": false
   },
   {
     "id": "daily-shinjuku",
