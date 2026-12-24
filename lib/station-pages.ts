@@ -18,6 +18,7 @@ const STATION_SLUGS: Record<string, string> = {
   新大久保: "shin-okubo",
   高田馬場: "takadanobaba",
   早稲田: "waseda",
+  西早稲田: "nishi-waseda",
   神楽坂: "kagurazaka",
 }
 

@@ -74,7 +74,7 @@ export const GUIDES: Guide[] = [
     description:
       "新宿で昼飲みできる居酒屋・立ち飲み・酒場を紹介。朝から営業する店や14時までに開く店を、営業時間・定休日・名物とあわせて一覧で比較できます。",
     lead: "14時までに開く居酒屋・酒場を集めました。土日祝だけ昼から営業する店も含むため、曜日ごとの営業時間をご確認ください。",
-    // BERG は営業時間の登録がないが、7時からビールを出すことを説明文に記載している
+    // BERG は種別がカフェで営業時間の登録もないが、7時から開くビアカフェ
     filter: (place) =>
       place.id === "berg" || (place.type === "izakaya" && opensByDay(place)),
     hours: true,
@@ -86,9 +86,7 @@ export const GUIDES: Guide[] = [
     description:
       "新宿で深夜1時以降も営業する居酒屋・ラーメン店・喫茶店を紹介。朝まで開いている店や24時間営業の店を、営業時間・定休日とあわせて一覧で比較できます。",
     lead: "深夜1時以降まで営業する店を集めました。ラストオーダーは閉店より早い場合があります。",
-    // エジンバラは営業時間の登録がないが、24時間営業であることを説明文に記載している
-    filter: (place) =>
-      place.id === "edinburgh" || (isGourmet(place) && opensLate(place)),
+    filter: (place) => isGourmet(place) && opensLate(place),
     hours: true,
   },
   {

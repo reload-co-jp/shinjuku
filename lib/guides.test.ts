@@ -29,13 +29,13 @@ describe("guides", () => {
 
   it("個別に指定した施設が存在する", () => {
     expect(getPlace("berg")?.description).toContain("朝7時")
-    expect(getPlace("edinburgh")?.description).toContain("24時間営業")
   })
 
   it("営業時間で昼飲み・深夜営業を分ける", () => {
     expect(ids("hirunomi")).toContain("banpaiya-omoide")
     expect(ids("hirunomi")).not.toContain("aburi-shimizu-omoide")
     expect(ids("late-night")).toContain("aburi-shimizu-omoide")
+    expect(ids("late-night")).toContain("edinburgh")
     expect(ids("late-night")).not.toContain("banpaiya-omoide")
   })
 
