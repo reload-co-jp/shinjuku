@@ -26,7 +26,7 @@ import {
   getPlaceImage,
   getRelatedContents,
   getSource,
-  isEnded,
+  isConfirmedEnded,
   isTranslated,
 } from "@/lib/data"
 import { formatDate } from "@/lib/date"
@@ -130,7 +130,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     { name: content.title, href: `/content/${content.id}/` },
   ]
   const related = getRelatedContents(content)
-  const ended = content.start_at !== null && isEnded(content)
+  const ended = isConfirmedEnded(content)
   const operator = {
     "@type": "Organization",
     name: t.footer.operatorName,
