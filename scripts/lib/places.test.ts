@@ -61,6 +61,12 @@ describe("places", () => {
     expect(matchPlaceId(places, null)).toBeNull()
   })
 
+  it("店名の「油そば」などは周辺表記とみなさない", () => {
+    const shops = [{ id: "kirinji", name: "大阪油そば きりん寺" }]
+    expect(matchPlaceId(shops, "大阪油そば きりん寺")).toBe("kirinji")
+    expect(matchPlaceId(places, "伊勢丹新宿店そばの広場")).toBeNull()
+  })
+
   it("本文の会場行から施設を引く", () => {
     const body =
       "導入\n\n## 開催概要\n\n- 期間:12月1日\n- **会場**:Zepp Shinjuku (TOKYO)\n"
