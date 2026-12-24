@@ -1349,3 +1349,45 @@ a {
 .nearby-list .image-credit {
   margin: 0;
 }
+
+/* ---------- Share ---------- */
+
+.share {
+  border-top: 1px solid var(--border);
+  margin: 2rem 0 0;
+  padding: 1.25rem 0 0;
+}
+.share__heading {
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+}
+.share ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+}
+.share__button {
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  text-decoration: none;
+  transition:
+    border-color var(--ease),
+    color var(--ease);
+}
+.share__button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
