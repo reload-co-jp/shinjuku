@@ -11,7 +11,7 @@ import {
 } from "./date"
 import type { Locale } from "./i18n-config"
 import { distanceMeters } from "./stations"
-import { PLACE_TYPES } from "./types"
+import { AREAS, PLACE_TYPES } from "./types"
 import type {
   Area,
   Category,
@@ -117,6 +117,23 @@ export const getContentsByCategory = (category: Category): Content[] =>
 
 export const getContentsByArea = (area: Area): Content[] =>
   sortByLatest(contents.filter((content) => content.area === area))
+
+// エリア別の新店舗ページ。オープン日(不明なら公開日)の新しい順
+export const getAreaOpenings = (area: Area): Content[] => {
+  const date = (content: Content) => content.start_at ?? content.published_at
+  return contents
+    .filter(
+      (content) => content.category === "new_opening" && content.area === area
+    )
+    .sort((a, b) => date(b).localeCompare(date(a)))
+}
+
+// 薄いページを作らないため、新店舗の記事数がしきい値以上のエリアのみ
+export const OPENING_MIN_CONTENTS = 5
+
+export const openingAreas = (Object.keys(AREAS) as Area[]).filter(
+  (area) => getAreaOpenings(area).length >= OPENING_MIN_CONTENTS
+)
 
 export const getContentsByPlace = (placeId: string): Content[] =>
   sortByLatest(contents.filter((content) => content.place_id === placeId))

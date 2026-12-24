@@ -1,9 +1,9 @@
 import { Metadata } from "next"
 import { FC } from "react"
-import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
-import { getContentsByArea } from "@/lib/data"
+import { getContentsByArea, openingAreas } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { Area, AREAS } from "@/lib/types"
 
@@ -57,6 +57,18 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
         level={1}
         title={t.area.title(name)}
       >
+        {openingAreas.includes(area) && (
+          <div style={{ marginBottom: "2rem" }}>
+            <LinkList
+              links={[
+                {
+                  name: t.opening.title(name),
+                  href: `/area/${area}/new-opening/`,
+                },
+              ]}
+            />
+          </div>
+        )}
         <ContentList contents={contents} />
       </Section>
       <EventNavigation />

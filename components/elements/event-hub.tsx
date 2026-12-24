@@ -25,6 +25,7 @@ import {
   jstDateString,
   Period,
 } from "@/lib/date"
+import { getActiveFeatures } from "@/lib/features"
 import {
   alternates,
   DICTIONARIES,
@@ -224,6 +225,20 @@ export const EventNavigation: FC<{ current?: string }> = async ({
               name: t.themes[theme].label,
               href: `/theme/${theme}/`,
             }))}
+        />
+      </Section>
+      <Section
+        eyebrow="FEATURE"
+        more={{ href: localePath(locale, "/feature/"), label: t.home.viewAll }}
+        title={t.feature.byFeature}
+      >
+        <LinkList
+          links={getActiveFeatures()
+            .map(({ slug, label }) => ({
+              name: label,
+              href: `/feature/${slug}/`,
+            }))
+            .filter(({ href }) => href !== current)}
         />
       </Section>
       <Section

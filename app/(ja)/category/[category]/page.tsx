@@ -1,9 +1,13 @@
 import { Metadata } from "next"
 import { FC } from "react"
-import { Breadcrumbs, Crumb } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, Crumb, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
-import { getCategoryCount, getContentsByCategory } from "@/lib/data"
+import {
+  getCategoryCount,
+  getContentsByCategory,
+  openingAreas,
+} from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { CATEGORIES, Category, EVENT_CATEGORIES } from "@/lib/types"
 
@@ -62,6 +66,16 @@ const Page: FC<{ params: Promise<{ category: Category }> }> = async ({
       >
         <ContentList contents={getContentsByCategory(category)} />
       </Section>
+      {category === "new_opening" && (
+        <Section eyebrow="AREAS" title={t.opening.byArea}>
+          <LinkList
+            links={openingAreas.map((area) => ({
+              name: t.opening.link(t.areas[area]),
+              href: `/area/${area}/new-opening/`,
+            }))}
+          />
+        </Section>
+      )}
       <EventNavigation />
     </>
   )

@@ -30,6 +30,7 @@ import {
   isTranslated,
 } from "@/lib/data"
 import { formatDate } from "@/lib/date"
+import { getFeaturesOfContent } from "@/lib/features"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { jstDateTime, postalAddress, SITE_URL } from "@/lib/json-ld"
 import { EVENT_CATEGORIES } from "@/lib/types"
@@ -334,6 +335,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             {t.area.link(t.areas[content.area])}
           </Link>
         </p>
+        {getFeaturesOfContent(original).map(({ slug, label }) => (
+          <p key={slug} style={{ fontSize: ".85rem", margin: ".6rem 0 0" }}>
+            <Link
+              href={localePath(locale, `/feature/${slug}/`)}
+              style={{ color: "var(--accent)" }}
+            >
+              {t.feature.link(label)}
+            </Link>
+          </p>
+        ))}
         {content.source_url && (
           <p style={{ fontSize: ".85rem", margin: ".6rem 0 0" }}>
             <a
