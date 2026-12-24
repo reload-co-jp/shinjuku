@@ -54,6 +54,7 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
     { href: "/place/", label: t.nav.places },
     { href: "/area/", label: t.nav.areas },
     { href: "/feature/", label: t.feature.heading },
+    { href: "/guide/", label: t.guide.heading },
   ].map((link) => ({ ...link, href: href(link.href) }))
   const mainLinks = [
     { href: "/today/", label: t.nav.today },

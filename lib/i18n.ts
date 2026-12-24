@@ -304,6 +304,39 @@ const ja = {
       `${updated}時点で${label}の開催中・開催予定の情報はありません。新しい情報が入り次第掲載します。`,
     link: (label: string) => `新宿の${label}特集 →`,
   },
+  guide: {
+    heading: "目的別ガイド",
+    listTitle: "新宿の目的別ガイド｜昼飲み・深夜営業・老舗・雨の日",
+    listDescription:
+      "新宿の店・スポットを目的別に紹介。昼飲みできる店、深夜営業の店、焼き鳥・もつ焼き、老舗グルメ、思い出横丁・ゴールデン街の店、雨の日の屋内スポットをまとめています。",
+    byGuide: "目的から探す",
+    count: (count: number) => `${count}件`,
+    checked: (count: number, date: string) =>
+      `掲載${count}件（情報更新日 ${date}）。営業時間・定休日は変わることがあるため、最新の情報は各店・施設にご確認ください。`,
+    hours: "営業時間・定休日の一覧",
+    shop: "店名",
+    spots: (label: string) => `${label}の紹介`,
+    link: (label: string) => `${label}のガイド`,
+  },
+  station: {
+    byStation: "駅から探す",
+    label: (name: string) => `${name}駅`,
+    // 飲食店の掲載がない駅では「グルメ」を名乗らない
+    title: (name: string, gourmet: boolean) =>
+      `${name}駅周辺のスポット${gourmet ? "・グルメ" : ""}・イベント`,
+    description: (name: string, names: string[], gourmet: boolean) =>
+      `${name}駅から徒歩約10分圏内のスポット${gourmet ? "・飲食店" : ""}・イベントを紹介。${names.join("、")}など、駅から近い順にまとめています。`,
+    lead: (name: string, lines: string, spots: number, gourmet: number) =>
+      `${name}駅（${lines}）から徒歩約10分圏内の${[
+        spots > 0 && `スポット${spots}件`,
+        gourmet > 0 && `飲食店${gourmet}件`,
+      ]
+        .filter(Boolean)
+        .join("・")}を、駅から近い順に紹介します。`,
+    spots: (name: string) => `${name}駅周辺のスポット・施設`,
+    gourmet: (name: string) => `${name}駅周辺のグルメ・飲食店`,
+    events: (name: string) => `${name}駅周辺で開催中・開催予定のイベント`,
+  },
   opening: {
     title: (area: string) => `${area}の新店舗・新規オープン情報`,
     description: (area: string, count: number) =>

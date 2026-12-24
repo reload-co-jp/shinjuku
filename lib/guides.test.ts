@@ -1,0 +1,56 @@
+import { describe, expect, it } from "vitest"
+import { getPlace } from "./data"
+import { getGuide, getGuidePlaces, GUIDES, parseHours } from "./guides"
+import {
+  getStationPlaces,
+  STATION_MIN_PLACES,
+  STATION_PAGES,
+} from "./station-pages"
+
+const ids = (slug: string) =>
+  getGuidePlaces(getGuide(slug)!).map(({ id }) => id)
+
+describe("parseHours", () => {
+  it("曜日別・翌日・24時間の表記を読み取る", () => {
+    expect(parseHours("平日16:00〜24:00、土日祝11:30〜翌1:30(無休)")).toEqual([
+      { open: 16, close: 24 },
+      { open: 11.5, close: 25.5 },
+    ])
+    expect(parseHours("24時間(無休)")).toEqual([{ open: 0, close: 48 }])
+    expect(parseHours(null)).toEqual([])
+  })
+})
+
+describe("guides", () => {
+  it("すべてのガイドに十分な件数がある", () => {
+    for (const guide of GUIDES)
+      expect(getGuidePlaces(guide).length, guide.slug).toBeGreaterThanOrEqual(8)
+  })
+
+  it("個別に指定した施設が存在する", () => {
+    expect(getPlace("berg")?.description).toContain("朝7時")
+    expect(getPlace("edinburgh")?.description).toContain("24時間営業")
+  })
+
+  it("営業時間で昼飲み・深夜営業を分ける", () => {
+    expect(ids("hirunomi")).toContain("banpaiya-omoide")
+    expect(ids("hirunomi")).not.toContain("aburi-shimizu-omoide")
+    expect(ids("late-night")).toContain("aburi-shimizu-omoide")
+    expect(ids("late-night")).not.toContain("banpaiya-omoide")
+  })
+
+  it("老舗に平成以降の創業を含めない", () => {
+    expect(ids("shinise")).toContain("tsunahachi")
+    expect(ids("shinise")).not.toContain("menya-musashi")
+  })
+})
+
+describe("station pages", () => {
+  it("徒歩圏のスポットがしきい値以上の駅のみ", () => {
+    expect(STATION_PAGES.length).toBeGreaterThan(0)
+    for (const { station } of STATION_PAGES)
+      expect(getStationPlaces(station).length).toBeGreaterThanOrEqual(
+        STATION_MIN_PLACES
+      )
+  })
+})

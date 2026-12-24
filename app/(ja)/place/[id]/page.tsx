@@ -23,8 +23,10 @@ import {
   places,
 } from "@/lib/data"
 import { formatDate, jstDateString } from "@/lib/date"
+import { getGuidesOfPlace } from "@/lib/guides"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
+import { getStationSlug } from "@/lib/station-pages"
 import { nearestStations } from "@/lib/stations"
 import { PlaceType } from "@/lib/types"
 
@@ -116,6 +118,18 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
   const events = [...ongoing, ...upcoming]
   const stations = nearestStations(place)
+  const guideLinks = [
+    ...getGuidesOfPlace(original).map(({ slug, label }) => ({
+      name: t.guide.link(label),
+      href: `/guide/${slug}/`,
+    })),
+    ...stations.flatMap(({ name }) => {
+      const slug = getStationSlug(name)
+      return slug
+        ? [{ name: t.station.label(name), href: `/station/${slug}/` }]
+        : []
+    }),
+  ]
   const nearby = getNearbyPlaces(place)
   const parent = place.within ? getPlace(place.within) : undefined
   const children = getChildPlaces(place.id)
@@ -386,6 +400,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               </li>
             ))}
           </ul>
+        </Section>
+      )}
+      {guideLinks.length > 0 && (
+        <Section title={t.guide.byGuide}>
+          <LinkList links={guideLinks} />
         </Section>
       )}
       <Section title={t.place.faq(place.name)}>
