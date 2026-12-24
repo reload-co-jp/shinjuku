@@ -14,7 +14,9 @@ import {
   placeTypes,
 } from "@/lib/data"
 import { FEATURES } from "@/lib/features"
+import { getGuidePlaces, GUIDES } from "@/lib/guides"
 import { SITE_URL } from "@/lib/json-ld"
+import { STATION_PAGES } from "@/lib/station-pages"
 import {
   AREAS,
   Area,
@@ -78,6 +80,16 @@ const pages = (): Page[] => [
       .at(-1),
   })),
   { url: "/place/", lastModified: latestUpdate(places) },
+  { url: "/guide/", lastModified: latestUpdate(places) },
+  ...GUIDES.map((guide) => ({
+    url: `/guide/${guide.slug}/`,
+    lastModified: latestUpdate(getGuidePlaces(guide)),
+  })),
+  // 周辺のイベントが毎日のビルドで変わる
+  ...STATION_PAGES.map(({ slug }) => ({
+    url: `/station/${slug}/`,
+    lastModified: buildTime,
+  })),
   ...placeTypes.map((type) => ({
     url: `/place/type/${type}/`,
     lastModified: latestUpdate(getPlacesByType(type)),

@@ -11,6 +11,7 @@ import {
   Section,
 } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
+import { GuideNavigation } from "@/components/elements/guide-links"
 import {
   getLatestContents,
   getOngoingContentsByCategory,
@@ -190,6 +191,7 @@ const Page: FC = async () => {
       </Section>
 
       <EventNavigation />
+      <GuideNavigation />
       <Section eyebrow="AREAS" title={t.home.areas}>
         <LinkList
           links={(Object.keys(AREAS) as Area[])

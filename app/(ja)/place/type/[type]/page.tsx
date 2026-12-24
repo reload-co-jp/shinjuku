@@ -3,6 +3,7 @@ import Link from "next/link"
 import { FC } from "react"
 import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
+import { GuideNavigation } from "@/components/elements/guide-links"
 import { PlaceList } from "@/components/elements/place-list"
 import { getPlacesByType, placeTypes } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
@@ -83,6 +84,7 @@ const Page: FC<{ params: Promise<{ type: PlaceType }> }> = async ({
             ))}
         </ul>
       </nav>
+      <GuideNavigation />
     </>
   )
 }

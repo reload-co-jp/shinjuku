@@ -12,8 +12,8 @@ export const normalizePlaceText = (text) =>
 const keywordsOf = (place) =>
   [place.name, ...(place.aliases ?? [])].map(normalizePlaceText).filter(Boolean)
 
-// 「〇〇近く」「〇〇周辺」は施設そのものではないため紐付けない
-const NEARBY = /近く|周辺|付近|そば/
+// 「〇〇近く」「〇〇周辺」は施設そのものではないため紐付けない(「油そば」は除く)
+const NEARBY = /近く|周辺|付近|(?<!油)そば/
 // 「、」「/」区切りで複数の会場を挙げている
 const LIST = /[、,/／]/
 

@@ -1,0 +1,34 @@
+import { FC } from "react"
+import { LinkList } from "@/components/elements/breadcrumbs"
+import { Section } from "@/components/elements/content"
+import { GUIDES } from "@/lib/guides"
+import { getDictionary } from "@/lib/i18n"
+import { STATION_PAGES } from "@/lib/station-pages"
+
+// 目的別ガイドと駅別ページへの導線
+export const GuideNavigation: FC<{ current?: string }> = async ({
+  current,
+}) => {
+  const { t } = await getDictionary()
+  const others = ({ href }: { href: string }) => href !== current
+  return (
+    <>
+      <Section eyebrow="GUIDE" title={t.guide.byGuide}>
+        <LinkList
+          links={GUIDES.map(({ slug, label }) => ({
+            name: label,
+            href: `/guide/${slug}/`,
+          })).filter(others)}
+        />
+      </Section>
+      <Section eyebrow="STATIONS" title={t.station.byStation}>
+        <LinkList
+          links={STATION_PAGES.map(({ slug, station }) => ({
+            name: t.station.label(station.name),
+            href: `/station/${slug}/`,
+          })).filter(others)}
+        />
+      </Section>
+    </>
+  )
+}

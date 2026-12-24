@@ -2,6 +2,7 @@ import { Metadata } from "next"
 import { FC } from "react"
 import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
+import { GuideNavigation } from "@/components/elements/guide-links"
 import { PlaceList } from "@/components/elements/place-list"
 import { getPlacesByType, places, placeTypes } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
@@ -33,6 +34,7 @@ const Page: FC = async () => {
         level={1}
         title={t.place.listHeading}
       >
+        <GuideNavigation />
         {placeTypes.map((type) => (
           <Section
             id={type}
