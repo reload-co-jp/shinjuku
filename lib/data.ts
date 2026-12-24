@@ -192,6 +192,11 @@ export const isEnded = (content: Content, now = new Date()): boolean => {
   return end !== null && end < jstDateString(now)
 }
 
+// 「開催終了」と表示してよいか。終了日のないニュース(新規オープン・新商品など)は
+// 継続中の可能性があるため、開始日を過ぎただけでは終了とみなさない
+export const isConfirmedEnded = (content: Content, now = new Date()): boolean =>
+  (content.type === "event" || content.end_at !== null) && isEnded(content, now)
+
 // 施設ページ用: 開催中・今後・終了/ニュースに分類
 export const getPlaceContents = (placeId: string, now = new Date()) => {
   const today = jstDateString(now)

@@ -13,6 +13,7 @@ import {
   getOngoingContentsByCategory,
   getPlace,
   getThemeEvents,
+  isConfirmedEnded,
   places,
 } from "./data"
 
@@ -102,6 +103,19 @@ describe("data", () => {
       contents.filter((c) => c.place_id === "kinokuniya-hall").length
     )
     expect(upcoming.every((c) => (c.start_at ?? "") > "2026-11-25")).toBe(true)
+  })
+
+  it("isConfirmedEnded は終了日のないニュースを終了扱いしない", () => {
+    const now = new Date("2026-12-24T12:00:00+09:00")
+    const base = { ...contents[0], start_at: "2026-11-01", end_at: null }
+    expect(isConfirmedEnded({ ...base, type: "news" }, now)).toBe(false)
+    expect(isConfirmedEnded({ ...base, type: "event" }, now)).toBe(true)
+    const past = { ...base, end_at: "2026-12-23" }
+    expect(isConfirmedEnded({ ...past, type: "news" }, now)).toBe(true)
+    const today = { ...base, end_at: "2026-12-24" }
+    expect(isConfirmedEnded({ ...today, type: "news" }, now)).toBe(false)
+    const undated = { ...base, start_at: null }
+    expect(isConfirmedEnded({ ...undated, type: "event" }, now)).toBe(false)
   })
 
   it("getRelatedContents は自分を含まず上限以内", () => {
