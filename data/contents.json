@@ -6532,7 +6532,8 @@
     "place_id": "tokyo-metropolitan-government",
     "source_id": "tokyo-projection-mapping",
     "source_url": "https://tokyoprojectionmappingproject.jp/contents/",
-    "image_url": "/images/contents/382.png"
+    "image_url": "/images/contents/382.png",
+    "source_urls": ["https://tokyoprojectionmappingproject.jp/"]
   },
   {
     "id": 383,
@@ -8102,7 +8103,8 @@
       "https://www.ryutsuu.biz/store/s112674.html",
       "https://daily-shinjuku.tokyo/2026/11/28/roben-cyubo-shinjuku-nishiguchi/",
       "https://www.chiba-tv.com/plus/detail/2026112268204",
-      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja"
+      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
+      "https://prtimes.com/main/html/rd/p/000001103.000005743.html"
     ]
   },
   {
@@ -9351,7 +9353,8 @@
       "https://prtimes.com/main/html/rd/p/000000740.000042346.html",
       "https://news.google.com/rss/search?q=%28%E6%96%B0%E5%AE%BF%20OR%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20OR%20%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%20OR%20%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%20OR%20%E7%A5%9E%E6%A5%BD%E5%9D%82%20OR%20%E5%9B%9B%E8%B0%B7%29%20%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E6%A5%AD%20OR%20%E6%96%B0%E5%BA%97%20OR%20%E5%87%BA%E5%BA%97%20OR%201%E5%8F%B7%E5%BA%97%29%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
       "https://kaiten-heiten.com/alpen-tokyo-shinjuku3chome/",
-      "https://senken.co.jp/posts/alpen-261217"
+      "https://senken.co.jp/posts/alpen-261217",
+      "https://news.google.com/rss/search?q=%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE&hl=ja&gl=JP&ceid=JP:ja"
     ]
   },
   {
@@ -12511,7 +12514,10 @@
     "place_id": null,
     "source_id": "google-news",
     "source_url": "https://www.watch.impress.co.jp/docs/news/2160222.html",
-    "image_url": "/images/contents/719.jpg"
+    "image_url": "/images/contents/719.jpg",
+    "source_urls": [
+      "https://news.yahoo.co.jp/articles/e7c26c087549f4b298e4cc575682a4dae5eeeb74"
+    ]
   },
   {
     "id": 720,
@@ -13286,8 +13292,8 @@
     "id": 765,
     "type": "event",
     "title": "Hi-Fi Un!corn LIVE HOUSE TOUR Ⅱ -TELESCOPE- 追加公演 Zepp Shinjuku(12月30日)",
-    "summary": "「Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE -」の追加公演が、12月30日にZepp Shinjukuで開かれます。",
-    "body": "「Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE -」の追加公演が、2026年12月30日（水）にZepp Shinjukuで開催されます。\n\n## 公演内容\n\nHi-Fi Un!cornのライブハウスツアーの追加公演です。\n\n## 開催概要\n\n- 日程：2026年12月30日（水）\n- 時間：開場16:00／開演17:00\n- 会場：Zepp Shinjuku（TOKYO）\n- 料金：一般オールスタンディング 14,500円\n- 問い合わせ：DISK GARAGE\n- アクセス：詳細は公式サイトで確認を",
+    "summary": "「Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE -」の追加公演が、12月30日にZepp Shinjukuで開催されます。開場16:00、開演17:00です。",
+    "body": "「Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE -」の追加公演が、2026年12月30日にZepp Shinjukuで開催されます。\n\n## 公演内容\n- 出演：Hi-Fi Un!corn\n- ツアー名：Hi-Fi Un!corn 2026 LIVE HOUSE TOUR Ⅱ - TELESCOPE -（追加公演）\n\n## 開催概要\n- 日程：2026年12月30日（水）\n- 時間：開場16:00／開演17:00\n- 会場：Zepp Shinjuku\n- 料金：【一般】オールスタンディング 14,500円\n- 問い合わせ：DISK GARAGE",
     "category": "concert",
     "area": "kabukicho",
     "tags": ["night"],
@@ -16003,8 +16009,8 @@
     "id": 918,
     "type": "news",
     "title": "ルミネエスト新宿「LUMINE Pokémon Christmas 2026」開催",
-    "summary": "ルミネエスト新宿のトピックスで「LUMINE Pokémon Christmas 2026」が案内されている。期間や内容の詳細は公式サイトで確認が必要。",
-    "body": "ルミネエスト新宿のトピックスで、キャンペーン「LUMINE Pokémon Christmas 2026」が案内されています。\n\n## 開催概要\n- 名称: LUMINE Pokémon Christmas 2026\n- 期間: 詳細は公式サイトで確認を\n- 会場: ルミネエスト新宿\n- 営業時間: ショッピング 平日11:00〜21:00、土日祝10:30〜21:00、レストラン11:00〜22:00(一部営業時間が異なるショップあり)\n- 詳細: 公式サイトのトピックスを確認してください",
+    "summary": "「ぽこ あ ポケモン」と一緒に楽しめるルミネのクリスマスイベントが、ルミネ新宿やルミネエスト新宿などで12月25日まで開催されます。",
+    "body": "「LUMINE Pokemon Christmas 2026(ルミネ ポケモン クリスマス)」が、ルミネ新宿、ルミネエスト新宿などで開催されています。会期は2026年12月25日(金)までです。\n\n## 見どころ\n「ぽこ あ ポケモン」に登場するポケモンたちが、ルミネ各館のクリスマスを盛り上げます。\n\n## 開催概要\n- 期間：2026年11月19日(木)～12月25日(金)\n- 新宿区内の会場：ルミネ新宿、ルミネエスト新宿 ほか\n- 料金：入場無料\n- 時間・各館の実施内容：詳細は公式サイトで確認を",
     "category": "campaign",
     "area": "shinjuku",
     "tags": ["free"],
@@ -16329,14 +16335,17 @@
     "source_id": "google-news-shinokubo",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000003.000192554.html",
     "image_url": "/images/contents/936.png",
-    "source_urls": ["https://dtimes.jp/post-1496696/"]
+    "source_urls": [
+      "https://dtimes.jp/post-1496696/",
+      "https://prtimes.com/main/html/rd/p/000000003.000192554.html"
+    ]
   },
   {
     "id": 937,
     "type": "news",
     "title": "【神楽坂】コーヒー店「オーヴァン」が初の実店舗をオープン",
-    "summary": "コーヒー店「オーヴァン」が、3年弱の間借り営業を経て、神楽坂に初の実店舗を構えました。",
-    "body": "神楽坂にコーヒー店「オーヴァン」の実店舗ができました。\n\n## お店の歩み\n\n3年弱にわたる間借り営業を経て、今回が初の実店舗となります。\n\n## 店舗情報\n\n- 店名：オーヴァン\n- エリア：神楽坂\n- オープン日・住所・営業時間・メニュー：詳細は公式サイトで確認を",
+    "summary": "神楽坂にコーヒー店「オーヴァン」がオープンしました。3年弱の間借り営業を経て構えた、初の実店舗です。",
+    "body": "神楽坂にコーヒー店「オーヴァン」がオープンしました。\n\n## お店の歩み\n\n3年弱にわたる間借り営業を経て、初の実店舗を構えました。\n\n## 店舗情報\n\n- 店名：オーヴァン\n- 業態：コーヒー店\n- エリア：神楽坂\n- 開店日・住所・営業時間・メニュー：詳細は公式サイトで確認を",
     "category": "new_opening",
     "area": "kagurazaka",
     "tags": [],
@@ -16693,8 +16702,8 @@
     "id": 958,
     "type": "event",
     "title": "Kabukicho Street Live＋がシネシティ広場で開催、12月16日は「10-Sec match」第3回",
-    "summary": "シネシティ広場を舞台にしたオープンライブ。チケットも予約も不要で、通りかかった人が気軽に立ち寄れる屋外ライブイベント。",
-    "body": "「Kabukicho Street Live Plus」は、歌舞伎町のシネシティ広場を舞台にしたオープンライブです。チケットも予約もいらず、通りかかった誰もが気軽に立ち寄って楽しめる屋外ライブイベントです。\n\n## 開催概要\n- 開催日: 2026年12月16日(水)、17日(木)、19日(土)、22日(火)、24日(木)\n- 16日は「＋10-Sec match」第3回(18:30〜)\n- 12月10日(木)は雨天予報により中止\n- 会場: シネシティ広場(歌舞伎町)\n- 出演者・料金などの詳細は公式サイトで確認を",
+    "summary": "歌舞伎町のシネシティ広場を舞台にしたオープンライブ「Kabukicho Street Live＋」が、12月24日と28日のカレンダーに掲載されています。チケットや予約は不要です。",
+    "body": "「Kabukicho Street Live＋（Kabukicho Street Live Plus）」は、歌舞伎町のシネシティ広場を舞台にした屋外のオープンライブです。2026年12月のイベントカレンダーでは、24日（木）と28日（月）に掲載されています。\n\n## 見どころ\n\n- チケットも予約も必要ありません。\n- 通りかかった人が気軽に立ち寄って楽しめる屋外ライブイベントです。\n\n## 開催概要\n\n- 日程：2026年12月24日（木）、28日（月）\n- 時間：詳細は公式サイトで確認を\n- 会場：シネシティ広場\n- 出演者：詳細は公式サイトで確認を",
     "category": "concert",
     "area": "kabukicho",
     "tags": ["free"],
@@ -17063,8 +17072,8 @@
     "id": 979,
     "type": "news",
     "title": "ルミネ新宿「Christmas Gift Concierge」のご案内",
-    "summary": "ルミネ新宿が「Christmas Gift Concierge」の情報を2026年12月1日付で掲載しています。",
-    "body": "ルミネ新宿のトピックスに、「Christmas Gift Concierge」の情報が掲載されています。\n\n## 内容\nクリスマスギフトに関する企画の案内です。利用方法や実施期間などの詳細は公式サイトで確認を。\n\n## 開催概要\n- 名称：Christmas Gift Concierge\n- 会場：ルミネ新宿\n- 期間：詳細は公式サイトで確認を",
+    "summary": "ルミネ新宿のトピックスに、「Christmas Gift Concierge」の案内が2026年12月1日付で掲載されている。",
+    "body": "ルミネ新宿のトピックスに、「Christmas Gift Concierge」の案内が掲載されています。\n\n## 案内内容\n利用方法や実施内容などの詳細は公式サイトで確認してください。\n\n## 開催概要\n- 名称：Christmas Gift Concierge\n- 会場：ルミネ新宿\n- 期間・料金：詳細は公式サイトで確認を\n- 掲載日：2026年12月1日",
     "category": "campaign",
     "area": "shinjuku",
     "tags": [],
@@ -17129,7 +17138,8 @@
     "source_urls": [
       "https://article.auone.jp/7697f155-cb26-4f05-ac71-7e0bd5060b82",
       "https://www.ryutsuu.biz/store/s121674.html",
-      "https://kaiten-heiten.com/compose-coffee-shinjuku/"
+      "https://kaiten-heiten.com/compose-coffee-shinjuku/",
+      "https://travel.watch.impress.co.jp/docs/news/2165992.html"
     ]
   },
   {
@@ -17790,7 +17800,8 @@
     "source_urls": [
       "https://prtimes.jp/main/html/rd/p/000000008.000132373.html",
       "https://news.google.com/rss/search?q=%28%E6%96%B0%E5%AE%BF%20OR%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20OR%20%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%20OR%20%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%20OR%20%E7%A5%9E%E6%A5%BD%E5%9D%82%20OR%20%E5%9B%9B%E8%B0%B7%29%20%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E6%A5%AD%20OR%20%E6%96%B0%E5%BA%97%20OR%20%E5%87%BA%E5%BA%97%20OR%201%E5%8F%B7%E5%BA%97%29%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
-      "https://prtimes.com/main/html/rd/p/000000008.000132373.html"
+      "https://prtimes.com/main/html/rd/p/000000008.000132373.html",
+      "https://news.google.com/rss/search?q=%E6%96%B0%E5%AE%BF%E4%B8%89%E4%B8%81%E7%9B%AE&hl=ja&gl=JP&ceid=JP:ja"
     ]
   },
   {
@@ -17812,7 +17823,8 @@
     "source_urls": [
       "https://prtimes.jp/main/html/rd/p/000000124.000102430.html",
       "https://www.atpress.ne.jp/news/659201",
-      "https://prtimes.com/main/html/rd/p/000000124.000102430.html"
+      "https://prtimes.com/main/html/rd/p/000000124.000102430.html",
+      "https://news.google.com/rss/search?q=%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4&hl=ja&gl=JP&ceid=JP:ja"
     ]
   },
   {
@@ -17850,7 +17862,8 @@
     "image_url": "/images/contents/1021.png",
     "source_urls": [
       "https://prtimes.jp/main/html/rd/p/000000497.000010201.html",
-      "https://news.google.com/rss/search?q=%28%E6%96%B0%E5%AE%BF%20OR%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20OR%20%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%20OR%20%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%20OR%20%E7%A5%9E%E6%A5%BD%E5%9D%82%20OR%20%E5%9B%9B%E8%B0%B7%29%20%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E6%A5%AD%20OR%20%E6%96%B0%E5%BA%97%20OR%20%E5%87%BA%E5%BA%97%20OR%201%E5%8F%B7%E5%BA%97%29%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja"
+      "https://news.google.com/rss/search?q=%28%E6%96%B0%E5%AE%BF%20OR%20%E6%AD%8C%E8%88%9E%E4%BC%8E%E7%94%BA%20OR%20%E6%96%B0%E5%A4%A7%E4%B9%85%E4%BF%9D%20OR%20%E9%AB%98%E7%94%B0%E9%A6%AC%E5%A0%B4%20OR%20%E7%A5%9E%E6%A5%BD%E5%9D%82%20OR%20%E5%9B%9B%E8%B0%B7%29%20%28%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%20OR%20%E9%96%8B%E6%A5%AD%20OR%20%E6%96%B0%E5%BA%97%20OR%20%E5%87%BA%E5%BA%97%20OR%201%E5%8F%B7%E5%BA%97%29%20when%3A7d&hl=ja&gl=JP&ceid=JP:ja",
+      "https://www.niigata-nippo.co.jp/articles/-/964440"
     ]
   },
   {
@@ -18199,8 +18212,8 @@
     "id": 1042,
     "type": "event",
     "title": "京王のおひなさま 京王百貨店新宿店 12月25日〜2月24日",
-    "summary": "京王百貨店新宿店6階の特設会場で「京王のおひなさま」が2026年12月25日から2027年2月24日まで展開される。",
-    "body": "京王百貨店新宿店で「京王のおひなさま」が始まります。\n\n## 内容\n取扱商品や価格は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月25日（金）〜2027年2月24日（水）\n- 会場：京王百貨店新宿店 6階 特設会場",
+    "summary": "京王百貨店新宿店の6階特設会場で、「京王のおひなさま」が12月25日から2027年2月24日まで展開されます。",
+    "body": "京王百貨店新宿店で「京王のおひなさま」が始まります。\n\n## 内容\nひな人形を扱う期間限定の売場です。商品や価格は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月25日（金）〜2027年2月24日（水）\n- 会場：京王百貨店新宿店 6階 特設会場",
     "category": "event",
     "area": "shinjuku",
     "tags": [],
@@ -18217,8 +18230,8 @@
     "id": 1043,
     "type": "event",
     "title": "岡﨑実央個展「RINGS 2」京王百貨店新宿店 12月26日〜1月6日",
-    "summary": "京王百貨店新宿店で岡﨑実央さんの個展「RINGS 2」が2026年12月26日から2027年1月6日まで開催される。",
-    "body": "京王百貨店新宿店で、岡﨑実央さんの個展「RINGS 2」が開催されます。\n\n## 見どころ\n展示作品や会場の階などの詳細は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月26日（土）〜2027年1月6日（水）\n- 会場：京王百貨店新宿店",
+    "summary": "京王百貨店新宿店で「岡﨑実央個展 RINGS 2」が12月26日から2027年1月6日まで開催されます。",
+    "body": "京王百貨店新宿店で「岡﨑実央個展 RINGS 2」が開催されます。\n\n## 内容\n岡﨑実央さんの個展です。展示内容や会場の階は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月26日（土）〜2027年1月6日（水）\n- 会場：京王百貨店新宿店",
     "category": "exhibition",
     "area": "shinjuku",
     "tags": [],
@@ -18381,7 +18394,8 @@
     "source_url": "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1408981&pid=15932284",
     "image_url": null,
     "source_urls": [
-      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja"
+      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
+      "https://www.hokkaido-np.co.jp/article_photo/list/?article_id=1408981&pid=15931844"
     ]
   },
   {
@@ -18406,8 +18420,8 @@
     "id": 1053,
     "type": "event",
     "title": "新宿相撲祭が歌舞伎町にオープン 1月10日まで半額",
-    "summary": "歌舞伎町で相撲を体験できる「新宿相撲祭」がオープンした。1月10日まで半額。",
-    "body": "歌舞伎町で相撲を体験できる「新宿相撲祭」がオープンしました。\n\n## 見どころ\n- 相撲を体験できます。\n- 1月10日まで半額です。\n\n## 開催概要\n- 名称：新宿相撲祭\n- エリア：歌舞伎町\n- 半額期間：2027年1月10日まで\n- 会期・会場・料金：詳細は公式サイトで確認を",
+    "summary": "歌舞伎町で相撲を体験できる「新宿相撲祭」がオープンした。1月10日まで半額となる。",
+    "body": "歌舞伎町で相撲を体験できる「新宿相撲祭」がオープンしました。\n\n## 見どころ\n\n- 相撲体験\n- 1月10日まで半額\n\n## 開催概要\n\n- 会場：歌舞伎町（施設の詳細は公式サイトで確認を）\n- 半額の期限：2027年1月10日まで\n- 開催期間・時間・料金：詳細は公式サイトで確認を",
     "category": "event",
     "area": "kabukicho",
     "tags": ["workshop"],
@@ -19621,8 +19635,8 @@
     "id": 1127,
     "type": "news",
     "title": "京王百貨店新宿店「2027年 新春福袋」1月2日スタート",
-    "summary": "京王百貨店新宿店の「2027年 新春福袋」が2027年1月2日にスタートする。",
-    "body": "京王百貨店新宿店で「2027年 新春福袋」が始まります。\n\n## 内容\n対象売場で展開されます。福袋の中身や価格は公式サイトで確認を。\n\n## 開催概要\n- 開始日：2027年1月2日（土）\n- 会場：京王百貨店新宿店 対象売場",
+    "summary": "京王百貨店新宿店で「2027年 新春福袋」が2027年1月2日から対象売場で始まります。",
+    "body": "京王百貨店新宿店の「2027年 新春福袋」が2027年1月2日にスタートします。\n\n## 内容\n対象売場で展開されます。福袋の内容や価格などの詳細は公式サイトで確認を。\n\n## 開催概要\n- 開始日：2027年1月2日（土）\n- 会場：京王百貨店新宿店 対象売場",
     "category": "sale",
     "area": "shinjuku",
     "tags": [],
@@ -19632,7 +19646,7 @@
     "place_id": "keio-shinjuku",
     "source_id": "keio-dept",
     "source_url": "https://www.keionet.com/info/shinjuku/",
-    "image_url": null
+    "image_url": "/images/contents/1127.png"
   },
   {
     "id": 1128,
@@ -19706,8 +19720,8 @@
     "id": 1133,
     "type": "event",
     "title": "「FUTURE CLASSIC 現代日本美術展・未来への序章」2027年1月21日から京王百貨店新宿店",
-    "summary": "「FUTURE CLASSIC 現代日本美術展・未来への序章」が2027年1月21日から27日まで開催される。",
-    "body": "京王百貨店新宿店で「FUTURE CLASSIC 現代日本美術展・未来への序章」が開催されます。\n\n## 内容\n現代日本美術の展覧会です。\n\n## 開催概要\n- 期間：2027年1月21日（木）～27日（水）\n- 会場：京王百貨店 新宿店（詳細は公式サイトで確認を）",
+    "summary": "京王百貨店新宿店で「FUTURE CLASSIC 現代日本美術展・未来への序章」が2027年1月21日から27日まで開催されます。",
+    "body": "京王百貨店新宿店で現代日本美術の展覧会が開催されます。\n\n## 内容\n展覧会名は「FUTURE CLASSIC 現代日本美術展・未来への序章」です。出展作家などは公式サイトで確認を。\n\n## 開催概要\n- 期間：2027年1月21日（木）〜27日（水）\n- 会場：京王百貨店新宿店",
     "category": "exhibition",
     "area": "shinjuku",
     "tags": [],
@@ -19733,7 +19747,7 @@
     "end_at": "2027-01-04",
     "place_id": "keio-shinjuku",
     "source_id": "keio-dept",
-    "source_url": "https://www.keionet.com/info/shinjuku/",
+    "source_url": "https://www.keionet.com/info/shinjuku/topics/007471.html",
     "image_url": "/images/contents/1256.jpg",
     "source_urls": [
       "https://www.keionet.com/info/shinjuku/",
@@ -19918,7 +19932,10 @@
     "source_id": "google-news-newopen",
     "source_url": "https://article.auone.jp/dbdc3951-703b-4b5a-80d6-3af816e667e5",
     "image_url": null,
-    "source_urls": ["https://news.livedoor.com/topics/detail/33115109/"]
+    "source_urls": [
+      "https://news.livedoor.com/topics/detail/33115109/",
+      "https://prtimes.com/main/html/rd/p/000000344.000086964.html"
+    ]
   },
   {
     "id": 1153,
@@ -20080,7 +20097,8 @@
     "image_url": "/images/contents/1166.png",
     "source_urls": [
       "https://daily-shinjuku.tokyo/2026/12/22/newoman-letao/",
-      "https://www.chiba-tv.com/plus/detail/2026122347083"
+      "https://www.chiba-tv.com/plus/detail/2026122347083",
+      "https://article.auone.jp/8268b554-a0a7-42df-a196-f025af426e94"
     ]
   },
   {
@@ -20301,8 +20319,8 @@
     "id": 1182,
     "type": "news",
     "title": "歌舞伎町でぼったくり急増、警視庁が立ち入り",
-    "summary": "警視庁がアミューズメントカジノ店やキャバクラ店など都内118店舗に立ち入り、131件の違反を確認しました。歌舞伎町では訪日外国人を狙ったぼったくりが相次いでいます。",
-    "body": "警視庁は、歌舞伎町などでアミューズメントカジノ店やキャバクラ店などに一斉立ち入りを実施しました。\n\n## 立ち入りの結果\n- 対象：都内の118店舗\n- 確認された違反：131件\n\n## ぼったくり被害\n歌舞伎町では訪日外国人を狙ったぼったくりが相次いでいます。朝日新聞は、新宿署管内の被害が4億円にのぼると報じています。",
+    "summary": "歌舞伎町でぼったくり被害が急増しており、警視庁が立ち入りを実施しました。年末年始を前に、外国人観光客の被害についても注意が呼びかけられています。",
+    "body": "歌舞伎町でぼったくり被害が急増しています。年末年始を前に、警視庁が立ち入りや注意喚起を行っています。\n\n## 被害と対応\n- 新宿署管内の被害は4億円と報じられています\n- 警視庁が歌舞伎町で立ち入りを実施しました\n- 外国人観光客の被害も急増しており、注意が呼びかけられています\n\n詳細は各報道や警視庁の発表で確認してください。",
     "category": "local_news",
     "area": "kabukicho",
     "tags": [],
@@ -20321,8 +20339,8 @@
     "id": 1187,
     "type": "news",
     "title": "「地球の歩き方 新宿区」の制作が決定 地元の口コミも募集",
-    "summary": "『地球の歩き方 新宿区』の制作が決定しました。あわせて地元のクチコミを募集しています。",
-    "body": "ガイドブック『地球の歩き方 新宿区』の制作が決定しました。\n\n## 内容\n新宿、神楽坂、早稲田、四谷、落合などを取り上げ、新宿区の魅力を掘り下げます。制作にあたり、地元のクチコミも募集しています。\n\n## 概要\n- 書名：『地球の歩き方 新宿区』\n- 発売日・価格・応募方法：詳細は公式サイトで確認を",
+    "summary": "『地球の歩き方 新宿区』の制作決定が、2026年12月15日に発表されました。新宿、神楽坂、早稲田、四谷、落合などを取り上げ、地元のクチコミも募集します。",
+    "body": "旅行ガイド『地球の歩き方』の新宿区版の制作が決定しました。\n\n## 内容\n\n- 新宿、神楽坂、早稲田、四谷、落合などを取り上げます\n- にぎわいの先に広がる新宿区の魅力を掘り下げます\n- 地元のクチコミを募集します\n\n## 開催概要\n\n- 書籍名：『地球の歩き方 新宿区』\n- 対象エリア：新宿区\n- 発売日・価格・クチコミの応募方法：詳細は公式サイトで確認を",
     "category": "local_news",
     "area": "shinjuku",
     "tags": [],
@@ -20332,14 +20350,15 @@
     "place_id": null,
     "source_id": "google-news",
     "source_url": "https://prtimes.com/main/html/rd/p/000009700.000002535.html",
-    "image_url": null
+    "image_url": null,
+    "source_urls": ["https://go2senkyo.com/seijika/155931/posts/1611749"]
   },
   {
     "id": 1190,
     "type": "news",
     "title": "西新宿6西8地区の再開発で阪急阪神不動産が事業協力",
-    "summary": "約4.3万平方メートルの西新宿6丁目西第8地区の再開発で、阪急阪神不動産が事業協力する。",
-    "body": "西新宿6西8地区の再開発に、阪急阪神不動産が事業協力します。\n\n## 再開発の概要\n対象区域は約4.3万平方メートルです。\n\n## 概要\n- エリア：西新宿6丁目\n- 事業協力：阪急阪神不動産\n- スケジュール・施設内容：詳細は公式発表で確認を",
+    "summary": "西新宿六丁目西第8地区の再開発に、阪急阪神不動産が事業協力者として参画する。来年度の都市計画決定を目指す。",
+    "body": "西新宿六丁目西第8地区の再開発で、阪急阪神不動産が事業協力者となりました。\n\n## 計画の概要\n再開発ビルは延べ約4.3万平米です。地上39階、高さ約150mのタワーマンションが計画されています。\n\n## 開催概要\n- 所在地：西新宿六丁目\n- 延べ面積：約4.3万平米\n- 都市計画決定：来年度を目指す",
     "category": "local_news",
     "area": "nishishinjuku",
     "tags": [],
@@ -20352,7 +20371,8 @@
     "image_url": null,
     "source_urls": [
       "https://www.qab.co.jp/quebee/video/000557245/",
-      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja"
+      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
+      "https://www.kensetsunews.com/archives/1321504"
     ]
   },
   {
@@ -20414,8 +20434,8 @@
     "id": 1194,
     "type": "event",
     "title": "西新宿のオフィスなど区内6会場で福祉アート展 400点超を展示",
-    "summary": "西新宿のオフィスを含む新宿区内6会場で福祉アート展が開かれます。展示作品は400点を超え、投票も実施されます。",
-    "body": "西新宿のオフィスなどで、福祉アート展が開かれます。\n\n## 見どころ\n- 区内6会場で400点を超える作品を展示\n- 作品への投票も実施\n\n## 開催概要\n- 会場：西新宿のオフィスを含む新宿区内6会場\n- 期間・時間・料金：詳細は公式サイトで確認を",
+    "summary": "西新宿のオフィスなど区内6会場で福祉アート展が開かれ、400点を超える作品が展示される。投票も行われる。",
+    "body": "西新宿のオフィスで福祉アート展が開かれています。\n\n## 見どころ\n区内6会場で400点を超える作品が展示されます。投票も行われます。第3回の展示の様子も紹介されています。\n\n## 開催概要\n- 会場：新宿区内の6会場（西新宿のオフィスなど）\n- 期間・時間・料金：詳細は公式サイトで確認を",
     "category": "exhibition",
     "area": "nishishinjuku",
     "tags": [],
@@ -20590,8 +20610,8 @@
     "id": 1206,
     "type": "news",
     "title": "高田馬場「牛たんバル ロアーナ」牛タン一本食べ尽くしが看板メニュー",
-    "summary": "高田馬場の「牛たんバル ロアーナ」は、2種の牛タンを使い分け、「牛タン一本食べ尽くし」を看板メニューとしている。",
-    "body": "高田馬場の「牛たんバル ロアーナ」を、高田馬場経済新聞が紹介しています。\n\n## 見どころ\n- 看板メニューは「牛タン一本食べ尽くし」\n- 牛タン2種を使い分けて提供\n\n## 店舗情報\n- 店名：牛たんバル ロアーナ\n- エリア：高田馬場\n- 住所・営業時間・料金：詳細は公式サイトで確認を",
+    "summary": "高田馬場の「牛たんバル ロアーナ」は、牛タン2種を使い分け、「牛タン一本食べ尽くし」を名物としています。",
+    "body": "高田馬場の「牛たんバル ロアーナ」を、高田馬場経済新聞が紹介しています。\n\n## 見どころ\n- 牛タン2種を使い分けています\n- 名物メニューは「牛タン一本食べ尽くし」です\n\n## 店舗情報\n- 店名：牛たんバル ロアーナ\n- エリア：高田馬場\n- オープン日・住所・営業時間・価格などの詳細は公式サイトで確認を",
     "category": "local_news",
     "area": "takadanobaba",
     "tags": [],
@@ -21032,8 +21052,8 @@
     "id": 1234,
     "type": "event",
     "title": "「収蔵品展089 寺田コレクションより：物質的恍惚」東京オペラシティ アートギャラリー",
-    "summary": "西新宿の東京オペラシティ アートギャラリーの展覧会情報として、「収蔵品展089 寺田コレクションより：物質的恍惚」が掲載されています。",
-    "body": "東京オペラシティ アートギャラリーの展覧会情報に、「収蔵品展089 寺田コレクションより：物質的恍惚」が掲載されています。\n\n## 開催概要\n- 展覧会名：収蔵品展089 寺田コレクションより：物質的恍惚\n- 期間：詳細は公式サイトで確認を\n- 開館時間：11:00～19:00（入場は18:30まで）※展示により変更の可能性があります\n- 会場：東京オペラシティ アートギャラリー\n- 住所：東京都新宿区西新宿3-20-2\n- 料金：詳細は公式サイトで確認を\n- 問い合わせ：050-5541-8600（ハローダイヤル）",
+    "summary": "西新宿の東京オペラシティ アートギャラリーが、「収蔵品展089 寺田コレクションより：物質的恍惚」を案内しています。",
+    "body": "西新宿の東京オペラシティ アートギャラリーが、「収蔵品展089 寺田コレクションより：物質的恍惚」を案内しています。\n\n## 展覧会について\n会期や展示内容の詳細は公式サイトで確認してください。\n\n## 開催概要\n- 会期：詳細は公式サイトで確認を\n- 開館時間：11:00～19:00（入場は18:30まで）※展示により変更の可能性があります\n- 会場：東京オペラシティ アートギャラリー\n- 住所：〒163-1403 東京都新宿区西新宿3-20-2\n- 料金：詳細は公式サイトで確認を\n- 問い合わせ：050-5541-8600（ハローダイヤル）",
     "category": "exhibition",
     "area": "nishishinjuku",
     "tags": [],
@@ -21049,8 +21069,8 @@
     "id": 1235,
     "type": "event",
     "title": "「project N 105 菅原果歩」東京オペラシティ アートギャラリー",
-    "summary": "西新宿の東京オペラシティ アートギャラリーの展覧会情報として、「project N 105 菅原果歩」が掲載されています。",
-    "body": "東京オペラシティ アートギャラリーの展覧会情報に、「project N 105 菅原果歩」が掲載されています。\n\n## 開催概要\n- 展覧会名：project N 105 菅原果歩\n- 期間：詳細は公式サイトで確認を\n- 開館時間：11:00～19:00（入場は18:30まで）※展示により変更の可能性があります\n- 会場：東京オペラシティ アートギャラリー\n- 住所：東京都新宿区西新宿3-20-2\n- 料金：詳細は公式サイトで確認を\n- 問い合わせ：050-5541-8600（ハローダイヤル）",
+    "summary": "西新宿の東京オペラシティ アートギャラリーが、「project N 105 菅原果歩」を案内しています。",
+    "body": "西新宿の東京オペラシティ アートギャラリーが、「project N 105 菅原果歩」を案内しています。\n\n## 展覧会について\n会期や展示内容の詳細は公式サイトで確認してください。\n\n## 開催概要\n- 会期：詳細は公式サイトで確認を\n- 開館時間：11:00～19:00（入場は18:30まで）※展示により変更の可能性があります\n- 会場：東京オペラシティ アートギャラリー\n- 住所：〒163-1403 東京都新宿区西新宿3-20-2\n- 料金：詳細は公式サイトで確認を\n- 問い合わせ：050-5541-8600（ハローダイヤル）",
     "category": "exhibition",
     "area": "nishishinjuku",
     "tags": [],
@@ -21381,8 +21401,8 @@
     "id": 1254,
     "type": "event",
     "title": "ダイヤモンド＆ジュエリースペシャルセール 京王百貨店新宿店で12月26日〜31日",
-    "summary": "京王百貨店新宿店1階イベントスペースで、ダイヤモンドとジュエリーのセールが12月26日から31日まで開催される。",
-    "body": "京王百貨店新宿店で「ダイヤモンド＆ジュエリースペシャルセール」が開催されます。\n\n## 見どころ\n対象商品や価格は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月26日（土）〜31日（木）\n- 会場：京王百貨店新宿店 1階 イベントスペース",
+    "summary": "京王百貨店新宿店の1階イベントスペースで、ダイヤモンドとジュエリーのセールが12月26日から31日まで開催されます。",
+    "body": "京王百貨店新宿店で「ダイヤモンド＆ジュエリースペシャルセール」が開催されます。\n\n## 内容\nダイヤモンドやジュエリーを対象としたセールです。価格などの詳細は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年12月26日（土）〜31日（木）\n- 会場：京王百貨店新宿店 1階 イベントスペース",
     "category": "sale",
     "area": "shinjuku",
     "tags": [],
@@ -21469,8 +21489,8 @@
     "id": 1261,
     "type": "news",
     "title": "【歌舞伎町】「CHILLAXY CBD LOUNGE」がオープン",
-    "summary": "歌舞伎町に「CHILLAXY CBD LOUNGE」がオープンする。",
-    "body": "歌舞伎町に「CHILLAXY CBD LOUNGE」がオープンします。\n\n## 店舗情報\n- 店名：CHILLAXY CBD LOUNGE\n- エリア：歌舞伎町\n- オープン日・住所・営業時間・料金：詳細は公式サイトで確認を",
+    "summary": "「CHILLAXY CBD LOUNGE」が歌舞伎町にオープンした。",
+    "body": "「CHILLAXY CBD LOUNGE」が歌舞伎町にオープンしました。\n\n## 店舗情報\n\n- 店名：CHILLAXY CBD LOUNGE\n- エリア：歌舞伎町\n- オープン日・住所・営業時間・料金：詳細は公式サイトで確認を",
     "category": "new_opening",
     "area": "kabukicho",
     "tags": [],
@@ -21531,7 +21551,10 @@
     "place_id": "isetan-shinjuku",
     "source_id": "google-news-newopen",
     "source_url": "https://www.shinmai.co.jp/news/article/PRPTc44858_r290",
-    "image_url": "/images/contents/1265.jpg"
+    "image_url": "/images/contents/1265.jpg",
+    "source_urls": [
+      "https://crea.bunshun.jp/ud/pressrelease/6b24974f7079c8de0c000002"
+    ]
   },
   {
     "id": 1266,
@@ -21582,7 +21605,11 @@
     "place_id": "isetan-shinjuku",
     "source_id": "google-news",
     "source_url": "https://numero.jp/news-20261223-acnestudios/",
-    "image_url": "/images/contents/1268.jpg"
+    "image_url": "/images/contents/1268.jpg",
+    "source_urls": [
+      "https://numero.jp/news-20261223-acnestudios/",
+      "https://hypebeast.com/jp/2026/12/acne-studios-isetan-shinjuku-exclusive-pop-up-release-info"
+    ]
   },
   {
     "id": 1270,
@@ -21599,7 +21626,8 @@
     "place_id": "isetan-shinjuku",
     "source_id": "google-news",
     "source_url": "https://emomiu.jp/news/277876/",
-    "image_url": "/images/contents/1270.jpg"
+    "image_url": "/images/contents/1270.jpg",
+    "source_urls": ["https://www.rbbtoday.com/article/2026/12/23/257811.html"]
   },
   {
     "id": 1271,
@@ -21652,7 +21680,8 @@
     "source_url": "https://www.wwdjapan.com/articles/2580717",
     "image_url": "/images/contents/1274.jpg",
     "source_urls": [
-      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja"
+      "https://news.google.com/rss/search?q=%E8%A5%BF%E6%96%B0%E5%AE%BF&hl=ja&gl=JP&ceid=JP:ja",
+      "https://prtimes.com/main/html/rd/p/000000920.000011137.html"
     ]
   },
   {
@@ -21795,8 +21824,8 @@
     "id": 1287,
     "type": "news",
     "title": "【高田馬場】エッグタルト専門店と発酵イタリアンが「フィル・パーク高田馬場」に出店決定",
-    "summary": "高田馬場三丁目に商業テナントビル「フィル・パーク高田馬場」（建物名：baba blanc）が完成した。1階にエッグタルト専門店、2階にイタリアンビストロ「muni」の出店が決まり、全区画が満室となった。",
-    "body": "フィル・カンパニーグループは2026年12月23日、新宿区高田馬場の商業テナントビル「フィル・パーク高田馬場」（建物名：baba blanc）が完成したと発表しました。高田馬場エリアでは初の「フィル・パーク」で、1階のエッグタルト専門店と2階のイタリアンビストロの出店が決まり、全区画が満室となっています。\n\n## 建物の特徴\n\n- 既存駐車場の機能を維持し、上部と奥行きの空間に商業店舗を配置\n- 1階に駐車場3台分のスペースと車路を確保\n- 正面と側面に大きなガラス面を配置したシンプルモダンな外観\n\n## 出店する店舗\n\n### 安東尼蛋撻（アンソニータルト＆ベーカリー） 高田馬場店（仮）（1階）\n\nマカオスタイルのポルトガルエッグタルト専門店です。定番のカスタードのほか、チョコレートやあずきなどの焼きたてタルトやドリンクを提供します。テイクアウトが主体で、窓面にはイートインスペースも備えます。4店舗目の出店です。\n\n### muni（2階）\n\nイタリアンに日本の発酵文化を融合させた「発酵イタリアン」のビストロです。看板メニューに「まるごと牛タンデミグラスシチュー」や「10種野菜のバーニャカウダ ～3種の麹ソース～」などがあります。\n\n## 店舗情報\n\n- 建物名：フィル・パーク高田馬場（baba blanc）\n- 所在地：東京都新宿区高田馬場三丁目12番28号\n- アクセス：JR山手線・西武新宿線・東京メトロ東西線「高田馬場」駅 徒歩4分\n- 建物構造：鉄骨造 地上2階建\n- 竣工日：2026年11月20日\n- 各店の開店日・営業時間：詳細は公式サイトで確認を",
+    "summary": "フィル・カンパニーは、高田馬場三丁目に商業テナントビル「フィル・パーク高田馬場」（建物名：baba blanc）が完成したと発表した。1階にエッグタルト専門店、2階にイタリアンビストロの出店が決まり、全区画が満室となった。",
+    "body": "株式会社フィル・カンパニーは2026年12月23日、東京都新宿区高田馬場に商業テナントビル「フィル・パーク高田馬場」（建物名：baba blanc）が完成したと発表しました。高田馬場エリアでは初の「フィル・パーク」で、1階と2階の出店テナントが決まり、全区画が満室となっています。\n\n## 建物の特徴\n\n既存駐車場の機能を残しながら、上部空間などを活用した建物です。1階部分に駐車場3台分のスペースと車路を確保し、その上部と奥行き部分に店舗を配置しています。正面と側面には大きなガラス面を設けています。\n\n## 入居テナント\n\n### 1階：安東尼蛋撻（アンソニータルト＆ベーカリー） 高田馬場店（仮）\n\nマカオスタイルのポルトガルエッグタルト専門店です。定番のカスタードのほか、チョコレートやあずきなどのタルトとドリンクを提供します。テイクアウトが主体で、窓面にはイートインスペースを備えます。\n\n### 2階：muni（イタリアンビストロ）\n\nイタリアンに日本の発酵文化を取り入れた「発酵イタリアン」を提供します。看板メニューは「まるごと牛タンデミグラスシチュー」や「10種野菜のバーニャカウダ ～3種の麹ソース～」などです。\n\n各店舗のオープン日や営業時間などの詳細は、公式サイトで確認してください。\n\n## 店舗情報\n\n- 施設名：フィル・パーク高田馬場（建物名：baba blanc）\n- 所在地：東京都新宿区高田馬場三丁目12番28号\n- アクセス：JR山手線・西武新宿線・東京メトロ東西線「高田馬場」駅から徒歩4分\n- 構造：鉄骨造 地上2階建\n- 敷地面積：192.88㎡\n- 竣工日：2026年11月20日\n- テナント：1階 安東尼蛋撻（アンソニータルト＆ベーカリー） 高田馬場店（仮）、2階 muni",
     "category": "facility_news",
     "area": "takadanobaba",
     "tags": [],
@@ -21809,7 +21838,8 @@
     "image_url": "/images/contents/1287.jpg",
     "source_urls": [
       "https://prtimes.jp/main/html/rd/p/000000158.000123083.html",
-      "http://www.excite.co.jp/news/article/Prtimes_2026-12-23-123083-158/"
+      "http://www.excite.co.jp/news/article/Prtimes_2026-12-23-123083-158/",
+      "https://prtimes.com/main/html/rd/p/000000158.000123083.html"
     ]
   },
   {
@@ -21879,5 +21909,199 @@
     "source_id": "google-news-yotsuya",
     "source_url": "https://hotelbank.jp/investment/arbor-yotsuya-conversion-shinanomachi-50-rooms-2027-office-rent-breakeven-adr/",
     "image_url": "/images/contents/1292.png"
+  },
+  {
+    "id": 1293,
+    "type": "event",
+    "title": "がん療養中の方・家族向け料理教室「作って食べよう！」大久保地域センターで2027年1月21日開催",
+    "summary": "新宿区は2027年1月21日、がん療養中の方や家族・関係者を対象にした料理教室を大久保地域センターで開きます。区内在住・在勤者が対象で、費用は無料、定員は10名（先着順）です。",
+    "body": "新宿区は、がん患者・家族のための支援講座として「作って食べよう！がん療養中の方・家族に役立つ料理教室」を2027年1月21日（木）に開催します。区では、がんの治療や療養生活などについて学び、同じ健康不安や辛さを抱える人と語り合う講座を年2回開いており、今回は令和8年度の第2回です。\n\n## 講座の内容\n\nがん療養中で食欲があまりない方にも食べやすく、簡単に作れて栄養が摂れる料理についてのミニ講座と、実習・実食を行います。\n\n## 申し込み方法\n\n2026年12月17日（木）から2027年1月14日（木）までに、電話、FAX、メールのいずれかで「暮らしの保健室」へ申し込みます。定員に達し次第、受付は終了します。\n\n申し込みの際は、次の内容を伝えます。\n\n- お名前\n- 在住・在勤の地域\n- ご連絡先電話番号\n- 苦手な食材や食物アレルギー（該当する方のみ）\n\n## 開催概要\n\n- 開催日：2027年1月21日（木）\n- 時間：11時～14時\n- 会場：大久保地域センター 3階調理室\n- 住所：新宿区大久保2-12-7\n- 対象：区内在住・在勤で、がん療養中の方、ご家族・関係者\n- 定員：10名（先着順）\n- 費用：無料\n- 持ち物：エプロン、三角巾、マスク、筆記用具（メモを取りたい方）\n- 申込期間：2026年12月17日（木）～2027年1月14日（木）\n- 申込み・問合せ：暮らしの保健室\n  - 電話：03-3205-3114\n  - FAX：03-3205-3115\n  - メール：hokenshitu@kjc.biglobe.ne.jp",
+    "category": "event",
+    "area": "shinokubo",
+    "tags": ["free", "workshop"],
+    "published_at": "2026-12-17",
+    "start_at": "2027-01-21",
+    "end_at": "2027-01-21",
+    "place_id": null,
+    "source_id": "shinjuku-city-news",
+    "source_url": "https://www.city.shinjuku.lg.jp/kenkou/kenko01_002168_00001.html",
+    "image_url": null
+  },
+  {
+    "id": 1294,
+    "type": "event",
+    "title": "介護者講座「意外と知らない介護サービスのあれこれ」1月21日に西新宿シニア活動館で開催",
+    "summary": "地域の介護サービス事業所の職員から、介護サービスを利用するためのポイントを聞く講座が、2027年1月21日に西新宿シニア活動館で開かれます。参加は無料で、先着30名です。",
+    "body": "新宿区の介護者講座「意外と知らない介護サービスのあれこれ～地域の介護サービス事業者に聞いてみよう～」が、2027年1月21日（木）に西新宿シニア活動館で開催されます。\n\n## 講座の内容\n\n次の事業所の職員から、介護サービスを利用するためのポイントを聞きます。\n\n- ケアマネジャー\n- 通所介護\n- 訪問介護\n- 訪問看護\n- 福祉用具\n\n## 申し込み方法\n\n12月17日（木）から、電話またはFAXで角筈高齢者総合相談センターへ申し込みます。\n\n- 所在地：西新宿4-8-35 西新宿シニア活動館3階\n- TEL：03-5309-2136\n- FAX：03-5309-2137\n\n## 開催概要\n\n- 日時：2027年1月21日（木）午後2時～午後3時30分\n- 会場：西新宿シニア活動館1階 活動室1\n- 住所：西新宿4-8-35\n- 対象：介護に興味・関心のある方\n- 定員：先着30名\n- 費用：無料\n- 講師：介護サービス事業所職員",
+    "category": "event",
+    "area": "nishishinjuku",
+    "tags": ["free"],
+    "published_at": "2026-12-15",
+    "start_at": "2027-01-21",
+    "end_at": "2027-01-21",
+    "place_id": null,
+    "source_id": "shinjuku-city-news",
+    "source_url": "https://www.city.shinjuku.lg.jp/fukushi/korei01_000001_00189.html",
+    "image_url": null
+  },
+  {
+    "id": 1295,
+    "type": "event",
+    "title": "NAOKI(SA)の新年公演が2027年1月3日に新宿LOFTで開催",
+    "summary": "2027年1月3日（日）、新宿LOFTのデイイベントにNAOKI(SA)が出演します。新春振舞酒が用意され、無くなり次第終了です。",
+    "body": "2027年1月3日（日）、新宿LOFTでNAOKI(SA)のデイイベントが開催されます。\n\n## 見どころ\n- 出演はNAOKI(SA)です。\n- 新春振舞酒があります（無くなり次第終了）。\n\n## 開催概要\n- 日程：2027年1月3日（日）※デイイベント\n- 時間：詳細は公式サイトで確認を\n- 会場：新宿LOFT\n- 料金：前売4,000円／当日4,500円（ドリンク代別600円）\n- チケット発売：9月27日（日）11:00からeplusで発売",
+    "category": "concert",
+    "area": "kabukicho",
+    "tags": [],
+    "published_at": "2026-12-24",
+    "start_at": "2027-01-03",
+    "end_at": "2027-01-03",
+    "place_id": "shinjuku-loft",
+    "source_id": "shinjuku-loft",
+    "source_url": "https://www.loft-prj.co.jp/schedule/loft/schedule/365253",
+    "image_url": "/images/contents/1295.jpg"
+  },
+  {
+    "id": 1297,
+    "type": "event",
+    "title": "[エアウィーヴ]あったかフェア 2027年1月4日まで",
+    "summary": "京王百貨店新宿店でエアウィーヴの「あったかフェア」が2027年1月4日まで開催されています。",
+    "body": "京王百貨店新宿店でエアウィーヴの「あったかフェア」が開催されています。\n\n## 内容\n対象商品や売場は公式サイトで確認を。\n\n## 開催概要\n- 期間：2026年11月18日（水）〜2027年1月4日（月）\n- 店舗：京王百貨店新宿店",
+    "category": "campaign",
+    "area": "shinjuku",
+    "tags": [],
+    "published_at": "2026-12-24",
+    "start_at": "2026-11-18",
+    "end_at": "2027-01-04",
+    "place_id": "keio-shinjuku",
+    "source_id": "keio-dept",
+    "source_url": "https://www.keionet.com/info/shinjuku/",
+    "image_url": null
+  },
+  {
+    "id": 1298,
+    "type": "news",
+    "title": "【高田馬場】四文屋の新業態の立ち飲み『くいけ』が2027年1月6日オープン",
+    "summary": "四文屋の新業態となる立ち飲み屋『くいけ』が、2027年1月6日（水）に高田馬場にオープンする。全国の四文屋の中で最安とされている。",
+    "body": "四文屋の新業態となる立ち飲み屋『くいけ』が、2027年1月6日（水）に高田馬場にオープンします。\n\n## 四文屋の新業態\n\n四文屋は「できるだけ居心地の良い空間で、うまい焼きとり・焼きとんを食べてもらう。それもできるだけ安価で。」をコンセプトとする居酒屋です。『くいけ』はその新業態で、全国の四文屋の中でも最安とされています。\n\n## 提供メニュー（一例）\n\n### ホルモン串\n- 牛すじ：150円（税込）\n- 牛タン：150円（税込）\n- ホルモン：100円（税込）\n- レバごま塩：100円（税込）\n- 串揚あげ・天ぷら串：100円（税込）〜\n\n### その他\n- 本日の刺身（鮮魚 毎日日替り）：350円（税込）〜\n- 小皿おつまみ：200円（税込）\n\nその他の詳細は後日発表とされています。\n\n## 店舗情報\n\n- 店名：くいけ\n- オープン日：2027年1月6日（水）\n- 住所：東京都新宿区高田馬場2-19-7 タッグイレブン高田馬場1F\n- アクセス：高田馬場駅から徒歩約8分、西早稲田駅から徒歩約5分\n- 営業時間など：詳細は公式サイトで確認を",
+    "category": "new_opening",
+    "area": "takadanobaba",
+    "tags": [],
+    "published_at": "2026-12-23",
+    "start_at": "2027-01-06",
+    "end_at": null,
+    "place_id": null,
+    "source_id": "daily-shinjuku",
+    "source_url": "https://daily-shinjuku.tokyo/2026/12/23/takadanobaba-shimonya-kuike/",
+    "image_url": "/images/contents/1298.jpg",
+    "source_urls": [
+      "https://article.auone.jp/79c76807-72e3-44aa-9e22-9ec2e10099aa"
+    ]
+  },
+  {
+    "id": 1299,
+    "type": "news",
+    "title": "【新宿】ゴンチャ ルミネエスト新宿店がJR新宿駅直結の館に出店",
+    "summary": "ゴンチャが、JR新宿駅直結の「ルミネエスト新宿」に「ゴンチャ ルミネエスト新宿店」を出店する。",
+    "body": "ゴンチャが、JR新宿駅直結の「ルミネエスト新宿」に出店します。\n\n## 店舗情報\n\n- 店名：ゴンチャ ルミネエスト新宿店\n- 場所：ルミネエスト新宿（JR新宿駅直結）\n- オープン日・営業時間：詳細は公式サイトで確認を",
+    "category": "new_opening",
+    "area": "shinjuku",
+    "tags": [],
+    "published_at": "2026-12-23",
+    "start_at": null,
+    "end_at": null,
+    "place_id": "lumine-est",
+    "source_id": "google-news-newopen",
+    "source_url": "https://www.asahi.com/and/pressrelease/17010784",
+    "image_url": null
+  },
+  {
+    "id": 1300,
+    "type": "news",
+    "title": "ランニングカルチャーショップ「downbeat」新宿店が靖国通り沿いに移転",
+    "summary": "東京発のランニングカルチャーショップ「downbeat」のフラッグシップ新宿店が、靖国通り沿いの新店舗へ移り、12月23日にリニューアルオープンしました。",
+    "body": "ランニングカルチャーショップ「downbeat」のフラッグシップである新宿店が、2026年12月23日にリニューアルオープンしました。\n\n## リニューアルの内容\n- 靖国通り沿いの新店舗へ移転しました。\n\n## 店舗情報\n- 店名：downbeat 新宿店\n- リニューアル日：2026年12月23日\n- 場所：靖国通り沿い\n- 住所・営業時間：詳細は公式サイトで確認を",
+    "category": "renewal",
+    "area": "shinjuku",
+    "tags": [],
+    "published_at": "2026-12-24",
+    "start_at": "2026-12-23",
+    "end_at": null,
+    "place_id": null,
+    "source_id": "google-news-newopen",
+    "source_url": "https://news.nicovideo.jp/watch/nw20169679?news_ref=watch_20_nw20050673",
+    "image_url": "/images/contents/1300.jpg",
+    "source_urls": [
+      "https://prtimes.jp/main/html/rd/p/000000046.000138846.html",
+      "https://www.jiji.com/jc/article?k=000000046.000138846&g=prt"
+    ]
+  },
+  {
+    "id": 1302,
+    "type": "event",
+    "title": "ルミネ新宿など3館でいちごフェア「ウワサのいちご、いばらキッス。」2027年1月12日から開催",
+    "summary": "ルミネ新宿、イイトルミネ新宿、ルミネエスト新宿で、茨城県のブランドいちご「いばらキッス」を使ったフェアが2027年1月12日から2月17日まで開催される。32店舗から全33メニューが登場する。",
+    "body": "ルミネ新宿、イイトルミネ新宿、ルミネエスト新宿は、茨城県のブランドいちご「いばらキッス」を使ったフェア「ウワサのいちご、いばらキッス。」を、2027年1月12日（火）から2月17日（水）まで開催します。「いばらキッス」は、濃厚な甘みとほどよい酸味、ジューシーな味わいが特徴の大粒いちごです。新宿エリアのルミネ3館の32店舗から、全33メニューが登場します。\n\n## 見どころ\n\n### クレープ・タルト・ケーキ\n- **たっぷりの「いばらキッス」（1,200円／マリオンクレープ）**：カットしたいちごを花びらのように重ね、いちごアイスやクッキークランチを合わせたクレープ\n- **いばらキッスのベイクドチーズタルト（1,380円／ラ・メゾン アンソレイユターブル）**：焼き上げたタルトにいちごをたっぷり飾った一品\n- **不知火といばらキッスのショートケーキ（1,340円／ラ・プティ・メルスリー）**：柑橘の不知火といちごを、スポンジとホイップでサンド\n\n### 抹茶・紅茶との組み合わせ、フレンチトースト\n- **苺と抹茶のチーズケーキ（497円／ディーン＆デルーカ）**：新宿店限定\n- **アールグレイ ストロベリーマドレーヌ（750円／ナナティーアンドツツミ）**：アールグレイが香るマドレーヌに、紅茶のガナッシュと生クリーム、いちごを重ねたスイーツ\n- **いばらキッスの贅沢フレンチトースト（1,580円／ハンドベイクス）**：バゲットを使った温かなフレンチトーストに、バニラといちごのアイスを添える\n\n### ドリンク\n- **いばらキッスフロマージュシェイク（猿田彦珈琲）**：イートイン780円、テイクアウト766円\n- **いばらキッスのいちごラッシー（700円／バンコク屋台カオサン）**\n\n## 開催概要\n- **イベント名**：ウワサのいちご、いばらキッス。\n- **期間**：2027年1月12日（火）～2月17日（水）\n- **会場**：ルミネ新宿、イイトルミネ新宿、ルミネエスト新宿\n- **対象**：32店舗、33メニュー\n- **主な店舗の場所**\n  - マリオンクレープ：ルミネエスト新宿 8F\n  - ラ・メゾン アンソレイユターブル：ルミネ新宿 ルミネ2 5F\n  - ラ・プティ・メルスリー：ルミネエスト新宿 2F\n  - ナナティーアンドツツミ：ルミネエスト新宿 B1\n  - ディーン＆デルーカ：ルミネ新宿 ルミネ2 2F\n  - ハンドベイクス：ルミネ新宿 ルミネ2 3F\n  - 猿田彦珈琲：ルミネ新宿 ルミネ1 1F\n  - バンコク屋台カオサン：イイトルミネ新宿、ルミネ新宿 ルミネ1 B2\n- **問い合わせ**：ルミネ・ニュウマン代表電話 03-5334-0550",
+    "category": "campaign",
+    "area": "shinjuku",
+    "tags": [],
+    "published_at": "2026-12-23",
+    "start_at": "2027-01-12",
+    "end_at": "2027-02-17",
+    "place_id": null,
+    "source_id": "google-news",
+    "source_url": "https://www.fashion-press.net/news/155099",
+    "image_url": "/images/contents/1302.jpg"
+  },
+  {
+    "id": 1304,
+    "type": "event",
+    "title": "BI-SU新スキンケア「LASIAL BASIC」伊勢丹新宿店で12月26日から先行展示",
+    "summary": "天然アナツバメの巣ブランド「BI-SU」が、2027年1月1日発売の新スキンケアライン「LASIAL BASIC」を、12月26日から伊勢丹新宿店で先行展示します。先行展示期間中は商品を販売せず、同店の店頭販売は2027年1月2日からです。",
+    "body": "天然アナツバメの巣ブランド「BI-SU（ビース）」は、新スキンケアライン「LASIAL BASIC」を2027年1月1日に発売します。これに先駆け、2026年12月26日から伊勢丹新宿店 本館地下2階 ビューティアポセカリーのBI-SUで、新商品の先行展示を始めます。\n\n## 見どころ\n天然アナツバメの巣由来の独自保湿成分「ラシアル™」（加水分解アナツバメ巣エキス）の配合量を、全4品で従来品の1.5倍に引き上げました。各アイテムには新たな美容成分も加え、処方を一新しています。\n\n## ラインナップ（税込）\n- BI-SUローション（120mL）：17,160円。4種のヒアルロン酸（保湿成分）をラシアル™と組み合わせた化粧水\n- BI-SUセラム（28mL）：26,400円。高麗人参由来のDNA-Na（保湿成分）などを配合した美容液\n- BI-SUミルク（45mL）：17,600円。3種のセラミドとアルガンオイル（いずれも保湿成分）を配合した乳液\n- BI-SUフェイスクリーム（50g）：30,360円。エクトインやセラミド（いずれも保湿成分）を配合。香りはフローラルとムスクの2種類\n\n## 開催概要\n- 先行展示開始日：2026年12月26日\n- 発売日：2027年1月1日\n- 伊勢丹新宿店の店頭販売：2027年1月2日から\n- 会場：伊勢丹新宿店 本館地下2階 ビューティアポセカリー BI-SU\n- 住所：東京都新宿区新宿3-14-1\n- 注意事項：先行展示期間中は商品を販売しません\n- オンラインショップ：注文・発送の詳細は[公式サイト](https://www.bi-su.jp/)で案内されます",
+    "category": "new_product",
+    "area": "sanchome",
+    "tags": [],
+    "published_at": "2026-12-22",
+    "start_at": "2026-12-26",
+    "end_at": null,
+    "place_id": "isetan-shinjuku",
+    "source_id": "google-news",
+    "source_url": "https://prtimes.com/main/html/rd/p/000000167.000083751.html",
+    "image_url": "/images/contents/1304.jpg"
+  },
+  {
+    "id": 1305,
+    "type": "news",
+    "title": "警視庁が12月18日夜に歌舞伎町のアミューズメントカジノ店などへ立ち入り　都内118店舗で131件の違反確認",
+    "summary": "警視庁は12月18日夜、新宿・歌舞伎町のアミューズメントカジノ店などに立ち入りました。都内の118店舗で合わせて131件の違反を確認したということです。",
+    "body": "警視庁は12月18日夜、新宿・歌舞伎町のアミューズメントカジノ店などに立ち入り、実態を調べました。アミューズメントカジノ店は、現金を賭けずにポーカーなどができる店です。\n\n## 確認された違反\n\n警視庁によると、都内の118店舗で合わせて131件の違反を確認しました。獲得したチップを飲食物や商品などと交換する違反などがありました。\n\n## 概要\n\n- 立ち入り日時：12月18日夜\n- 対象：アミューズメントカジノ店など\n- 確認された違反：都内の118店舗で計131件",
+    "category": "local_news",
+    "area": "kabukicho",
+    "tags": [],
+    "published_at": "2026-12-21",
+    "start_at": null,
+    "end_at": null,
+    "place_id": null,
+    "source_id": "google-news-kabukicho",
+    "source_url": "https://www.khb-tv.co.jp/news/17149738",
+    "image_url": null
+  },
+  {
+    "id": 1307,
+    "type": "event",
+    "title": "東郷青児生誕130年 新宿の老舗と美術館が連携するアート企画",
+    "summary": "東郷青児の生誕130年にあたり、新宿の老舗と美術館が連携する企画が紹介されています。街全体をアートの舞台にする取り組みです。",
+    "body": "東郷青児の生誕130年にあたり、新宿の老舗と美術館が連携する企画です。\n\n## 見どころ\n- 新宿の老舗と美術館の連携\n- 街全体をアートの舞台にする取り組み\n\n## 開催概要\n- 期間・会場・参加店舗・料金：詳細は公式サイトで確認を",
+    "category": "collab",
+    "area": "shinjuku",
+    "tags": [],
+    "published_at": "2026-12-23",
+    "start_at": null,
+    "end_at": null,
+    "place_id": null,
+    "source_id": "google-news-yotsuya",
+    "source_url": "https://go2senkyo.com/seijika/155931/posts/1619857",
+    "image_url": null
   }
 ]
