@@ -9,6 +9,7 @@ import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
 import { ImageCreditNote } from "@/components/elements/image-credit"
 import { ZoomableImage } from "@/components/elements/image-viewer"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
+import { ShareButtons } from "@/components/elements/share-buttons"
 import {
   AreaLabel,
   CategoryLabel,
@@ -357,6 +358,12 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             </a>
           </p>
         ))}
+        <ShareButtons
+          contentId={content.id}
+          labels={t.share}
+          title={content.title}
+          url={url}
+        />
       </article>
       {related.length > 0 && (
         <div style={{ margin: "4rem 0 0" }}>

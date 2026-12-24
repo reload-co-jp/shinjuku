@@ -196,6 +196,12 @@ const ja = {
     official: "公式情報を見る →",
     related: "関連する新宿の情報",
   },
+  share: {
+    heading: "この記事をシェア",
+    copy: "URLをコピー",
+    copied: "コピーしました",
+    copyFailed: "コピーできませんでした",
+  },
   place: {
     listTitle:
       "新宿の施設・スポット情報｜百貨店・劇場・美術館・ラーメン・居酒屋｜新宿ライブ",
