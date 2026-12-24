@@ -17,6 +17,9 @@ describe("parseHours", () => {
       { open: 11.5, close: 25.5 },
     ])
     expect(parseHours("24時間(無休)")).toEqual([{ open: 0, close: 48 }])
+    expect(parseHours("火〜金祝24時間、月6:00〜24:00(日定休)")).toEqual([
+      { open: 0, close: 48 },
+    ])
     expect(parseHours(null)).toEqual([])
   })
 })

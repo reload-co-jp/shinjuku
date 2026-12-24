@@ -2283,14 +2283,14 @@
     "address": "東京都渋谷区代々木2-14-3 北斗第一ビル1F",
     "latitude": 35.68689,
     "longitude": 139.69669,
-    "opening_hours": null,
+    "opening_hours": "11:00〜15:00、17:00〜21:00(無休・売り切れ次第終了)",
     "phone": null,
-    "url": null,
+    "url": "https://fu-unji.com/",
     "image_url": null,
     "area": "新宿駅南口",
     "source_id": null,
-    "source_url": "https://retty.me/restaurant/100000003449/",
-    "updated_at": "2026-12-07"
+    "source_url": "https://fu-unji.com/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "menya-musashi",
@@ -2446,14 +2446,14 @@
     "address": "東京都新宿区西新宿1-2-7",
     "latitude": 35.69266,
     "longitude": 139.69965,
-    "opening_hours": null,
-    "phone": null,
+    "opening_hours": "15:30〜23:00(無休)",
+    "phone": "03-3344-3153",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
-    "source_id": null,
-    "source_url": "https://retty.me/restaurant/100000050387/",
-    "updated_at": "2026-12-07"
+    "source_id": "shinjuku-omoide",
+    "source_url": "https://shinjuku-omoide.com/shop/sasamoto",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "kabuto",
@@ -2465,14 +2465,14 @@
     "address": "東京都新宿区西新宿1-2-11",
     "latitude": 35.69312,
     "longitude": 139.69952,
-    "opening_hours": null,
-    "phone": null,
+    "opening_hours": "13:00〜20:00(日祝定休)",
+    "phone": "03-3342-7671",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
-    "source_id": null,
-    "source_url": "https://shinjuku-omoide.com/",
-    "updated_at": "2026-12-07"
+    "source_id": "shinjuku-omoide",
+    "source_url": "https://shinjuku-omoide.com/shop/kabuto",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "gifuya",
@@ -2484,14 +2484,14 @@
     "address": "東京都新宿区西新宿1-2-1",
     "latitude": 35.69334,
     "longitude": 139.69959,
-    "opening_hours": null,
-    "phone": null,
+    "opening_hours": "日〜木9:00〜翌1:00、金土・祝前日9:00〜翌2:00(無休)",
+    "phone": "03-3342-6858",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
-    "source_id": null,
-    "source_url": "https://getnavi.jp/cuisine/238667/",
-    "updated_at": "2026-12-07"
+    "source_id": "shinjuku-omoide",
+    "source_url": "https://shinjuku-omoide.com/shop/gifuya",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "donzoko",
@@ -2524,14 +2524,14 @@
     "address": "東京都新宿区新宿3-8-7 吉川ビル1F",
     "latitude": 35.69089,
     "longitude": 139.70674,
-    "opening_hours": null,
+    "opening_hours": "月〜金・祝前日17:00〜翌5:00、土日祝16:30〜翌5:00(無休)",
     "phone": null,
     "url": null,
     "image_url": null,
     "area": "新宿三丁目",
     "source_id": null,
-    "source_url": "https://www.tv-tokyo.co.jp/adomachi/backnumber/20141011/106416.html",
-    "updated_at": "2026-12-07"
+    "source_url": "https://www.hotpepper.jp/strJ000103901/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "kanae",
@@ -2541,14 +2541,14 @@
     "address": "東京都新宿区新宿3-12-12 吉田ビルB1F",
     "latitude": 35.69166,
     "longitude": 139.70619,
-    "opening_hours": null,
+    "opening_hours": "月〜土16:00〜23:30(日定休・翌月曜が祝日なら月曜休)",
     "phone": null,
     "url": null,
     "image_url": null,
     "area": "新宿三丁目",
     "source_id": null,
-    "source_url": "https://www.timeout.jp/tokyo/ja/%E3%83%AC%E3%82%B9%E3%83%88%E3%83%A9%E3%83%B3/kanae-shinjuku",
-    "updated_at": "2026-12-07"
+    "source_url": "https://www.hotpepper.jp/strJ000690270/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "berg",
@@ -2560,14 +2560,14 @@
     "address": "東京都新宿区新宿3-38-1 ルミネエスト新宿B1F",
     "latitude": 35.69187,
     "longitude": 139.70091,
-    "opening_hours": null,
+    "opening_hours": "7:00〜23:00(不定休)",
     "phone": null,
     "url": null,
     "image_url": "/images/places/berg.jpg",
     "area": "新宿駅東口",
     "source_id": null,
-    "source_url": "https://gurunavi.com/ja/g030072/rev/rst",
-    "updated_at": "2026-12-07",
+    "source_url": "https://r.gnavi.co.jp/g030072/",
+    "updated_at": "2026-12-24",
     "image_credit": {
       "author": "sun_summer",
       "license": "CC BY-SA 2.0",
@@ -2602,14 +2602,14 @@
     "address": "東京都新宿区歌舞伎町1-6-12 2F",
     "latitude": 35.69397,
     "longitude": 139.70308,
-    "opening_hours": null,
-    "phone": null,
+    "opening_hours": "月〜木・土11:00〜23:30、金11:00〜翌5:00、日祝11:00〜23:00(元日休)",
+    "phone": "03-4589-8731",
     "url": null,
     "image_url": null,
     "area": "歌舞伎町",
     "source_id": null,
-    "source_url": "https://www.timeout.jp/tokyo/ja/レストラン/coffee-seibu-honten",
-    "updated_at": "2026-12-07"
+    "source_url": "https://metro-net.co.jp/business/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "lambre",
@@ -2661,14 +2661,14 @@
     "address": "東京都新宿区新宿3-35-11 タイムスビル1F",
     "latitude": 35.69024,
     "longitude": 139.70235,
-    "opening_hours": null,
+    "opening_hours": "月〜土8:00〜22:00、日祝8:00〜21:00(不定休)",
     "phone": null,
     "url": null,
     "image_url": null,
     "area": "新宿駅東口",
     "source_id": null,
-    "source_url": "https://4travel.jp/dm_shisetsu/10752975",
-    "updated_at": "2026-12-07"
+    "source_url": "https://r.gnavi.co.jp/bjkp7a1d0000/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "nakamuraya-manna",
@@ -2719,14 +2719,14 @@
     "address": "東京都新宿区新宿3-28-14",
     "latitude": 35.69102,
     "longitude": 139.70325,
-    "opening_hours": null,
+    "opening_hours": "11:30〜21:00(不定休)",
     "phone": null,
     "url": null,
     "image_url": null,
     "area": "新宿三丁目",
     "source_id": null,
-    "source_url": "https://tabelog.com/tokyo/A1304/A130401/13012090/",
-    "updated_at": "2026-12-07"
+    "source_url": "https://r.gnavi.co.jp/g141907/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "tsunahachi",
@@ -2986,14 +2986,14 @@
     "address": "東京都新宿区西新宿1-2-7 穂波ビル",
     "latitude": 35.69266,
     "longitude": 139.69965,
-    "opening_hours": null,
+    "opening_hours": "16:00〜22:00(L.O.・無休)",
     "phone": "03-5909-5890",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/ucchan",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "shinobue",
@@ -3005,14 +3005,14 @@
     "address": "東京都新宿区西新宿1-2-7",
     "latitude": 35.69266,
     "longitude": 139.69965,
-    "opening_hours": null,
+    "opening_hours": "17:00〜23:00(月火定休)",
     "phone": "03-3342-4066",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/shinobue",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "isuzu-omoide",
@@ -3024,14 +3024,14 @@
     "address": "東京都新宿区西新宿1-2-7",
     "latitude": 35.69266,
     "longitude": 139.69965,
-    "opening_hours": null,
+    "opening_hours": "14:00〜23:30(無休)",
     "phone": "03-3344-3104",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/isuzu",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "saitamaya-omoide",
@@ -3043,14 +3043,14 @@
     "address": "東京都新宿区西新宿1-2-7",
     "latitude": 35.69266,
     "longitude": 139.69965,
-    "opening_hours": null,
+    "opening_hours": "14:00〜23:30(不定休)",
     "phone": "03-3342-5525",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/saitamaya",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "asadachi",
@@ -3062,14 +3062,14 @@
     "address": "東京都新宿区西新宿1-2-14",
     "latitude": 35.69341,
     "longitude": 139.69949,
-    "opening_hours": null,
+    "opening_hours": "13:00〜24:00(隔週月定休)",
     "phone": "03-3342-1083",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/asadachi",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "sushitatsu",
@@ -3100,14 +3100,14 @@
     "address": "東京都新宿区西新宿1-2-10",
     "latitude": 35.69291,
     "longitude": 139.69937,
-    "opening_hours": null,
+    "opening_hours": "火〜金祝24時間、月6:00〜24:00、土は翌3:00まで(日定休)",
     "phone": "03-3344-3820",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
-    "source_id": "shinjuku-omoide",
-    "source_url": "https://shinjuku-omoide.com/shop/kameya",
-    "updated_at": "2026-12-16"
+    "source_id": null,
+    "source_url": "https://r.gnavi.co.jp/6s23hs3m0000/",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "teradaya-omoide",
@@ -3119,14 +3119,14 @@
     "address": "東京都新宿区西新宿1-2-10",
     "latitude": 35.69291,
     "longitude": 139.69937,
-    "opening_hours": null,
+    "opening_hours": "11:00〜21:00、日11:00〜20:00(月定休)",
     "phone": "03-3344-3121",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/teradaya",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "torien-omoide",
@@ -3138,14 +3138,14 @@
     "address": "東京都新宿区西新宿1-2-4",
     "latitude": 35.69297,
     "longitude": 139.69968,
-    "opening_hours": null,
+    "opening_hours": "11:30〜23:30(無休)",
     "phone": "03-3342-2011",
     "url": null,
     "image_url": null,
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/torien",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-24"
   },
   {
     "id": "barboraya",
@@ -3176,14 +3176,14 @@
     "address": "東京都新宿区歌舞伎町1-1-8 新宿ゴールデン街三番街",
     "latitude": 35.69383,
     "longitude": 139.70496,
-    "opening_hours": null,
+    "opening_hours": "17:00〜翌5:00(無休)",
     "phone": "070-6985-7055",
     "url": "https://www.cafe-gallon.com/",
     "image_url": null,
     "area": "歌舞伎町",
-    "source_id": "tabelog-shinjuku",
-    "source_url": "https://tabelog.com/matome/24427/",
-    "updated_at": "2026-12-16"
+    "source_id": null,
+    "source_url": "https://www.cafe-gallon.com/blank",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "menya-garon",
@@ -3195,14 +3195,14 @@
     "address": "東京都新宿区歌舞伎町1-1-5 Diner5GALLONS 1F",
     "latitude": 35.69422,
     "longitude": 139.70512,
-    "opening_hours": null,
+    "opening_hours": "11:30〜15:00、18:30〜22:30(日祝定休)",
     "phone": "03-6302-1748",
-    "url": null,
+    "url": "https://www.cafe-gallon.com/blank-1-1",
     "image_url": null,
     "area": "歌舞伎町",
-    "source_id": "tabelog-shinjuku",
-    "source_url": "https://tabelog.com/matome/24427/",
-    "updated_at": "2026-12-16"
+    "source_id": null,
+    "source_url": "https://www.cafe-gallon.com/blank-1-1",
+    "updated_at": "2026-12-24"
   },
   {
     "id": "nikujin-golden-gai",

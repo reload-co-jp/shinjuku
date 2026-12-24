@@ -7,7 +7,7 @@ type Hours = { open: number; close: number }
 // 単位は時。翌日の時刻は24を足す
 export const parseHours = (text: string | null): Hours[] => {
   if (!text) return []
-  if (text.startsWith("24時間")) return [{ open: 0, close: 48 }]
+  if (text.includes("24時間")) return [{ open: 0, close: 48 }]
   return [
     ...text.matchAll(/(\d{1,2}):(\d{2})\s*[〜～]\s*(翌)?(\d{1,2}):(\d{2})/g),
   ].map(([, openHour, openMinute, next, closeHour, closeMinute]) => ({
@@ -54,7 +54,7 @@ export const GUIDES: Guide[] = [
     title: "新宿 思い出横丁の店一覧｜営業時間・定休日・名物",
     description:
       "新宿西口・思い出横丁の飲食店を一覧で紹介。もつ焼き・焼鳥・寿司・そば・ラーメンまで、各店の名物と営業時間・定休日をまとめて比較できます。",
-    lead: "新宿駅西口の線路沿いに小さな店が並ぶ思い出横丁。店ごとに名物と営業時間・定休日をまとめました。",
+    lead: "新宿駅西口の線路沿いに小さな店が並ぶ思い出横丁。店ごとに名物と営業時間・定休日をまとめました。横丁の公式サイトの掲載情報をもとにしており、数年前の内容を含む場合があるため、来店前に各店へご確認ください。",
     filter: ({ within }) => within === "omoide-yokocho",
     hours: true,
   },
@@ -74,7 +74,7 @@ export const GUIDES: Guide[] = [
     description:
       "新宿で昼飲みできる居酒屋・立ち飲み・酒場を紹介。朝から営業する店や14時までに開く店を、営業時間・定休日・名物とあわせて一覧で比較できます。",
     lead: "14時までに開く居酒屋・酒場を集めました。土日祝だけ昼から営業する店も含むため、曜日ごとの営業時間をご確認ください。",
-    // BERG は種別がカフェで営業時間の登録もないが、7時から開くビアカフェ
+    // BERG は種別がカフェだが、7時から開いてビールも出す
     filter: (place) =>
       place.id === "berg" || (place.type === "izakaya" && opensByDay(place)),
     hours: true,
