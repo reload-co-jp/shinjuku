@@ -168,6 +168,8 @@ opening_hours, phone, url, image_url, image_credit?, area, source_id, source_url
 - `/today/` `/this-week/` `/weekend/` `/next-week/` `/this-month/` 日付ページ(毎日0:05 JSTに再ビルド)
 - `/events/[year]/[month]/` 月別アーカイブ(10件以上の月のみ)
 - `/category/[category]/` `/area/[area]/` `/theme/[theme]/`
+- `/area/[area]/new-opening/` エリア別の新店舗(記事5件以上のエリアのみ)
+- `/feature/` `/feature/[feature]/` 季節・テーマ別の特集(お正月・初詣・福袋・いちご・バレンタイン・ビュッフェ・落語・クリスマス)。定義は `lib/features.ts`。記事はタイトルの語で自動的に集まる。毎年同じURLを使うため、slug やタイトルに年を入れない
 - `/place/` `/place/type/[type]/` `/place/[id]/` 施設
 - `/content/[id]/` 記事
 - `/search/` サイト内検索(スポット・施設と記事。名称・別名・住所・説明文を空白区切りAND・全角半角同一視で照合)

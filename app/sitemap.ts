@@ -2,15 +2,18 @@ import { MetadataRoute } from "next"
 import {
   contents,
   getArchiveMonths,
+  getAreaOpenings,
   getContentsByArea,
   getContentsByCategory,
   getContentsByPlace,
   getLatestContents,
   getPlacesByType,
   getThemeEvents,
+  openingAreas,
   places,
   placeTypes,
 } from "@/lib/data"
+import { FEATURES } from "@/lib/features"
 import { SITE_URL } from "@/lib/json-ld"
 import {
   AREAS,
@@ -50,6 +53,8 @@ const pages = (): Page[] => [
     "/weekend/",
     "/next-week/",
     "/this-month/",
+    "/feature/",
+    ...FEATURES.map(({ slug }) => `/feature/${slug}/`),
   ].map((url) => ({ url, lastModified: buildTime })),
   ...(Object.keys(THEMES) as Theme[])
     .filter((theme) => getThemeEvents(theme).length > 0)
@@ -64,6 +69,14 @@ const pages = (): Page[] => [
   ...(Object.keys(AREAS) as Area[]).flatMap((area) =>
     listPage(`/area/${area}/`, getContentsByArea(area))
   ),
+  ...openingAreas.map((area) => ({
+    url: `/area/${area}/new-opening/`,
+    // 並びはオープン日順のため、公開日の最新を取り直す
+    lastModified: getAreaOpenings(area)
+      .map((content) => content.published_at)
+      .sort()
+      .at(-1),
+  })),
   { url: "/place/", lastModified: latestUpdate(places) },
   ...placeTypes.map((type) => ({
     url: `/place/type/${type}/`,

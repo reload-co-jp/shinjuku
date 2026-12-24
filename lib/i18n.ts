@@ -288,6 +288,31 @@ const ja = {
   categoryDescriptions: CATEGORY_DESCRIPTIONS,
   placeTypes: PLACE_TYPES as Record<PlaceType, string>,
   areas: AREAS as Record<Area, string>,
+  feature: {
+    heading: "特集",
+    listTitle: "新宿の季節・テーマ別特集",
+    listDescription:
+      "お正月・初詣・福袋、いちごスイーツ、バレンタイン、クリスマスなどの季節の催しから、ホテルのビュッフェ、落語・寄席まで、新宿の情報をテーマ別にまとめています。",
+    byFeature: "特集から探す",
+    name: "内容",
+    schedule: (label: string) => `${label}の日程一覧`,
+    current: (label: string) => `${label}の最新情報`,
+    past: (label: string) => `${label}の過去の情報`,
+    count: (count: number, updated: string) =>
+      `開催中・開催予定などの最新情報 ${count}件（${updated}更新）`,
+    offSeason: (label: string, updated: string) =>
+      `${updated}時点で${label}の開催中・開催予定の情報はありません。新しい情報が入り次第掲載します。`,
+    link: (label: string) => `新宿の${label}特集 →`,
+  },
+  opening: {
+    title: (area: string) => `${area}の新店舗・新規オープン情報`,
+    description: (area: string, count: number) =>
+      `${area}エリアに新しくオープンした・オープン予定の店舗や施設${count}件を、オープン日の新しい順に掲載。飲食店・カフェ・ショップなどの開店情報をまとめています。`,
+    updated: (date: string) => `${date}更新`,
+    link: (area: string) => `${area}の新店舗`,
+    byArea: "エリア別の新店舗",
+    otherAreas: "ほかのエリアの新店舗",
+  },
   area: {
     title: (area: string) => `${area}のイベント・新店舗・地域ニュース`,
     description: (area: string, count: number) =>
