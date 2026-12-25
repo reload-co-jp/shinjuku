@@ -72,6 +72,22 @@ describe("ネパール料理", () => {
   })
 })
 
+describe("麻辣湯・とんかつ・純喫茶", () => {
+  it.each([
+    ["malatang", "haomeiwei-shinokubo", "sangu-maocai"],
+    ["tonkatsu", "ohroji", "tsunahachi"],
+    ["kissa", "lambre", "82cafe-shinokubo"],
+  ])(
+    "%s はタグ付きの店のみを集め、営業時間を読み取れる",
+    (slug, shop, other) => {
+      expect(ids(slug)).toContain(shop)
+      expect(ids(slug)).not.toContain(other)
+      for (const { id, opening_hours } of getGuidePlaces(getGuide(slug)!))
+        expect(parseHours(opening_hours).length, id).toBeGreaterThan(0)
+    }
+  )
+})
+
 describe("station pages", () => {
   it("徒歩圏のスポットがしきい値以上の駅のみ", () => {
     expect(STATION_PAGES.length).toBeGreaterThan(0)
