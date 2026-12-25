@@ -57,7 +57,7 @@ for (const a of fresh) {
     )
     const sim = jaccard(gramMap.get(a.id), gramMap.get(b.id))
     const sameDay = a.start_at && a.start_at === b.start_at
-    if (sameUrl || sim >= 0.4 || (sameDay && sim >= 0.2)) {
+    if (sim >= 0.4 || ((sameUrl || sameDay) && sim >= 0.2)) {
       seen.add(key)
       const [older, newer] = a.id < b.id ? [a, b] : [b, a]
       console.log(

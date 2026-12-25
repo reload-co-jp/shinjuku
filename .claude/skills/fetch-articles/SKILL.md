@@ -23,7 +23,8 @@ node -e 'const c=require("./data/contents.json");console.log(c.length, Math.max(
 pnpm fetch-contents > "$SCRATCH/fetch.log" 2>&1
 ```
 
-- 時間がかかる（数十分）。バックグラウンドで実行し、終了通知を待つ。
+- 時間がかかる（30分を超えることがある）。Bash の `run_in_background: true` に `timeout: 7200000`（2時間）を付けて実行し、終了通知を待つ。既定の30分では途中で止められる。
+- 途中で止まった場合は `data/contents.json` は未更新で画像だけ残るので、`git clean -f public/images/contents/` で消してからやり直す。
 - ログ末尾から「成功/失敗した情報源の数」「抽出候補数」「既存統合数」「新規数」を拾う。
 - `HTTP 429`（Google ニュースURL解決失敗）、`HTTP 403/404` の件数と対象も拾う。
 
