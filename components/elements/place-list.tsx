@@ -1,7 +1,9 @@
+import Image from "next/image"
 import Link from "next/link"
 import { FC, Fragment } from "react"
 import { InArticleAd } from "@/components/elements/ad"
 import { AD_INTERVAL } from "@/components/elements/content"
+import { ImageCreditNote } from "@/components/elements/image-credit"
 import { getPlaceContents, localizePlace } from "@/lib/data"
 import { getDictionary, localePath } from "@/lib/i18n"
 import { JsonLd } from "@/components/elements/breadcrumbs"
@@ -13,7 +15,9 @@ export const PlaceList: FC<{
   places: Place[]
   // ジャンル見出し(h2)の下に置く場合はh3
   headingLevel?: 2 | 3
-}> = async ({ places, headingLevel = 2 }) => {
+  // 施設自身の写真があれば表示する(親施設の写真は並ぶと重複するため使わない)
+  photos?: boolean
+}> = async ({ places, headingLevel = 2, photos = false }) => {
   const { locale, t } = await getDictionary()
   const Heading = headingLevel === 2 ? "h2" : "h3"
   return (
@@ -49,9 +53,23 @@ export const PlaceList: FC<{
               <li
                 style={{
                   background: "var(--surface)",
+                  display: "flow-root",
                   padding: "1.25rem 1.5rem",
                 }}
               >
+                {photos && place.image_url && (
+                  <div className="place-photo">
+                    <Image
+                      alt={t.place.imageAlt(place.name)}
+                      height={300}
+                      src={place.image_url}
+                      width={400}
+                    />
+                    {place.image_credit && (
+                      <ImageCreditNote credit={place.image_credit} />
+                    )}
+                  </div>
+                )}
                 <span style={{ color: "var(--muted)", fontSize: ".72rem" }}>
                   {t.placeTypes[place.type]} / {place.area}
                   {station &&

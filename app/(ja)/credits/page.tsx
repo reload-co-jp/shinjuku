@@ -5,6 +5,7 @@ import { Breadcrumbs } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
 import { ImageCreditNote } from "@/components/elements/image-credit"
 import { localizePlace, places } from "@/lib/data"
+import { getGuideImage, GUIDES } from "@/lib/guides"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 
 export const generateMetadata = async (): Promise<Metadata> => {
@@ -36,6 +37,19 @@ const Page: FC = async () => {
               }}
             />
           </li>
+          {GUIDES.map(({ slug, label }) => {
+            const image = getGuideImage(slug)
+            return (
+              image && (
+                <li key={slug}>
+                  <Link href={localePath(locale, `/guide/${slug}/`)}>
+                    {t.guide.link(label)}
+                  </Link>
+                  <ImageCreditNote credit={image.image_credit} />
+                </li>
+              )
+            )
+          })}
           {credited.map((place) => (
             <li key={place.id}>
               <Link href={localePath(locale, `/place/${place.id}/`)}>

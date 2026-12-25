@@ -1,5 +1,6 @@
+import guideImages from "@/data/guide-images.json"
 import { places } from "./data"
-import { GOURMET_PLACE_TYPES, Place, PlaceType } from "./types"
+import { GOURMET_PLACE_TYPES, ImageCredit, Place, PlaceType } from "./types"
 
 type Hours = { open: number; close: number }
 
@@ -178,6 +179,17 @@ export const GUIDES: Guide[] = [
 
 export const getGuide = (slug: string): Guide | undefined =>
   GUIDES.find((guide) => guide.slug === slug)
+
+// 料理のイメージ写真(特定の店の写真ではない)。subject は写っている料理名
+export type GuideImage = {
+  file: string
+  subject: string
+  image_url: string
+  image_credit: ImageCredit
+}
+
+export const getGuideImage = (slug: string): GuideImage | undefined =>
+  (guideImages as Record<string, GuideImage>)[slug]
 
 export const getGuidePlaces = (guide: Guide): Place[] =>
   places.filter(guide.filter)
