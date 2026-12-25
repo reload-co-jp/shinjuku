@@ -48,6 +48,21 @@ describe("guides", () => {
   })
 })
 
+describe("ガチ中華", () => {
+  it("タグ付きの店のみを集め、町中華を含めない", () => {
+    expect(ids("gachi-chuka")).toContain("maji-menggu-roubing")
+    expect(ids("gachi-chuka")).not.toContain("gifuya")
+  })
+
+  it("営業時間を読み取れ、深夜営業の店は深夜営業のガイドにも載る", () => {
+    for (const { id, opening_hours } of getGuidePlaces(
+      getGuide("gachi-chuka")!
+    ))
+      expect(parseHours(opening_hours).length, id).toBeGreaterThan(0)
+    expect(ids("late-night")).toContain("haidilao-shinjuku")
+  })
+})
+
 describe("station pages", () => {
   it("徒歩圏のスポットがしきい値以上の駅のみ", () => {
     expect(STATION_PAGES.length).toBeGreaterThan(0)

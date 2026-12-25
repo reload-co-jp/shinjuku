@@ -9710,7 +9710,7 @@
     "published_at": "2026-11-18",
     "start_at": "2026-10-30",
     "end_at": null,
-    "place_id": null,
+    "place_id": "tanghuo-shinokubo",
     "source_id": "prtimes-shinokubo",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000002.000193484.html",
     "image_url": "/images/contents/559.jpg",
@@ -11895,7 +11895,7 @@
     "published_at": "2026-11-27",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "tanghuo-shinokubo",
     "source_id": "google-news-shinokubo",
     "source_url": "https://t.co/eocyInDNNw",
     "image_url": null

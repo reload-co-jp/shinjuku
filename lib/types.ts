@@ -142,6 +142,9 @@ export type ImageCredit = {
   source_url: string
 }
 
+// gachi-chuka: 日本向けにアレンジしない中国各地の料理を出す店(ガチ中華)
+export type PlaceTag = "gachi-chuka"
+
 export type Place = {
   id: string
   name: string
@@ -151,6 +154,8 @@ export type Place = {
   within?: string
   // 会場名にこの語を含む場合は一致させない(別会場の誤紐付け防止)
   excludes?: string[]
+  // 種別や説明文では判別できない分類。ガイドの対象を決める(lib/guides.ts)
+  tags?: PlaceTag[]
   type: PlaceType
   description: string
   address: string
