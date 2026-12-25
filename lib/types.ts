@@ -143,7 +143,12 @@ export type ImageCredit = {
 }
 
 // gachi-chuka: 日本向けにアレンジしない中国各地の料理を出す店(ガチ中華)
-export type PlaceTag = "gachi-chuka"
+// nepal: ダルバートやモモなどのネパール料理を出す店
+// malatang: 麻辣湯(マーラータン)を看板にする店
+// tonkatsu: とんかつを看板にする店
+// kissa: 純喫茶・レトロな喫茶店
+export type PlaceTag =
+  "gachi-chuka" | "nepal" | "malatang" | "tonkatsu" | "kissa"
 
 export type Place = {
   id: string
