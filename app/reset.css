@@ -1377,6 +1377,26 @@ a {
   margin: 0.4rem 0 1.5rem;
   text-align: right;
 }
+.guide-image {
+  aspect-ratio: 8 / 3;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+.place-photo {
+  float: right;
+  margin: 0 0 0.5rem 1.25rem;
+  width: min(38%, 220px);
+}
+.place-photo img {
+  aspect-ratio: 4 / 3;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+.place-photo .image-credit {
+  margin: 0.2rem 0 0;
+}
 .image-credit a {
   color: var(--muted);
 }

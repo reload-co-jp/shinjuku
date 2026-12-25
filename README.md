@@ -159,6 +159,7 @@ opening_hours, phone, url, image_url, image_credit?, area, source_id, source_url
 - `tags` は種別や説明文では判別できない分類(`gachi-chuka`: 日本向けにアレンジしない中国各地の料理を出す店、`nepal`: ネパール料理、`malatang`: 麻辣湯、`tonkatsu`: とんかつ、`kissa`: 純喫茶・レトロ喫茶)。付けた店は同名のガイド(`/guide/gachi-chuka/` など)に載る
 - 施設を追加・別名を増やしたら `pnpm link-places` で未紐付けの既存記事を紐付ける(`--dry-run` で確認のみ)。施設に紐付いたイベントは記事ページで Event 構造化データになり、施設ページ(「〇〇のイベント情報」)に一覧表示される
 - 施設写真は Wikimedia Commons の自由ライセンス画像(CC BY / CC BY-SA / CC0 / パブリックドメイン)のみ使う。`data/place-images.json` に `{ 施設ID: "File:ファイル名" }` を書き、`pnpm fetch-place-images` で `public/images/places/{id}.{ext}` に保存する(`--force` で取り直し、`--id=a,b` で施設指定)。作者・ライセンス・出典は `image_credit` に入り、施設ページの写真の下と `/credits/` に表示される
+- ガイドの料理写真は `data/guide-images.json` に `file`(Commons のファイル名)と `subject`(料理名)を書き、同じ `pnpm fetch-place-images` で `public/images/guides/{slug}.{ext}` に保存する。特定の店の写真と誤解されないよう「〇〇のイメージ」と明記し、施設ページには使わない
 - 写真のない施設は `within` の親施設(横丁・ビルなど)の写真を「写真(親施設名)」と明記して表示する(`getPlaceImage`)
 
 ## 6. サイト構成

@@ -1,0 +1,35 @@
+{
+  "nepal": {
+    "file": "File:Nepali dal bhat thali, Kathmandu, Nepal (September 2026).jpg",
+    "subject": "ダルバート",
+    "image_url": "/images/guides/nepal.jpg",
+    "image_credit": {
+      "author": "Getlostforever",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nepali_dal_bhat_thali,_Kathmandu,_Nepal_(September_2026).jpg"
+    }
+  },
+  "malatang": {
+    "file": "File:Ma La Tang Malatang Chinese hot soup noodle Shinjuku Tokyo 麻辣烫.jpg",
+    "subject": "麻辣湯",
+    "image_url": "/images/guides/malatang.jpg",
+    "image_credit": {
+      "author": "ウィキ太郎 ( Wiki Taro )",
+      "license": "Public domain",
+      "license_url": null,
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ma_La_Tang_Malatang_Chinese_hot_soup_noodle_Shinjuku_Tokyo_%E9%BA%BB%E8%BE%A3%E7%83%AB.jpg"
+    }
+  },
+  "tonkatsu": {
+    "file": "File:Japanese Tonkatsu Meals.jpg",
+    "subject": "とんかつ定食",
+    "image_url": "/images/guides/tonkatsu.jpg",
+    "image_credit": {
+      "author": "Shene81",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Tonkatsu_Meals.jpg"
+    }
+  }
+}

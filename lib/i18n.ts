@@ -317,6 +317,8 @@ const ja = {
     shop: "店名",
     spots: (label: string) => `${label}の紹介`,
     link: (label: string) => `${label}のガイド`,
+    imageAlt: (subject: string) => `${subject}のイメージ写真`,
+    imageSubject: (subject: string) => `${subject}のイメージ`,
   },
   station: {
     byStation: "駅から探す",

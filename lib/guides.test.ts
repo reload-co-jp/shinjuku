@@ -1,4 +1,7 @@
+import { existsSync } from "fs"
 import { describe, expect, it } from "vitest"
+import guideImages from "@/data/guide-images.json"
+import { isFreeLicense } from "@/scripts/fetch-place-images.mjs"
 import { getPlace } from "./data"
 import { getGuide, getGuidePlaces, GUIDES, parseHours } from "./guides"
 import {
@@ -95,5 +98,15 @@ describe("station pages", () => {
       expect(getStationPlaces(station).length).toBeGreaterThanOrEqual(
         STATION_MIN_PLACES
       )
+  })
+})
+
+describe("ガイドの料理写真", () => {
+  it("対象のガイドが存在し、画像とクレジットがそろう", () => {
+    for (const [slug, image] of Object.entries(guideImages)) {
+      expect(getGuide(slug), slug).toBeDefined()
+      expect(existsSync(`public${image.image_url}`), slug).toBe(true)
+      expect(isFreeLicense(image.image_credit.license), slug).toBe(true)
+    }
   })
 })

@@ -6109,11 +6109,17 @@
     "opening_hours": "11:00〜23:00(無休)",
     "phone": "03-3363-5515",
     "url": null,
-    "image_url": null,
+    "image_url": "/images/places/momo-shinokubo.jpg",
     "area": "新大久保",
     "source_id": null,
     "source_url": "https://r.gnavi.co.jp/drns768c0000/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "image_credit": {
+      "author": "経済特区",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E3%83%8D%E3%83%91%E3%83%BC%E3%83%AB%E5%B1%85%E9%85%92%E5%B1%8BMOMO_IMG_20230203_213107_06.jpg"
+    }
   },
   {
     "id": "momo-okubo",
