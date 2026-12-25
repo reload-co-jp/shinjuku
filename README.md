@@ -156,7 +156,7 @@ opening_hours, phone, url, image_url, image_credit?, area, source_id, source_url
 - 記事の `place_id` は会場名(取得時の `place_name`、なければ本文の「会場:」行)と施設の `name`・`aliases` の部分一致で決める(`scripts/lib/places.mjs`)
 - `within` は施設内の会場の親施設ID(例: THEATER MILANO-Za → 東急歌舞伎町タワー)。両方に一致したら内側の会場を優先する
 - `excludes` を含む会場名には一致させない(例: 新宿LOFT と LOFT/PLUS ONE)
-- `tags` は種別や説明文では判別できない分類(`gachi-chuka`: 日本向けにアレンジしない中国各地の料理を出す店)。付けた店は `/guide/gachi-chuka/` に載る
+- `tags` は種別や説明文では判別できない分類(`gachi-chuka`: 日本向けにアレンジしない中国各地の料理を出す店、`nepal`: ネパール料理を出す店)。付けた店は `/guide/gachi-chuka/` `/guide/nepal/` に載る
 - 施設を追加・別名を増やしたら `pnpm link-places` で未紐付けの既存記事を紐付ける(`--dry-run` で確認のみ)。施設に紐付いたイベントは記事ページで Event 構造化データになり、施設ページ(「〇〇のイベント情報」)に一覧表示される
 - 施設写真は Wikimedia Commons の自由ライセンス画像(CC BY / CC BY-SA / CC0 / パブリックドメイン)のみ使う。`data/place-images.json` に `{ 施設ID: "File:ファイル名" }` を書き、`pnpm fetch-place-images` で `public/images/places/{id}.{ext}` に保存する(`--force` で取り直し、`--id=a,b` で施設指定)。作者・ライセンス・出典は `image_credit` に入り、施設ページの写真の下と `/credits/` に表示される
 - 写真のない施設は `within` の親施設(横丁・ビルなど)の写真を「写真(親施設名)」と明記して表示する(`getPlaceImage`)
@@ -171,7 +171,7 @@ opening_hours, phone, url, image_url, image_credit?, area, source_id, source_url
 - `/category/[category]/` `/area/[area]/` `/theme/[theme]/`
 - `/area/[area]/new-opening/` エリア別の新店舗(記事5件以上のエリアのみ)
 - `/feature/` `/feature/[feature]/` 季節・テーマ別の特集(お正月・初詣・福袋・いちご・バレンタイン・ビュッフェ・落語・クリスマス)。定義は `lib/features.ts`。記事はタイトルの語で自動的に集まる。毎年同じURLを使うため、slug やタイトルに年を入れない
-- `/guide/` `/guide/[guide]/` 目的別ガイド(思い出横丁・ゴールデン街の店、昼飲み、深夜営業、焼き鳥・もつ焼き、ガチ中華、老舗、雨の日)。定義は `lib/guides.ts`。`data/places.json` の種別・営業時間・説明文・タグから自動で構成
+- `/guide/` `/guide/[guide]/` 目的別ガイド(思い出横丁・ゴールデン街の店、昼飲み、深夜営業、焼き鳥・もつ焼き、ガチ中華、ネパール料理、老舗、雨の日)。定義は `lib/guides.ts`。`data/places.json` の種別・営業時間・説明文・タグから自動で構成
 - `/station/[station]/` 駅別ページ(徒歩約10分圏のスポット・飲食店・イベント)。定義は `lib/station-pages.ts`
 - `/place/` `/place/type/[type]/` `/place/[id]/` 施設
 - `/content/[id]/` 記事

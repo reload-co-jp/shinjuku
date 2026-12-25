@@ -143,7 +143,8 @@ export type ImageCredit = {
 }
 
 // gachi-chuka: 日本向けにアレンジしない中国各地の料理を出す店(ガチ中華)
-export type PlaceTag = "gachi-chuka"
+// nepal: ダルバートやモモなどのネパール料理を出す店
+export type PlaceTag = "gachi-chuka" | "nepal"
 
 export type Place = {
   id: string

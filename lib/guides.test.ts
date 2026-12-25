@@ -63,6 +63,15 @@ describe("ガチ中華", () => {
   })
 })
 
+describe("ネパール料理", () => {
+  it("タグ付きの店を集め、営業時間を読み取れる", () => {
+    expect(ids("nepal")).toContain("aangan-shinokubo")
+    expect(ids("nepal")).not.toContain("tanghuo-shinokubo")
+    for (const { id, opening_hours } of getGuidePlaces(getGuide("nepal")!))
+      expect(parseHours(opening_hours).length, id).toBeGreaterThan(0)
+  })
+})
+
 describe("station pages", () => {
   it("徒歩圏のスポットがしきい値以上の駅のみ", () => {
     expect(STATION_PAGES.length).toBeGreaterThan(0)
