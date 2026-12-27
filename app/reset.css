@@ -1352,6 +1352,90 @@ a {
     font-size: 0.75rem;
   }
 }
+/* ---------- Editor's pick ---------- */
+
+.pick-toc ol {
+  counter-reset: toc;
+  display: grid;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pick-toc li {
+  counter-increment: toc;
+}
+.pick-toc li::before {
+  color: var(--accent);
+  content: counter(toc, decimal-leading-zero);
+  font-size: 0.75rem;
+  font-weight: 700;
+  margin-right: 0.75rem;
+}
+.pick-toc a {
+  color: var(--ink);
+}
+.pick-list {
+  display: grid;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pick {
+  display: grid;
+  gap: 1rem;
+  position: relative;
+}
+.pick__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.pick__kicker {
+  align-items: center;
+  display: flex;
+  gap: 0.9rem;
+}
+.pick__title {
+  color: var(--ink);
+  font-size: 1.1rem;
+  line-height: 1.55;
+}
+.pick__title a {
+  color: inherit;
+  text-decoration: none;
+}
+.pick__title a::after {
+  content: "";
+  inset: 0;
+  position: absolute;
+}
+.pick:hover .pick__title {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+.pick__comment {
+  border-left: 2px solid var(--accent);
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  line-height: 1.85;
+  padding-left: 0.9rem;
+}
+.pick-more {
+  margin: 0 0 var(--space);
+}
+.pick-more a {
+  color: var(--ink);
+  font-weight: 700;
+}
+@media (min-width: 720px) {
+  .pick {
+    align-items: start;
+    grid-template-columns: 18rem 1fr;
+    gap: 1.75rem;
+  }
+}
 .faq {
   display: grid;
   gap: 1rem;

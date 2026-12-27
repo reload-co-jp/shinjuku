@@ -1,7 +1,11 @@
 import { Metadata } from "next"
 import Link from "next/link"
 import { FC } from "react"
-import { Breadcrumbs, JsonLd } from "@/components/elements/breadcrumbs"
+import {
+  Breadcrumbs,
+  JsonLd,
+  LinkList,
+} from "@/components/elements/breadcrumbs"
 import {
   ContentList,
   formatContentPeriod,
@@ -22,6 +26,7 @@ import {
   getFeaturePlaces,
 } from "@/lib/features"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
+import { getPicksOfFeature, pickPath } from "@/lib/picks"
 
 const PAST_LIMIT = 12
 
@@ -60,6 +65,7 @@ const Page: FC<Props> = async ({ params }) => {
   const path = `/feature/${feature.slug}/`
   const { current, past } = getFeatureContents(feature)
   const places = getFeaturePlaces(feature)
+  const picks = getPicksOfFeature(feature.slug)
   const dated = current.filter((content) => content.start_at)
   const updated = formatDate(jstDateString(), locale)
   return (
@@ -137,6 +143,16 @@ const Page: FC<Props> = async ({ params }) => {
           </div>
         )}
       </Section>
+      {picks.length > 0 && (
+        <Section eyebrow="EDITOR'S PICK" title={t.pick.heading}>
+          <LinkList
+            links={picks.map((pick) => ({
+              name: pick.label,
+              href: pickPath(pick),
+            }))}
+          />
+        </Section>
+      )}
       {places.length > 0 && (
         <Section eyebrow="SPOTS" title={feature.placesTitle!}>
           <PlaceList headingLevel={3} places={places} />

@@ -304,6 +304,11 @@ const ja = {
       `${updated}時点で${label}の開催中・開催予定の情報はありません。新しい情報が入り次第掲載します。`,
     link: (label: string) => `新宿の${label}特集 →`,
   },
+  pick: {
+    toc: "目次",
+    updated: (date: string) => `${date}更新`,
+    heading: "編集部のおすすめ",
+  },
   guide: {
     heading: "目的別ガイド",
     listTitle: "新宿の目的別ガイド｜昼飲み・深夜営業・老舗・雨の日",
