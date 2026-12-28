@@ -147,8 +147,9 @@ export type ImageCredit = {
 // malatang: 麻辣湯(マーラータン)を看板にする店
 // tonkatsu: とんかつを看板にする店
 // kissa: 純喫茶・レトロな喫茶店
+// seafood: 寿司・刺身・牡蠣などの魚介を看板にする店
 export type PlaceTag =
-  "gachi-chuka" | "nepal" | "malatang" | "tonkatsu" | "kissa"
+  "gachi-chuka" | "nepal" | "malatang" | "tonkatsu" | "kissa" | "seafood"
 
 export type Place = {
   id: string

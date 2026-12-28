@@ -1,4 +1,5 @@
 import { MetadataRoute } from "next"
+import { getAreaGourmetPlaces, gourmetAreas } from "@/lib/area-gourmet"
 import {
   contents,
   getArchiveMonths,
@@ -83,6 +84,10 @@ const pages = (): Page[] => [
       .map((content) => content.published_at)
       .sort()
       .at(-1),
+  })),
+  ...gourmetAreas.map((area) => ({
+    url: `/area/${area}/gourmet/`,
+    lastModified: latestUpdate(getAreaGourmetPlaces(area)),
   })),
   { url: "/place/", lastModified: latestUpdate(places) },
   { url: "/guide/", lastModified: latestUpdate(places) },

@@ -311,9 +311,9 @@ const ja = {
   },
   guide: {
     heading: "目的別ガイド",
-    listTitle: "新宿の目的別ガイド｜昼飲み・深夜営業・老舗・雨の日",
+    listTitle: "新宿の目的別ガイド｜韓国料理・焼肉・昼飲み・深夜営業・個室",
     listDescription:
-      "新宿の店・スポットを目的別に紹介。昼飲みできる店、深夜営業の店、焼き鳥・もつ焼き、老舗グルメ、思い出横丁・ゴールデン街の店、雨の日の屋内スポットをまとめています。",
+      "新宿の店・スポットを料理や目的別に紹介。韓国料理・焼肉・イタリアン・海鮮などのジャンル別、昼飲み・深夜営業・朝食・個室・食べ放題などの目的別に、営業時間とあわせてまとめています。",
     byGuide: "目的から探す",
     count: (count: number) => `${count}件`,
     checked: (count: number, date: string) =>
@@ -343,6 +343,17 @@ const ja = {
     spots: (name: string) => `${name}駅周辺のスポット・施設`,
     gourmet: (name: string) => `${name}駅周辺のグルメ・飲食店`,
     events: (name: string) => `${name}駅周辺で開催中・開催予定のイベント`,
+  },
+  gourmet: {
+    byArea: "エリアのグルメから探す",
+    label: (area: string) => `${area}のグルメ`,
+    crumb: "グルメ",
+    title: (area: string) => `${area}のグルメ・飲食店`,
+    description: (area: string, count: number, genres: string[]) =>
+      `${area}エリアの飲食店${count}件を、${genres.join("・")}のジャンル別に紹介。各店の名物と最寄り駅からの徒歩時間をまとめています。`,
+    byGenre: (area: string) => `${area}の店が載っているガイド`,
+    guide: (label: string, count: number) => `${label}（${count}件）`,
+    section: (area: string, genre: string) => `${area}の${genre}`,
   },
   opening: {
     title: (area: string) => `${area}の新店舗・新規オープン情報`,

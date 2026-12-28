@@ -2905,7 +2905,8 @@
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.locationbox.metro.tokyo.lg.jp/catalog/8490/",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "caribbean-kabukicho",
@@ -3076,7 +3077,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/asadachi",
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-24",
+    "tags": ["seafood"]
   },
   {
     "id": "sushitatsu",
@@ -3095,7 +3097,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/sushitatsu",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "kameya-omoide",
@@ -3133,7 +3136,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/teradaya",
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-24",
+    "tags": ["seafood"]
   },
   {
     "id": "torien-omoide",
@@ -3152,7 +3156,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/torien",
-    "updated_at": "2026-12-24"
+    "updated_at": "2026-12-24",
+    "tags": ["seafood"]
   },
   {
     "id": "barboraya",
@@ -3471,7 +3476,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/banpaiya",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "bonzu-omoide",
@@ -3527,7 +3533,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/dosanko",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "echigoya-omoide",
@@ -3905,7 +3912,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/morimasu",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "nogataya-omoide",
@@ -3999,7 +4007,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/shin",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "shinchan-omoide",
@@ -4113,7 +4122,8 @@
     "area": "新宿駅西口",
     "source_id": "shinjuku-omoide",
     "source_url": "https://shinjuku-omoide.com/shop/tsukiji3",
-    "updated_at": "2026-12-16"
+    "updated_at": "2026-12-16",
+    "tags": ["seafood"]
   },
   {
     "id": "tsutsui-omoide",
@@ -6876,7 +6886,8 @@
     "area": "高田馬場",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000005671/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "cona-sanchome",
@@ -6910,7 +6921,8 @@
     "area": "新宿駅東口",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000010265/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "sungari-sanchome",
@@ -7063,7 +7075,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000034607/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "hokkaido-iidabashi",
@@ -7080,7 +7093,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000035614/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "teppanya-kagurazaka",
@@ -7216,7 +7230,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000233842/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "cankaya-shinjuku",
@@ -7386,7 +7401,8 @@
     "area": "新宿三丁目",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000705475/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "taipei-yoichi-shinjuku",
@@ -7676,7 +7692,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ000989322/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "sakanohana-kagurazaka",
@@ -7693,7 +7710,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ001000570/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "goldkan-shinjuku",
@@ -7727,7 +7745,8 @@
     "area": "新宿駅西口",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ001027798/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "ichika-nishishinjuku",
@@ -8101,7 +8120,8 @@
     "area": "高田馬場",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ001159845/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "no1-yakiniku-kabukicho",
@@ -9003,7 +9023,8 @@
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ003432067/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "sulpan-sanchome",
@@ -9156,7 +9177,8 @@
     "area": "新大久保",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ003560219/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "bangkok77-kabukicho",
@@ -9634,7 +9656,8 @@
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ003851564/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "gwangjang-shinokubo",
@@ -9668,7 +9691,8 @@
     "area": "歌舞伎町",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ003894295/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "il-chianti-paradiso",
@@ -9942,7 +9966,8 @@
     "area": "神楽坂",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ004402483/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "bangkok-night-shinjuku",
@@ -9976,7 +10001,8 @@
     "area": "新大久保",
     "source_id": null,
     "source_url": "https://www.hotpepper.jp/strJ004421103/",
-    "updated_at": "2026-12-25"
+    "updated_at": "2026-12-25",
+    "tags": ["seafood"]
   },
   {
     "id": "kantongjip-shinokubo",

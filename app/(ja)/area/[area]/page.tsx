@@ -3,6 +3,7 @@ import { FC } from "react"
 import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
+import { gourmetAreas } from "@/lib/area-gourmet"
 import { getContentsByArea, openingAreas } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { Area, AREAS } from "@/lib/types"
@@ -44,6 +45,14 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
   const { t } = await getDictionary()
   const name = t.areas[area]
   const contents = getContentsByArea(area)
+  const links = [
+    ...(openingAreas.includes(area)
+      ? [{ name: t.opening.title(name), href: `/area/${area}/new-opening/` }]
+      : []),
+    ...(gourmetAreas.includes(area)
+      ? [{ name: t.gourmet.title(name), href: `/area/${area}/gourmet/` }]
+      : []),
+  ]
   return (
     <>
       <Breadcrumbs
@@ -57,16 +66,9 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
         level={1}
         title={t.area.title(name)}
       >
-        {openingAreas.includes(area) && (
+        {links.length > 0 && (
           <div style={{ marginBottom: "2rem" }}>
-            <LinkList
-              links={[
-                {
-                  name: t.opening.title(name),
-                  href: `/area/${area}/new-opening/`,
-                },
-              ]}
-            />
+            <LinkList links={links} />
           </div>
         )}
         <ContentList contents={contents} />
