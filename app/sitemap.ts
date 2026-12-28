@@ -19,6 +19,7 @@ import { getGuidePlaces, GUIDES } from "@/lib/guides"
 import { SITE_URL } from "@/lib/json-ld"
 import { pickPath, PICKS } from "@/lib/picks"
 import { STATION_PAGES } from "@/lib/station-pages"
+import { STORIES, storyPath } from "@/lib/stories"
 import {
   AREAS,
   Area,
@@ -63,6 +64,10 @@ const pages = (): Page[] => [
   ...PICKS.map((pick) => ({
     url: pickPath(pick),
     lastModified: pick.updated_at,
+  })),
+  ...STORIES.map((story) => ({
+    url: storyPath(story),
+    lastModified: story.updated_at,
   })),
   ...(Object.keys(THEMES) as Theme[])
     .filter((theme) => getThemeEvents(theme).length > 0)

@@ -309,6 +309,11 @@ const ja = {
     updated: (date: string) => `${date}更新`,
     heading: "編集部のおすすめ",
   },
+  story: {
+    heading: "読みもの",
+    place: (name: string) => `${name}のスポット情報 →`,
+    related: "関連イベント",
+  },
   guide: {
     heading: "目的別ガイド",
     listTitle: "新宿の目的別ガイド｜韓国料理・焼肉・昼飲み・深夜営業・個室",
