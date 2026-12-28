@@ -9,6 +9,7 @@ import {
   STATION_MIN_PLACES,
   STATION_PAGES,
 } from "./station-pages"
+import { GOURMET_PLACE_TYPES } from "./types"
 
 const ids = (slug: string) =>
   getGuidePlaces(getGuide(slug)!).map(({ id }) => id)
@@ -89,6 +90,31 @@ describe("麻辣湯・とんかつ・純喫茶", () => {
         expect(parseHours(opening_hours).length, id).toBeGreaterThan(0)
     }
   )
+})
+
+describe("料理・目的別のガイド", () => {
+  it.each([
+    ["korean", "kindarai-shinokubo", "the-mala-shinokubo"],
+    ["samgyeopsal", "soban-shinokubo", "jongno-nene-chicken"],
+    ["yakiniku", "hitsuji-lodge-waseda", "bonzu-omoide"],
+    ["steak-hamburg", "masuo-takadanobaba", "jisaku-omoide"],
+    ["italian", "ristorante-diritto", "le-bretagne-kagurazaka"],
+    ["okonomiyaki-monja", "momoka-shinjuku", "teppanyaki-en-kabukicho"],
+    ["curry", "nakamuraya-manna", "momo-shinokubo"],
+    ["asian", "michan-shinokubo", "sherpa-asian-hub"],
+    ["world-cuisine", "sungari-sanchome", "ristorante-diritto"],
+    ["seafood", "marukou-suisan-shinjuku", "menya-musashi"],
+    ["nihonshu", "kanae", "sasuke-golden-gai"],
+    ["private-room", "osaketo-kagurazaka", "sakai-kabukicho"],
+    ["tabehodai", "rikimaru-kabukicho", "kuroki-shinjuku"],
+    ["takadanobaba-ramen", "daytosay", "fuunji"],
+    ["morning", "shinpachi-gyoen", "rikimaru-kabukicho"],
+  ])("%s は該当する店のみを集める", (slug, shop, other) => {
+    expect(ids(slug)).toContain(shop)
+    expect(ids(slug)).not.toContain(other)
+    for (const { id, type } of getGuidePlaces(getGuide(slug)!))
+      expect(GOURMET_PLACE_TYPES, id).toContain(type)
+  })
 })
 
 describe("station pages", () => {

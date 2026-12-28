@@ -23,6 +23,7 @@ import {
   places,
 } from "@/lib/data"
 import { formatDate, jstDateString } from "@/lib/date"
+import { getGourmetAreaOfPlace } from "@/lib/area-gourmet"
 import { getGuidesOfPlace } from "@/lib/guides"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
@@ -118,11 +119,20 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
   const events = [...ongoing, ...upcoming]
   const stations = nearestStations(place)
+  const gourmetArea = getGourmetAreaOfPlace(original)
   const guideLinks = [
     ...getGuidesOfPlace(original).map(({ slug, label }) => ({
       name: t.guide.link(label),
       href: `/guide/${slug}/`,
     })),
+    ...(gourmetArea
+      ? [
+          {
+            name: t.gourmet.label(t.areas[gourmetArea]),
+            href: `/area/${gourmetArea}/gourmet/`,
+          },
+        ]
+      : []),
     ...stations.flatMap(({ name }) => {
       const slug = getStationSlug(name)
       return slug
