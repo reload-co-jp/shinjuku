@@ -7,6 +7,8 @@ import {
   getEventsInPeriod,
   getUpcomingDaysEvents,
   getMonthEvents,
+  getNearbyEvents,
+  getNearbyPlaces,
   getPlaceContents,
   getRelatedContents,
   getLatestContents,
@@ -120,10 +122,42 @@ describe("data", () => {
 
   it("getRelatedContents は自分を含まず上限以内", () => {
     const target = contents.find((c) => c.place_id === "kinokuniya-hall")!
-    const related = getRelatedContents(target, 6)
+    const now = new Date("2026-11-05T12:00:00+09:00")
+    const related = getRelatedContents(target, 6, now)
     expect(related.length).toBeLessThanOrEqual(6)
     expect(related.some((c) => c.id === target.id)).toBe(false)
     expect(related[0]?.place_id).toBe("kinokuniya-hall")
+  })
+
+  it("getRelatedContents は終了した記事を後ろに回す", () => {
+    const now = new Date("2026-12-31T12:00:00+09:00")
+    for (const target of contents.slice(0, 200)) {
+      const ended = getRelatedContents(target, 6, now).map((content) =>
+        isConfirmedEnded(content, now)
+      )
+      expect(ended).toEqual([...ended].sort((a, b) => Number(a) - Number(b)))
+    }
+  })
+
+  it("getNearbyEvents は別会場の終了していないイベントのみ返す", () => {
+    const now = new Date("2026-12-20T12:00:00+09:00")
+    const target = getPlace("tokyu-kabukicho-tower")!
+    const events = getNearbyEvents(target, 4, 1000, now)
+    expect(events.length).toBeGreaterThan(0)
+    expect(events.length).toBeLessThanOrEqual(4)
+    for (const event of events) {
+      expect(event.place_id).not.toBe(target.id)
+      expect(isConfirmedEnded(event, now)).toBe(false)
+    }
+  })
+
+  it("getNearbyPlaces は条件に合う施設を近い順に返す", () => {
+    const target = getPlace("hanazono-jinja")!
+    const items = getNearbyPlaces(target, 5, 1500, (p) => p.type === "cafe")
+    expect(items.length).toBeGreaterThan(0)
+    expect(items.every(({ place }) => place.type === "cafe")).toBe(true)
+    const meters = items.map((item) => item.meters)
+    expect(meters).toEqual([...meters].sort((a, b) => a - b))
   })
 
   it("getArchiveMonths はしきい値以上の月のみ", () => {

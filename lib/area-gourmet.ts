@@ -4,16 +4,16 @@ import { AREAS, GOURMET_PLACE_TYPES } from "./types"
 import type { Area, Place, PlaceType } from "./types"
 
 // 施設の街区名(area)と、記事のエリアの対応
-const PLACE_AREAS: Record<Area, string[]> = {
+export const PLACE_AREAS: Record<Area, string[]> = {
   shinjuku: ["新宿駅西口", "新宿駅東口", "新宿駅南口"],
   nishishinjuku: ["西新宿"],
   kabukicho: ["歌舞伎町"],
   sanchome: ["新宿三丁目"],
   gyoen: ["新宿御苑"],
-  shinokubo: ["新大久保"],
-  takadanobaba: ["高田馬場", "早稲田"],
+  shinokubo: ["新大久保", "大久保", "東新宿"],
+  takadanobaba: ["高田馬場", "早稲田", "西早稲田"],
   yotsuya: ["四谷", "曙橋"],
-  kagurazaka: ["神楽坂"],
+  kagurazaka: ["神楽坂", "市谷", "牛込柳町"],
 }
 
 // ページ冒頭の紹介文
@@ -36,6 +36,14 @@ export const AREA_GOURMET_LEADS: Record<Area, string> = {
   kagurazaka:
     "坂道と路地に、和食や日本酒の店、イタリアン、フレンチ、うなぎの店などが並びます。飯田橋駅寄りの店も含めて紹介します。",
 }
+
+// エリアの観光スポット・施設(飲食店以外)
+export const getAreaSpots = (area: Area): Place[] =>
+  places.filter(
+    (place) =>
+      !GOURMET_PLACE_TYPES.includes(place.type) &&
+      PLACE_AREAS[area].includes(place.area)
+  )
 
 // 店の多い種別から順に、種別ごとにまとめる
 export const getAreaGourmet = (

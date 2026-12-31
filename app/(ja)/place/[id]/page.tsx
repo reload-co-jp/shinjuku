@@ -1,6 +1,5 @@
 import { Metadata } from "next"
 import Image from "next/image"
-import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
@@ -12,9 +11,11 @@ import {
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { itemListJsonLd } from "@/components/elements/event-hub"
+import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   getChildPlaces,
+  getNearbyEvents,
   getNearbyPlaces,
   getPlace,
   getPlaceImage,
@@ -29,7 +30,7 @@ import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
 import { getStationSlug } from "@/lib/station-pages"
 import { nearestStations } from "@/lib/stations"
-import { PlaceType } from "@/lib/types"
+import { GOURMET_PLACE_TYPES, Place, PlaceType } from "@/lib/types"
 
 // 施設種別ごとのSchema.org型。汎用施設(商業施設・遊園地等)は種別から判別できないためPlace
 const SCHEMA_TYPES: Record<PlaceType, string> = {
@@ -140,7 +141,20 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         : []
     }),
   ]
-  const nearby = getNearbyPlaces(place)
+  const isGourmet = ({ type }: Place) => GOURMET_PLACE_TYPES.includes(type)
+  const nearbySpots = getNearbyPlaces(place, 6, 1500, (p) => !isGourmet(p))
+  const nearbyGourmet = getNearbyPlaces(place, 6, 1500, isGourmet)
+  // 上の一覧に出した施設は除いて、同じ種別の施設を近い順に出す
+  const listed = new Set(
+    [...nearbySpots, ...nearbyGourmet].map((item) => item.place.id)
+  )
+  const sameType = getNearbyPlaces(
+    place,
+    8,
+    Infinity,
+    (p) => p.type === place.type && !listed.has(p.id)
+  )
+  const nearbyEvents = getNearbyEvents(place)
   const parent = place.within ? getPlace(place.within) : undefined
   const children = getChildPlaces(place.id)
   const today = formatDate(jstDateString())
@@ -350,6 +364,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <ContentList contents={upcoming} />
         </Section>
       )}
+      {nearbyEvents.length > 0 && (
+        <Section title={t.place.nearbyEvents(place.name)}>
+          <ContentList contents={nearbyEvents} />
+        </Section>
+      )}
       {others.length > 0 && (
         <Section title={t.place.others(place.name)}>
           <ContentList contents={others} />
@@ -396,22 +415,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           />
         </Section>
       )}
-      {nearby.length > 0 && (
-        <Section title={t.place.nearby(place.name)}>
-          <ul className="nearby-list">
-            {nearby.map(({ place: other, meters }) => (
-              <li key={other.id}>
-                <Link href={localePath(locale, `/place/${other.id}/`)}>
-                  {localizePlace(other, locale).name}
-                </Link>
-                <span>
-                  {t.placeTypes[other.type]}・{t.place.distance(meters)}
-                </span>
-              </li>
-            ))}
-          </ul>
-        </Section>
-      )}
+      <NearbyPlaces items={nearbySpots} title={t.place.nearby(place.name)} />
+      <NearbyPlaces
+        items={nearbyGourmet}
+        title={t.place.nearbyGourmet(place.name)}
+      />
       {guideLinks.length > 0 && (
         <Section title={t.guide.byGuide}>
           <LinkList links={guideLinks} />
@@ -427,18 +435,14 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           ))}
         </dl>
       </Section>
-      <Section title={t.place.otherPlaces}>
-        <LinkList
-          links={places
-            .filter(
-              (other) => other.id !== place.id && other.type === place.type
-            )
-            .map((other) => ({
-              name: localizePlace(other, locale).name,
-              href: `/place/${other.id}/`,
-            }))}
-        />
-      </Section>
+      <NearbyPlaces
+        items={sameType}
+        more={{
+          href: localePath(locale, `/place/type/${place.type}/`),
+          label: t.place.more(t.placeTypes[place.type]),
+        }}
+        title={t.place.otherPlaces(t.placeTypes[place.type])}
+      />
     </>
   )
 }

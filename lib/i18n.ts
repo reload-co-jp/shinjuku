@@ -195,6 +195,10 @@ const ja = {
     categoryLink: (category: string) => `新宿の${category}情報一覧 →`,
     official: "公式情報を見る →",
     related: "関連する新宿の情報",
+    endedNote:
+      "このイベント・企画は終了しました。開催中・開催予定の情報はこちら",
+    explore: "ほかの情報を探す",
+    periodLink: (period: string) => `${period}のイベント`,
   },
   share: {
     heading: "この記事をシェア",
@@ -250,7 +254,7 @@ const ja = {
     ongoing: (name: string) => `${name}で開催中のイベント`,
     upcoming: (name: string) => `${name}の今後のイベント`,
     others: (name: string) => `${name}の関連ニュース・過去のイベント`,
-    otherPlaces: "新宿のほかの施設",
+    otherPlaces: (type: string) => `近くの${type}`,
     access: (name: string) => `${name}へのアクセス・最寄り駅`,
     stationWalk: (station: string, minutes: number) =>
       `${station}駅から徒歩約${minutes}分`,
@@ -265,6 +269,8 @@ const ja = {
     accessNote:
       "徒歩時間は直線距離から算出した目安です。出口や経路により異なるため、公式サイトのアクセス案内もご確認ください。",
     nearby: (name: string) => `${name}周辺のスポット`,
+    nearbyGourmet: (name: string) => `${name}周辺のグルメ・飲食店`,
+    nearbyEvents: (name: string) => `${name}周辺で開催中・開催予定のイベント`,
     parent: (name: string) => `${name}がある施設`,
     children: (name: string) => `${name}の館内施設`,
     faq: (name: string) => `${name}のよくある質問`,
@@ -374,6 +380,7 @@ const ja = {
     description: (area: string, count: number) =>
       `${area}エリアのイベント・新店舗・地域ニュースなど${count}件を公開日順に掲載。`,
     link: (area: string) => `${area}エリアの情報一覧 →`,
+    spots: (area: string) => `${area}のスポット・施設`,
     listTitle: "エリアから探す｜新宿周辺のイベント・新店舗・ニュース",
     listHeading: "エリアから探す",
     listDescription:

@@ -3,11 +3,17 @@ import { marked } from "marked"
 import { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
-import { FC } from "react"
+import { FC, ReactNode } from "react"
 import { InArticleAd } from "@/components/elements/ad"
-import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
+import {
+  Breadcrumbs,
+  Crumb,
+  JsonLd,
+  LinkList,
+} from "@/components/elements/breadcrumbs"
 import { ImageCreditNote } from "@/components/elements/image-credit"
 import { ZoomableImage } from "@/components/elements/image-viewer"
+import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import { ShareButtons } from "@/components/elements/share-buttons"
 import {
@@ -22,18 +28,23 @@ import {
 import {
   contents,
   getContent,
+  getNearbyPlaces,
   getPlace,
   getPlaceImage,
   getRelatedContents,
   getSource,
   isConfirmedEnded,
   isTranslated,
+  openingAreas,
 } from "@/lib/data"
+import { gourmetAreas } from "@/lib/area-gourmet"
 import { formatDate } from "@/lib/date"
 import { getFeaturesOfContent } from "@/lib/features"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { jstDateTime, postalAddress, SITE_URL } from "@/lib/json-ld"
-import { EVENT_CATEGORIES } from "@/lib/types"
+import { getStationSlug } from "@/lib/station-pages"
+import { nearestStations } from "@/lib/stations"
+import { EVENT_CATEGORIES, GOURMET_PLACE_TYPES, Place } from "@/lib/types"
 
 export const generateStaticParams = () =>
   contents.map((content) => ({ id: String(content.id) }))
@@ -84,7 +95,7 @@ export const generateMetadata = async ({
   }
 }
 
-const InfoRow: FC<{ label: string; value: string }> = ({ label, value }) => (
+const InfoRow: FC<{ label: string; value: ReactNode }> = ({ label, value }) => (
   <li style={{ display: "flex", fontSize: ".85rem", gap: ".5rem" }}>
     <span style={{ color: "var(--muted)", flexShrink: 0, width: "6rem" }}>
       {label}
@@ -132,6 +143,41 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   ]
   const related = getRelatedContents(content)
   const ended = isConfirmedEnded(content)
+  const live = related.filter((item) => !isConfirmedEnded(item)).slice(0, 3)
+  const isGourmet = ({ type }: Place) => GOURMET_PLACE_TYPES.includes(type)
+  const nearbyGourmet = jaPlace
+    ? getNearbyPlaces(jaPlace, 5, 1000, isGourmet)
+    : []
+  const nearbySpots = jaPlace
+    ? getNearbyPlaces(jaPlace, 5, 1500, (item) => !isGourmet(item))
+    : []
+  const areaName = t.areas[content.area]
+  const exploreLinks: Crumb[] = [
+    { name: t.content.periodLink(t.nav.today), href: "/today/" },
+    { name: t.content.periodLink(t.nav.weekend), href: "/weekend/" },
+    ...(gourmetAreas.includes(content.area)
+      ? [
+          {
+            name: t.gourmet.label(areaName),
+            href: `/area/${content.area}/gourmet/`,
+          },
+        ]
+      : []),
+    ...(openingAreas.includes(content.area)
+      ? [
+          {
+            name: t.opening.title(areaName),
+            href: `/area/${content.area}/new-opening/`,
+          },
+        ]
+      : []),
+    ...(jaPlace ? nearestStations(jaPlace) : []).flatMap(({ name }) => {
+      const slug = getStationSlug(name)
+      return slug
+        ? [{ name: t.station.label(name), href: `/station/${slug}/` }]
+        : []
+    }),
+  ]
   const operator = {
     "@type": "Organization",
     name: t.footer.operatorName,
@@ -271,6 +317,20 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         >
           {t.content.published(formatDate(content.published_at, locale))}
         </p>
+        {ended && live.length > 0 && (
+          <aside className="ended-note">
+            <p>{t.content.endedNote}</p>
+            <ul>
+              {live.map((item) => (
+                <li key={item.id}>
+                  <Link href={localePath(locale, `/content/${item.id}/`)}>
+                    {localized(item, locale).content.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </aside>
+        )}
         <div
           className="prose"
           dangerouslySetInnerHTML={{ __html: bodyHtml }}
@@ -298,7 +358,19 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               value={formatContentPeriod(content, locale)}
             />
           )}
-          {place && <InfoRow label={t.content.place} value={place.name} />}
+          {place && (
+            <InfoRow
+              label={t.content.place}
+              value={
+                <Link
+                  href={localePath(locale, `/place/${place.id}/`)}
+                  style={{ color: "var(--accent)" }}
+                >
+                  {place.name}
+                </Link>
+              }
+            />
+          )}
           {place && <InfoRow label={t.content.address} value={place.address} />}
           {source && <InfoRow label={t.content.source} value={source.name} />}
         </ul>
@@ -383,6 +455,21 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </Section>
         </div>
       )}
+      {place && (
+        <>
+          <NearbyPlaces
+            items={nearbyGourmet}
+            title={t.place.nearbyGourmet(place.name)}
+          />
+          <NearbyPlaces
+            items={nearbySpots}
+            title={t.place.nearby(place.name)}
+          />
+        </>
+      )}
+      <Section title={t.content.explore}>
+        <LinkList links={exploreLinks} />
+      </Section>
     </>
   )
 }
