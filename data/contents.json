@@ -5639,7 +5639,7 @@
     "published_at": "2026-11-06",
     "start_at": "2026-12-05",
     "end_at": "2026-12-06",
-    "place_id": null,
+    "place_id": "hands-shinjuku",
     "source_id": "google-news",
     "source_url": "https://raillab.jp/news/article/35699",
     "image_url": "/images/contents/332.jpg"
@@ -12699,7 +12699,7 @@
     "published_at": "2026-12-01",
     "start_at": "2026-12-05",
     "end_at": "2027-01-23",
-    "place_id": null,
+    "place_id": "root-k-contemporary",
     "source_id": "google-news-kagurazaka",
     "source_url": "https://www.tokyoartbeat.com/events/-/Kiyoshi-Hamada-Unfolding-Space-Day-by-Day/14813-E6-D/2026-12-05",
     "image_url": "/images/contents/730.jpeg"
@@ -14789,7 +14789,7 @@
     "published_at": "2026-12-06",
     "start_at": "2026-12-25",
     "end_at": "2027-01-11",
-    "place_id": null,
+    "place_id": "animate-shinjuku",
     "source_id": "google-news",
     "source_url": "https://www.appbank.net/2026/12/06/game/3191499.php",
     "image_url": "/images/contents/849.webp"
@@ -15436,7 +15436,7 @@
     "published_at": "2026-12-10",
     "start_at": "2026-12-10",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "space-zero",
     "source_id": "google-news",
     "source_url": "https://www.value-press.com/pressrelease/384627",
     "image_url": "/images/contents/885.jpg"
@@ -15641,7 +15641,7 @@
     "published_at": "2026-12-08",
     "start_at": "2026-12-19",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "session-house",
     "source_id": "google-news-kagurazaka",
     "source_url": "https://news.yahoo.co.jp/articles/474616b43a654d3e3a6be969aac3fb087c480a68",
     "image_url": "/images/contents/896.jpg",
@@ -16122,7 +16122,7 @@
     "published_at": "2026-12-11",
     "start_at": "2027-01-26",
     "end_at": "2027-01-27",
-    "place_id": null,
+    "place_id": "park-hyatt-tokyo",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000186.000012816.html",
     "image_url": "/images/contents/923.jpg"
@@ -17657,7 +17657,7 @@
     "published_at": "2026-12-02",
     "start_at": "2026-12-20",
     "end_at": "2026-12-20",
-    "place_id": null,
+    "place_id": "shinjuku-higashiguchi-hiroba",
     "source_id": "kanko-shinjuku-news",
     "source_url": "https://www.kanko-shinjuku.jp/event/history/article_6939.html",
     "image_url": "/images/contents/1010.jpg"
@@ -18538,7 +18538,7 @@
     "published_at": "2026-12-22",
     "start_at": "2027-01-26",
     "end_at": "2027-01-27",
-    "place_id": null,
+    "place_id": "park-hyatt-tokyo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_7050.html",
     "image_url": "/images/contents/1057.jpeg"
@@ -18555,7 +18555,7 @@
     "published_at": "2026-12-22",
     "start_at": "2027-02-05",
     "end_at": "2027-02-10",
-    "place_id": null,
+    "place_id": "shinjuku-ganka-garo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_7032.html",
     "image_url": "/images/contents/1058.jpg"
@@ -18623,7 +18623,7 @@
     "published_at": "2026-12-22",
     "start_at": "2027-02-12",
     "end_at": "2027-02-17",
-    "place_id": null,
+    "place_id": "shinjuku-ganka-garo",
     "source_id": "kanko-shinjuku",
     "source_url": "https://www.kanko-shinjuku.jp/event/-/article_7044.html",
     "image_url": "/images/contents/1062.jpg"
@@ -19086,7 +19086,7 @@
     "published_at": "2026-12-22",
     "start_at": "2027-02-14",
     "end_at": "2027-02-14",
-    "place_id": null,
+    "place_id": "shinjuku-pit-inn",
     "source_id": "bunka-center-shusai",
     "source_url": "https://www.regasu-shinjuku.or.jp/bunka-center/shusai/48478/",
     "image_url": "/images/contents/1091.jpg"
@@ -19953,7 +19953,7 @@
     "published_at": "2026-12-22",
     "start_at": "2026-12-26",
     "end_at": "2027-02-28",
-    "place_id": null,
+    "place_id": "kimpton-shinjuku",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2096812/",
     "image_url": "/images/contents/1143.jpg"
@@ -20200,7 +20200,7 @@
     "published_at": "2026-12-22",
     "start_at": "2027-01-04",
     "end_at": "2027-03-31",
-    "place_id": null,
+    "place_id": "century-southern-tower",
     "source_id": "prtimes-shinjuku",
     "source_url": "https://prtimes.jp/main/html/rd/p/000000225.000042655.html",
     "image_url": "/images/contents/1168.jpg"
@@ -20345,7 +20345,7 @@
     "published_at": "2026-12-22",
     "start_at": null,
     "end_at": null,
-    "place_id": null,
+    "place_id": "kimpton-shinjuku",
     "source_id": "google-news",
     "source_url": "https://news.yahoo.co.jp/expert/articles/f88bdd9768912647981b03c99a3e599864772c13",
     "image_url": "/images/contents/1177.jpeg"
@@ -22325,7 +22325,7 @@
     "published_at": "2026-12-25",
     "start_at": "2027-02-23",
     "end_at": "2027-02-23",
-    "place_id": null,
+    "place_id": "ushigome-tansu-hall",
     "source_id": "shinjuku-city-news",
     "source_url": "https://www.city.shinjuku.lg.jp/kanko/bunka02_002167_00012.html",
     "image_url": "/images/contents/1314.jpg"
@@ -22461,7 +22461,7 @@
     "published_at": "2026-12-25",
     "start_at": "2027-01-28",
     "end_at": "2027-04-11",
-    "place_id": null,
+    "place_id": "tokyo-mystery-circus",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2096808/",
     "image_url": "/images/contents/1327.jpg"
@@ -24015,7 +24015,7 @@
     "published_at": "2026-12-21",
     "start_at": "2027-01-27",
     "end_at": "2027-02-11",
-    "place_id": null,
+    "place_id": "eco-gallery-shinjuku",
     "source_id": "shinjuku-city-news",
     "source_url": "https://www.city.shinjuku.lg.jp/kodomo/gakko01_000003.html",
     "image_url": "/images/contents/1438.jpg"
@@ -24253,7 +24253,7 @@
     "published_at": "2026-12-31",
     "start_at": "2026-12-29",
     "end_at": "2027-01-27",
-    "place_id": null,
+    "place_id": "hands-shinjuku",
     "source_id": "enjoytokyo-shinjuku",
     "source_url": "https://www.enjoytokyo.jp/event/2096670/",
     "image_url": "/images/contents/1454.jpg"
