@@ -3,8 +3,8 @@ import { FC } from "react"
 import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { EventNavigation } from "@/components/elements/event-hub"
-import { gourmetAreas } from "@/lib/area-gourmet"
-import { getContentsByArea, openingAreas } from "@/lib/data"
+import { getAreaSpots, gourmetAreas } from "@/lib/area-gourmet"
+import { getContentsByArea, localizePlace, openingAreas } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { Area, AREAS } from "@/lib/types"
 
@@ -42,15 +42,19 @@ export const generateMetadata = async ({
 
 const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
   const { area } = await params
-  const { t } = await getDictionary()
+  const { locale, t } = await getDictionary()
   const name = t.areas[area]
   const contents = getContentsByArea(area)
+  const spots = getAreaSpots(area)
   const links = [
     ...(openingAreas.includes(area)
       ? [{ name: t.opening.title(name), href: `/area/${area}/new-opening/` }]
       : []),
     ...(gourmetAreas.includes(area)
       ? [{ name: t.gourmet.title(name), href: `/area/${area}/gourmet/` }]
+      : []),
+    ...(spots.length > 0
+      ? [{ name: t.area.spots(name), href: `/area/${area}/#spots` }]
       : []),
   ]
   return (
@@ -73,6 +77,16 @@ const Page: FC<{ params: Promise<{ area: Area }> }> = async ({ params }) => {
         )}
         <ContentList contents={contents} />
       </Section>
+      {spots.length > 0 && (
+        <Section id="spots" title={t.area.spots(name)}>
+          <LinkList
+            links={spots.map((place) => ({
+              name: localizePlace(place, locale).name,
+              href: `/place/${place.id}/`,
+            }))}
+          />
+        </Section>
+      )}
       <EventNavigation />
     </>
   )

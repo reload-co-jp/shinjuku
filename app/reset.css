@@ -1287,6 +1287,27 @@ a {
   color: var(--ink);
   font-weight: 700;
 }
+.ended-note {
+  background: var(--surface);
+  border-left: 2px solid var(--accent);
+  font-size: 0.88rem;
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+}
+.ended-note p {
+  color: var(--ink);
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+.ended-note ul {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.ended-note a {
+  color: var(--accent);
+}
 .schedule {
   overflow-x: auto;
 }

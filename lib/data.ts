@@ -82,11 +82,13 @@ export const getChildPlaces = (id: string): Place[] =>
 export const getNearbyPlaces = (
   target: Place,
   limit = 6,
-  maxMeters = 1500
+  maxMeters = 1500,
+  match: (place: Place) => boolean = () => true
 ): { place: Place; meters: number }[] =>
   places
     .filter(
       (place) =>
+        match(place) &&
         place.id !== target.id &&
         place.within !== target.id &&
         place.id !== target.within
@@ -97,6 +99,24 @@ export const getNearbyPlaces = (
     })
     .sort((a, b) => a.meters - b.meters)
     .slice(0, limit)
+
+// 周辺の会場で開催中・開催予定のイベント。会場が近い順、同じ会場では開始が近い順
+export const getNearbyEvents = (
+  target: Place,
+  limit = 4,
+  maxMeters = 1000,
+  now = new Date()
+): Content[] =>
+  getUpcomingEvents(now)
+    .flatMap((content) => {
+      if (!content.place_id || content.place_id === target.id) return []
+      const place = getPlace(content.place_id)
+      const meters = place ? distanceMeters(target, place) : null
+      return meters != null && meters <= maxMeters ? [{ content, meters }] : []
+    })
+    .sort((a, b) => a.meters - b.meters)
+    .slice(0, limit)
+    .map(({ content }) => content)
 
 export const getContent = (id: number): Content | undefined =>
   contents.find((content) => content.id === id)
@@ -235,8 +255,13 @@ export const getPlaceContents = (placeId: string, now = new Date()) => {
 export const getCategoryCount = (category: Category): number =>
   contents.filter((content) => content.category === category).length
 
-// 記事詳細の関連コンテンツ。同じ施設 > 同じカテゴリ > 開催時期が近い の順でスコアリング
-export const getRelatedContents = (target: Content, limit = 6): Content[] => {
+// 記事詳細の関連コンテンツ。終了していない記事を優先し、
+// 同じ施設 > 同じカテゴリ・同じエリア > 開催時期が近い の順でスコアリング
+export const getRelatedContents = (
+  target: Content,
+  limit = 6,
+  now = new Date()
+): Content[] => {
   const dayDistance = (content: Content): number => {
     if (!content.start_at || !target.start_at) return Infinity
     return Math.abs(
@@ -247,15 +272,21 @@ export const getRelatedContents = (target: Content, limit = 6): Content[] => {
     let value = 0
     if (target.place_id && content.place_id === target.place_id) value += 4
     if (content.category === target.category) value += 2
+    if (content.area === target.area) value += 2
     if (dayDistance(content) <= 14) value += 1
     return value
   }
   return contents
     .filter((content) => content.id !== target.id)
-    .map((content) => ({ content, score: score(content) }))
+    .map((content) => ({
+      content,
+      score: score(content),
+      ended: isConfirmedEnded(content, now),
+    }))
     .filter(({ score }) => score >= 2)
     .sort(
       (a, b) =>
+        Number(a.ended) - Number(b.ended) ||
         b.score - a.score ||
         dayDistance(a.content) - dayDistance(b.content) ||
         b.content.published_at.localeCompare(a.content.published_at)
